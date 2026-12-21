@@ -1,0 +1,193 @@
+{
+  "dev_results": [
+    {
+      "tag": "dev_A_s7",
+      "tier": "A",
+      "seed": 7,
+      "blocks_total": 109,
+      "openmp_only_blocks": 80,
+      "openmp_only_pct": 73.39,
+      "wfst_fusion_cpu_blocks": 93,
+      "wfst_fusion_cpu_pct": 85.32,
+      "blade1_final_blocks": 97,
+      "blade1_final_pct": 88.99,
+      "blade1_rune_acc": 0.98112,
+      "island_flips": 3,
+      "slot_flips": 1,
+      "gpt2xl_dual_per_rune": -3.07048,
+      "judge_sec": 10.83
+    },
+    {
+      "tag": "dev_A_s11",
+      "tier": "A",
+      "seed": 11,
+      "blocks_total": 132,
+      "openmp_only_blocks": 115,
+      "openmp_only_pct": 87.12,
+      "wfst_fusion_cpu_blocks": 126,
+      "wfst_fusion_cpu_pct": 95.45,
+      "blade1_final_blocks": 126,
+      "blade1_final_pct": 95.45,
+      "blade1_rune_acc": 0.99181,
+      "island_flips": 1,
+      "slot_flips": 1,
+      "gpt2xl_dual_per_rune": -2.92647,
+      "judge_sec": 4.88
+    },
+    {
+      "tag": "dev_A_s19",
+      "tier": "A",
+      "seed": 19,
+      "blocks_total": 135,
+      "openmp_only_blocks": 107,
+      "openmp_only_pct": 79.26,
+      "wfst_fusion_cpu_blocks": 120,
+      "wfst_fusion_cpu_pct": 88.89,
+      "blade1_final_blocks": 125,
+      "blade1_final_pct": 92.59,
+      "blade1_rune_acc": 0.99136,
+      "island_flips": 6,
+      "slot_flips": 3,
+      "gpt2xl_dual_per_rune": -3.02115,
+      "judge_sec": 8.5
+    },
+    {
+      "tag": "dev_B_s7",
+      "tier": "B",
+      "seed": 7,
+      "blocks_total": 130,
+      "openmp_only_blocks": 92,
+      "openmp_only_pct": 70.77,
+      "wfst_fusion_cpu_blocks": 94,
+      "wfst_fusion_cpu_pct": 72.31,
+      "blade1_final_blocks": 100,
+      "blade1_final_pct": 76.92,
+      "blade1_rune_acc": 0.9656,
+      "island_flips": 11,
+      "slot_flips": 4,
+      "gpt2xl_dual_per_rune": -3.42067,
+      "judge_sec": 16.76
+    },
+    {
+      "tag": "dev_B_s11",
+      "tier": "B",
+      "seed": 11,
+      "blocks_total": 113,
+      "openmp_only_blocks": 82,
+      "openmp_only_pct": 72.57,
+      "wfst_fusion_cpu_blocks": 88,
+      "wfst_fusion_cpu_pct": 77.88,
+      "blade1_final_blocks": 93,
+      "blade1_final_pct": 82.3,
+      "blade1_rune_acc": 0.97182,
+      "island_flips": 5,
+      "slot_flips": 5,
+      "gpt2xl_dual_per_rune": -3.30261,
+      "judge_sec": 12.46
+    },
+    {
+      "tag": "dev_B_s19",
+      "tier": "B",
+      "seed": 19,
+      "blocks_total": 107,
+      "openmp_only_blocks": 78,
+      "openmp_only_pct": 72.9,
+      "wfst_fusion_cpu_blocks": 87,
+      "wfst_fusion_cpu_pct": 81.31,
+      "blade1_final_blocks": 90,
+      "blade1_final_pct": 84.11,
+      "blade1_rune_acc": 0.97492,
+      "island_flips": 5,
+      "slot_flips": 5,
+      "gpt2xl_dual_per_rune": -3.18936,
+      "judge_sec": 10.62
+    }
+  ],
+  "sealed_private_reserve": [
+    {
+      "tier": "A",
+      "denom_blocks": 131,
+      "openmp_only_blocks": 80,
+      "openmp_only_pct": 61.07,
+      "wfst_fusion_cpu_blocks": 80,
+      "wfst_fusion_cpu_pct": 61.07,
+      "blade1_final_blocks": 87,
+      "blade1_final_pct": 66.41,
+      "three_way_block_union": 92,
+      "three_way_union_pct": 70.23,
+      "checker_verdict_exit_code": 2,
+      "private_reading_sha256": "05453bc492746d29a557179fc5e5883697ac03715f91bee631c3ce203f6b1f01",
+      "island_flips": 14,
+      "slot_flips": 17,
+      "gpt2xl_dual_per_rune": -3.40241,
+      "sample_opening_words": "finished dressing and when to it extras the remembered we that had packed the tooth brushes the brush and comb with more crush of will be the of"
+    },
+    {
+      "tier": "B",
+      "denom_blocks": 122,
+      "openmp_only_blocks": 68,
+      "openmp_only_pct": 55.74,
+      "wfst_fusion_cpu_blocks": 76,
+      "wfst_fusion_cpu_pct": 62.3,
+      "blade1_final_blocks": 82,
+      "blade1_final_pct": 67.21,
+      "three_way_block_union": 85,
+      "three_way_union_pct": 69.67,
+      "checker_verdict_exit_code": 2,
+      "private_reading_sha256": "3e3aaca606025f2726fec51193e6898a5c2eaae4768374db6e84f20ca73a4d90",
+      "island_flips": 11,
+      "slot_flips": 15,
+      "gpt2xl_dual_per_rune": -3.47498,
+      "sample_opening_words": "we were six in number four could play at preference and for the other two there was breakfast all but except myself i was rather afraid of cranford"
+    }
+  ],
+  "lp2_archaic_judge": [
+    {
+      "name": "lp2_seg54_koan_tail",
+      "segments": [
+        54
+      ],
+      "runes": 76,
+      "real_gpt2xl_p_per_rune": -2.30997,
+      "real_gpt2xl_k_per_rune": -2.77434,
+      "real_gpt2xl_dual_per_rune": -5.08431,
+      "null_gpt2xl_dual_per_rune": -5.22496,
+      "delta_over_null_per_rune": 0.14065,
+      "exceeds_archaic_english_gate": false,
+      "real_best_words_preview": "a huge sea no shores passing the windlasserted galley hope if example pathetic to ransom why this"
+    },
+    {
+      "name": "lp2_segs0_2_opening",
+      "segments": [
+        0,
+        1,
+        2
+      ],
+      "runes": 729,
+      "real_gpt2xl_p_per_rune": -2.31483,
+      "real_gpt2xl_k_per_rune": -2.75171,
+      "real_gpt2xl_dual_per_rune": -5.06654,
+      "null_gpt2xl_dual_per_rune": -5.1198,
+      "delta_over_null_per_rune": 0.05326,
+      "exceeds_archaic_english_gate": false,
+      "real_best_words_preview": "complain cheek wrong and thou corpulenter lions ready dead that soon pay fondly pauperebore am the fat one warrior having attained or pain at"
+    },
+    {
+      "name": "lp2_t7_segs11_14",
+      "segments": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "runes": 943,
+      "real_gpt2xl_p_per_rune": -2.69337,
+      "real_gpt2xl_k_per_rune": -2.5227,
+      "real_gpt2xl_dual_per_rune": -5.21607,
+      "null_gpt2xl_dual_per_rune": -5.16339,
+      "delta_over_null_per_rune": -0.05268,
+      "exceeds_archaic_english_gate": false,
+      "real_best_words_preview": "what we king were precede cannon wings gemahlsit the cradle we in own acis troubling our poor boy the isle if ngnchishuitae nor haman"
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "name": "special:pep20_this_x12",
+    "offset": 0,
+    "length": 7728
+  },
+  {
+    "name": "special:lp1_solved_x4",
+    "offset": 7792,
+    "length": 11856
+  },
+  {
+    "name": "ext:bacon_advancement_learning",
+    "offset": 19712,
+    "length": 366951
+  },
+  {
+    "name": "ext:bacon_essays",
+    "offset": 386727,
+    "length": 222005
+  },
+  {
+    "name": "ext:bacon_new_atlantis",
+    "offset": 608796,
+    "length": 64072
+  },
+  {
+    "name": "ext:bierce_devils_dictionary",
+    "offset": 672932,
+    "length": 265823
+  },
+  {
+    "name": "ext:blake_songs",
+    "offset": 938819,
+    "length": 21367
+  },
+  {
+    "name": "ext:boethius_consolation",
+    "offset": 960250,
+    "length": 180244
+  },
+  {
+    "name": "ext:browne_religio_hydriotaphia_cyrus",
+    "offset": 1140558,
+    "length": 257495
+  },
+  {
+    "name": "ext:bunyan_pilgrims_progress",
+    "offset": 1398117,
+    "length": 216203
+  },
+  {
+    "name": "ext:cervantes_don_quixote",
+    "offset": 1614384,
+    "length": 1702708
+  },
+  {
+    "name": "ext:chambers_king_in_yellow",
+    "offset": 3317156,
+    "length": 293529
+  },
+  {
+    "name": "ext:conrad_heart_of_darkness",
+    "offset": 3610749,
+    "length": 155444
+  },
+  {
+    "name": "ext:dante_divine_comedy_longfellow",
+    "offset": 3766257,
+    "length": 456721
+  },
+  {
+    "name": "ext:darwin_origin_species",
+    "offset": 4223042,
+    "length": 716868
+  },
+  {
+    "name": "ext:defoe_robinson_crusoe",
+    "offset": 4939974,
+    "length": 457007
+  },
+  {
+    "name": "ext:descartes_method",
+    "offset": 5397045,
+    "length": 97478
+  },
+  {
+    "name": "ext:doyle_sherlock_adventures",
+    "offset": 5494587,
+    "length": 412283
+  },
+  {
+    "name": "ext:doyle_sherlock_hound",
+    "offset": 5906934,
+    "length": 235179
+  },
+  {
+    "name": "ext:doyle_sherlock_memoirs",
+    "offset": 6142177,
+    "length": 379256
+  },
+  {
+    "name": "ext:doyle_sherlock_return_dancing_men",
+    "offset": 6521497,
+    "length": 449217
+  },
+  {
+    "name": "ext:doyle_sherlock_scarlet",
+    "offset": 6970778,
+    "length": 177708
+  },
+  {
+    "name": "ext:dunsany_gods_of_pegumb",
+    "offset": 7148550,
+    "length": 60348
+  },
+  {
+    "name": "ext:emerson_essays_1",
+    "offset": 7208962,
+    "length": 396108
+  },
+  {
+    "name": "ext:hobbes_leviathan",
+    "offset": 7605134,
+    "length": 897067
+  },
+  {
+    "name": "ext:homer_iliad_lang",
+    "offset": 8502265,
+    "length": 805422
+  },
+  {
+    "name": "ext:homer_odyssey_butler",
+    "offset": 9307751,
+    "length": 498058
+  },
+  {
+    "name": "ext:hume_human_understanding",
+    "offset": 9805873,
+    "length": 260921
+  },
+  {
+    "name": "ext:joyce_dubliners",
+    "offset": 10066858,
+    "length": 273004
+  },
+  {
+    "name": "ext:kafka_metamorphosis",
+    "offset": 10339926,
+    "length": 88646
+  },
+  {
+    "name": "ext:kant_pure_reason",
+    "offset": 10428636,
+    "length": 978484
+  },
+  {
+    "name": "ext:kjv_complete",
+    "offset": 11407184,
+    "length": 3013637
+  },
+  {
+    "name": "ext:locke_human_understanding",
+    "offset": 14420885,
+    "length": 623845
+  },
+  {
+    "name": "ext:lucretius_nature_things",
+    "offset": 15044794,
+    "length": 308315
+  },
+  {
+    "name": "ext:machen_great_god_pan",
+    "offset": 15353173,
+    "length": 87499
+  },
+  {
+    "name": "ext:marcus_aurelius",
+    "offset": 15440736,
+    "length": 293788
+  },
+  {
+    "name": "ext:melville_bartleby_piazza",
+    "offset": 15734588,
+    "length": 347874
+  },
+  {
+    "name": "ext:more_utopia",
+    "offset": 16082526,
+    "length": 176447
+  },
+  {
+    "name": "ext:poe_tales",
+    "offset": 16259037,
+    "length": 390109
+  },
+  {
+    "name": "ext:poe_works_v2_gold_bug",
+    "offset": 16649210,
+    "length": 411920
+  },
+  {
+    "name": "ext:poe_works_v3",
+    "offset": 17061194,
+    "length": 427200
+  },
+  {
+    "name": "ext:poe_works_v4",
+    "offset": 17488458,
+    "length": 375945
+  },
+  {
+    "name": "ext:poe_works_v5",
+    "offset": 17864467,
+    "length": 306776
+  },
+  {
+    "name": "ext:r12c2_apuleius_golden_ass",
+    "offset": 18171307,
+    "length": 330167
+  },
+  {
+    "name": "ext:r12c2_aquinas_summa1",
+    "offset": 18501538,
+    "length": 2073852
+  },
+  {
+    "name": "ext:r12c2_augustine_city_of_god",
+    "offset": 20575454,
+    "length": 961080
+  },
+  {
+    "name": "ext:r12c2_boehme_aurora",
+    "offset": 21536598,
+    "length": 152011
+  },
+  {
+    "name": "ext:r12c2_bruno_heroic",
+    "offset": 21688673,
+    "length": 114911
+  },
+  {
+    "name": "ext:r12c2_enoch_charles",
+    "offset": 21803648,
+    "length": 180254
+  },
+  {
+    "name": "ext:r12c2_frazer_golden_bough",
+    "offset": 21983966,
+    "length": 1702261
+  },
+  {
+    "name": "ext:r12c2_ginsburg_kabbalah",
+    "offset": 23686291,
+    "length": 200548
+  },
+  {
+    "name": "ext:r12c2_inge_mysticism",
+    "offset": 23886903,
+    "length": 192486
+  },
+  {
+    "name": "ext:r12c2_james_varieties",
+    "offset": 24079453,
+    "length": 809575
+  },
+  {
+    "name": "ext:r12c2_kempis_imitation",
+    "offset": 24889092,
+    "length": 255276
+  },
+  {
+    "name": "ext:r12c2_plato_phaedo",
+    "offset": 25144432,
+    "length": 172708
+  },
+  {
+    "name": "ext:r12c2_plato_phaedrus",
+    "offset": 25317204,
+    "length": 158435
+  },
+  {
+    "name": "ext:r12c2_plotinus_enneads",
+    "offset": 25475703,
+    "length": 205007
+  },
+  {
+    "name": "ext:r12c2_plotinus_select",
+    "offset": 25680774,
+    "length": 89772
+  },
+  {
+    "name": "ext:r12c2_seneca_letters",
+    "offset": 25770610,
+    "length": 449519
+  },
+  {
+    "name": "ext:r12c2_swedenborg_divine_love",
+    "offset": 26220193,
+    "length": 128243
+  },
+  {
+    "name": "ext:r12c2_swedenborg_heaven_hell",
+    "offset": 26348500,
+    "length": 19677
+  },
+  {
+    "name": "ext:r12c2_swedenborg_new_jerusalem",
+    "offset": 26368241,
+    "length": 472477
+  },
+  {
+    "name": "ext:r12c2_underhill_mysticism",
+    "offset": 26840782,
+    "length": 381925
+  },
+  {
+    "name": "ext:r12c2_underhill_practical",
+    "offset": 27222771,
+    "length": 191022
+  },
+  {
+    "name": "ext:r12c2_william_law_call",
+    "offset": 27413857,
+    "length": 350312
+  },
+  {
+    "name": "ext:russell_problems_philosophy",
+    "offset": 27764233,
+    "length": 186494
+  },
+  {
+    "name": "ext:shakespeare_complete",
+    "offset": 27950791,
+    "length": 3868434
+  },
+  {
+    "name": "ext:shelley_frankenstein",
+    "offset": 31819289,
+    "length": 317825
+  },
+  {
+    "name": "ext:spinoza_ethics",
+    "offset": 32137178,
+    "length": 370821
+  },
+  {
+    "name": "ext:stevenson_jekyll_hyde",
+    "offset": 32508063,
+    "length": 102645
+  },
+  {
+    "name": "ext:stevenson_treasure_island",
+    "offset": 32610772,
+    "length": 262421
+  },
+  {
+    "name": "ext:stoker_dracula",
+    "offset": 32873257,
+    "length": 613205
+  },
+  {
+    "name": "ext:swift_gulliver",
+    "offset": 33486526,
+    "length": 437225
+  },
+  {
+    "name": "ext:twain_mysterious_stranger",
+    "offset": 33923815,
+    "length": 164069
+  },
+  {
+    "name": "ext:us_founding_documents",
+    "offset": 34087948,
+    "length": 8076
+  },
+  {
+    "name": "ext:verne_20000_leagues",
+    "offset": 34096088,
+    "length": 442588
+  },
+  {
+    "name": "ext:verne_80_days",
+    "offset": 34538740,
+    "length": 275361
+  },
+  {
+    "name": "ext:verne_journey_center_earth",
+    "offset": 34814165,
+    "length": 363256
+  },
+  {
+    "name": "ext:wells_country_of_the_blind",
+    "offset": 35177485,
+    "length": 664248
+  },
+  {
+    "name": "ext:wells_invisible_man",
+    "offset": 35841797,
+    "length": 200627
+  },
+  {
+    "name": "ext:wells_island_dr_moreau",
+    "offset": 36042488,
+    "length": 177465
+  },
+  {
+    "name": "ext:wells_war_of_the_worlds",
+    "offset": 36220017,
+    "length": 251346
+  },
+  {
+    "name": "ext:whitman_leaves_of_grass",
+    "offset": 36471427,
+    "length": 510423
+  },
+  {
+    "name": "ext:wilde_dorian_gray",
+    "offset": 36981914,
+    "length": 316235
+  }
+]

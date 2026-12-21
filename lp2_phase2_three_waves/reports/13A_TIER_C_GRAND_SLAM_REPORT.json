@@ -1,0 +1,274 @@
+{
+  "packet_id": "13A_TIER_C_GRAND_SLAM_REPORT",
+  "version": "4.0.0-STAGE1-COMPLETED",
+  "generated_at_utc": "2026-12-16T18:34:30Z",
+  "classification": "PUBLIC_OPEN_SOURCE_RELEASE_2026_12_21",
+  "anti_cheat_attestation": "100% blind solver; zero COMMITMENTS.json queries during decoding; evaluated once post-hoc via official c23_running_key.py.",
+  "total_stage1_elapsed_sec": 4596.75,
+  "dev_tier_C_calibration": {
+    "seeds_tested": [
+      7,
+      11,
+      19,
+      29
+    ],
+    "mean_block_match_pct": 5.13,
+    "mean_survivor_positional_acc": 0.55931,
+    "per_seed": [
+      {
+        "tag": "s1_devC_s7",
+        "seed": 7,
+        "is_untouched_blind_dev_seed": false,
+        "blocks_matched": 11,
+        "blocks_total": 129,
+        "block_match_pct": 8.53,
+        "survivor_positional_acc": 0.58665,
+        "survivor_lcs": 0.68137,
+        "elapsed_sec": 69.85,
+        "pingpong_trajectory": [
+          {
+            "round": 0,
+            "cpp_blocks": 9,
+            "cpp_block_pct": 6.98,
+            "cpp_pos_acc": 0.57236,
+            "gpu_blocks": 11,
+            "gpu_block_pct": 8.53,
+            "gpu_pos_acc": 0.58137,
+            "cpp_sec": 711.39,
+            "gpu_sec": 34.86
+          },
+          {
+            "round": 1,
+            "cpp_blocks": 9,
+            "cpp_block_pct": 6.98,
+            "cpp_pos_acc": 0.5854,
+            "gpu_blocks": 11,
+            "gpu_block_pct": 8.53,
+            "gpu_pos_acc": 0.58665,
+            "cpp_sec": 503.4,
+            "gpu_sec": 30.32
+          }
+        ],
+        "restored_P_opening_sample": "They would walk in a cheerful green and apostles kindness of that according percase that my work. Asked returned i have respect eyes filled with tears which so denominated the wealth unperceived",
+        "restored_K_opening_sample": "armed by report the heroic sounds and earth in the sky tax is nobleness of re ast the one could put your beer unless one celt ours us the exception virtue that"
+      },
+      {
+        "tag": "s1_devC_s11",
+        "seed": 11,
+        "is_untouched_blind_dev_seed": false,
+        "blocks_matched": 5,
+        "blocks_total": 119,
+        "block_match_pct": 4.2,
+        "survivor_positional_acc": 0.53189,
+        "survivor_lcs": 0.63989,
+        "elapsed_sec": 554.15,
+        "pingpong_trajectory": [
+          {
+            "round": 0,
+            "cpp_blocks": 3,
+            "cpp_block_pct": 2.52,
+            "cpp_pos_acc": 0.51536,
+            "gpu_blocks": 4,
+            "gpu_block_pct": 3.36,
+            "gpu_pos_acc": 0.52481,
+            "cpp_sec": 694.27,
+            "gpu_sec": 32.73
+          },
+          {
+            "round": 1,
+            "cpp_blocks": 3,
+            "cpp_block_pct": 2.52,
+            "cpp_pos_acc": 0.53156,
+            "gpu_blocks": 5,
+            "gpu_block_pct": 4.2,
+            "gpu_pos_acc": 0.53189,
+            "cpp_sec": 486.83,
+            "gpu_sec": 30.64
+          }
+        ],
+        "restored_P_opening_sample": "Be could be in the in most countries are of the of gold which covered several times. Do know thee the reproach in his recovery and icy cold of my silence either",
+        "restored_K_opening_sample": "quietude mr it abide by suit held he is we that received into senate district apprehended a the lion the common hermit age the the had been bless expect to this the"
+      },
+      {
+        "tag": "s1_devC_s19",
+        "seed": 19,
+        "is_untouched_blind_dev_seed": false,
+        "blocks_matched": 4,
+        "blocks_total": 111,
+        "block_match_pct": 3.6,
+        "survivor_positional_acc": 0.54008,
+        "survivor_lcs": 0.64091,
+        "elapsed_sec": 1143.99,
+        "pingpong_trajectory": [
+          {
+            "round": 0,
+            "cpp_blocks": 3,
+            "cpp_block_pct": 2.7,
+            "cpp_pos_acc": 0.54371,
+            "gpu_blocks": 3,
+            "gpu_block_pct": 2.7,
+            "gpu_pos_acc": 0.54588,
+            "cpp_sec": 632.86,
+            "gpu_sec": 32.97
+          },
+          {
+            "round": 1,
+            "cpp_blocks": 3,
+            "cpp_block_pct": 2.7,
+            "cpp_pos_acc": 0.53355,
+            "gpu_blocks": 4,
+            "gpu_block_pct": 3.6,
+            "gpu_pos_acc": 0.54008,
+            "cpp_sec": 446.92,
+            "gpu_sec": 27.76
+          }
+        ],
+        "restored_P_opening_sample": "A saying inconsistency in the bondage expecting continue offered by little statesmen and philosophers of disdain. Christianity in color and to simply. May he as concerns myself i have and raise the",
+        "restored_K_opening_sample": "moses that pre ng advanced her speechless in the provisions enemies the cloudless surprised it me that what was done to that in all the according to minds most beautiful flowers adventure"
+      },
+      {
+        "tag": "s1_devC_s29",
+        "seed": 29,
+        "is_untouched_blind_dev_seed": true,
+        "blocks_matched": 6,
+        "blocks_total": 143,
+        "block_match_pct": 4.2,
+        "survivor_positional_acc": 0.57862,
+        "survivor_lcs": 0.66976,
+        "elapsed_sec": 1317.13,
+        "pingpong_trajectory": [
+          {
+            "round": 0,
+            "cpp_blocks": 6,
+            "cpp_block_pct": 4.2,
+            "cpp_pos_acc": 0.57665,
+            "gpu_blocks": 6,
+            "gpu_block_pct": 4.2,
+            "gpu_pos_acc": 0.58143,
+            "cpp_sec": 725.42,
+            "gpu_sec": 42.92
+          },
+          {
+            "round": 1,
+            "cpp_blocks": 6,
+            "cpp_block_pct": 4.2,
+            "cpp_pos_acc": 0.57637,
+            "gpu_blocks": 6,
+            "gpu_block_pct": 4.2,
+            "gpu_pos_acc": 0.57862,
+            "cpp_sec": 508.92,
+            "gpu_sec": 34.17
+          }
+        ],
+        "restored_P_opening_sample": "Footnote the state of sentiment by this time have been prevalent our in own true which is fritters which for a and encouraged those as unaltered contention. Adjacent to our philosopher valiant",
+        "restored_K_opening_sample": "no all and a generation of the divine fact in the invaded stake the shoes their essential aspect the mrs simplicity true them and our facing city to our own law nor"
+      }
+    ]
+  },
+  "sealed_tier_C_blind_evaluation": {
+    "previous_12B_record_blocks": 2,
+    "previous_12B_record_pct": 1.49,
+    "stage1_final_matched_blocks": 4,
+    "denom_blocks": 134,
+    "stage1_final_match_pct": 2.99,
+    "trajectory_union_blocks": 4,
+    "trajectory_union_pct": 2.99,
+    "official_checker_exit_code": 3,
+    "official_cli_returncode": 3,
+    "official_cli_stdout": "tier C (delete): 3336 runes read; sha256 c6058212204c9a21...\n  4 of ceil(3336/25) = 134 blocks match (0.030; exact for this tier)\nPARTIAL: aligned blocks matched. Post it on the board.",
+    "grand_slam_five_tiers_cleared_ge_60pct": false,
+    "canonical_survivor_sha256": "c6058212204c9a2120a89ba78e6531279535b0e3b88c5f76a3c46d0ccff42140",
+    "elapsed_sec": 1483.15,
+    "pingpong_round_progression": [
+      {
+        "round": 0,
+        "cpp_blocks": 4,
+        "cpp_pct": 2.99,
+        "gpu_blocks": 4,
+        "gpu_pct": 2.99
+      },
+      {
+        "round": 1,
+        "cpp_blocks": 4,
+        "cpp_pct": 2.99,
+        "gpu_blocks": 4,
+        "gpu_pct": 2.99
+      }
+    ],
+    "restored_P_full_opening_preview": "[REDACTED_OPEN_SEALED_TIER_C_PREVIEW]"
+  },
+  "five_tier_c23_grand_slam_scoreboard": {
+    "Tier_A_classical": "87/131 (66.41%, 3-way union 92/131 = 70.23%, exit 2)",
+    "Tier_B_keyskip": "82/122 (67.21%, 3-way union 85/122 = 69.67%, exit 2)",
+    "Tier_C_vdelete_0187": "4/134 (2.99%, exit 3)",
+    "Tier_D_latin_key": "94/113 (83.19%, exit 2)",
+    "Tier_E_f_interrupters": "81/121 (66.94%, exit 2)"
+  },
+  "priority_timestamp_vault": {
+    "tag": "13A_STAGE1_TIERC_GRAND_SLAM",
+    "minted_at_utc": "2026-12-16T18:34:30Z",
+    "zero_knowledge_guarantee": "ONLY 32-byte salted SHA-256 digest transmitted; zero plaintext or filenames sent.",
+    "salted_bundle_size_bytes": 86869,
+    "salted_bundle_sha256": "7c644d4cf078ea0861395ad57e156b000fa3d81d7508f785ab8fbc05821dcd3f",
+    "rfc3161_primary_digicert": {
+      "tsa_url": "http://timestamp.digicert.com",
+      "tsq_bytes": 59,
+      "tsq_sha256": "a88591e9aedbd7a6772a74fe6a6e216a815db205a1cc2178525022a05d5b8a98",
+      "tsr_bytes": 5995,
+      "tsr_sha256": "9c1d17ac84c56c2d4d641ea1318324632e631ccf5750045a6ff8c420c1b67fc6",
+      "openssl_offline_verify": "Verification: OK",
+      "tst_info": {
+        "status": "Granted.",
+        "policy_oid": "2.16.840.1.114412.7.1",
+        "hash_algorithm": "sha256",
+        "serial_number": "0x10AB1DF40095549AEECFB1726AE81D0B",
+        "tsa_timestamp_gmt": "Dec 16 18:34:23 2026 GMT"
+      }
+    },
+    "rfc3161_secondary_backup": {
+      "tsa_provider": "Sectigo",
+      "tsa_url": "http://timestamp.sectigo.com",
+      "tsr_bytes": 6624,
+      "tsr_sha256": "8ff85ef6332047c486a73782015052a69b751acb9d794a52e3590a450325c6af",
+      "certifi_offline_verified": true,
+      "parsed_tst_info": {
+        "status": "Granted.",
+        "policy_oid": "1.3.6.1.4.1.6449.2.1.1",
+        "hash_algorithm": "sha256",
+        "serial_number": "0x7B70DEA10A7731B88B06CE7BD082178BAE394AF6",
+        "tsa_timestamp_gmt": "Dec 16 18:34:24 2026 GMT"
+      }
+    },
+    "opentimestamps_bitcoin_anchor": {
+      "ots_bytes": 845,
+      "ots_sha256": "27e22374774f1e3024739c96148ffbad6ae26c777b247aa1f305f688a7cec804",
+      "calendars_anchored": [
+        {
+          "calendar_url": "https://a.pool.opentimestamps.org/digest",
+          "http_status": 200,
+          "response_bytes": 242,
+          "response_sha256": "e1ac88f65e27e31fda5e8e85abc7e4767df6b98a9788f84dc9bf8351c0e117ad"
+        },
+        {
+          "calendar_url": "https://b.pool.opentimestamps.org/digest",
+          "http_status": 200,
+          "response_bytes": 310,
+          "response_sha256": "b1df9b589641a0b984f5bb1fc5cf56f61052732653502c858dc06b0500102f53"
+        },
+        {
+          "calendar_url": "https://alice.btc.calendar.opentimestamps.org/digest",
+          "http_status": 200,
+          "response_bytes": 207,
+          "response_sha256": "06cede291032f36078aa0ecea525ee00e51bc194f69065f4cf7ef307fac49241"
+        }
+      ]
+    },
+    "local_proof_files": {
+      "tsq": "<EXCLUSIONS_ROOT>\\priority_vault\\13A_STAGE1_TIERC_GRAND_SLAM.tsq",
+      "digicert_tsr": "<EXCLUSIONS_ROOT>\\priority_vault\\13A_STAGE1_TIERC_GRAND_SLAM_digicert.tsr",
+      "ots": "<EXCLUSIONS_ROOT>\\priority_vault\\13A_STAGE1_TIERC_GRAND_SLAM.ots",
+      "detached_proof_zip": "<EXCLUSIONS_ROOT>\\priority_vault\\13A_STAGE1_TIERC_GRAND_SLAM_detached_proofs.zip"
+    },
+    "detached_proof_zip_sha256": "fe058c25838ed562067e5ca51a0dd9e59fca4ff5636822985072cc3a6a3f123d"
+  }
+}

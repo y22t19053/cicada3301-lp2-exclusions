@@ -1,0 +1,14 @@
+{
+  "elapsed_sec": 57.898,
+  "planted_controls_passed": 3,
+  "sha256_hits_found": 0,
+  "tier2_w2_fwd_top_sc44": -3.08039,
+  "tier2_rev_top_sc44": -3.0202,
+  "tier2_dict_top_sc44": -3.2591,
+  "tier3_quagmire_streams": 19239952,
+  "tier3_quagmire_top_sc24": -2.70376,
+  "tier3_ragbaby_streams": 5858000,
+  "tier3_ragbaby_top_sc": -3.16878,
+  "tier3_wgem_mult_streams": 900000,
+  "tier3_wgem_mult_top_sc": -3.08725
+}

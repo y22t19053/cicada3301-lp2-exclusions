@@ -1,0 +1,2096 @@
+{
+  "total_streams": 346,
+  "total_gp29_runes": 101587632,
+  "total_bin_bytes": 101598656,
+  "by_category_streams": {
+    "sutra_koan": 71,
+    "hermetic_rare": 22,
+    "east_asian_rare": 31,
+    "esoteric_222_archive": 222
+  },
+  "by_category_runes": {
+    "sutra_koan": 5779964,
+    "hermetic_rare": 4455334,
+    "east_asian_rare": 3435623,
+    "esoteric_222_archive": 87916711
+  },
+  "elapsed_sec": 79.0,
+  "streams": [
+    {
+      "name": "sutra:heart_sutra_sanskrit_iast:LAT",
+      "category": "sutra_koan",
+      "offset": 0,
+      "length": 1140
+    },
+    {
+      "name": "sutra:heart_sutra_sanskrit_iast:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 1152,
+      "length": 1140
+    },
+    {
+      "name": "sutra:heart_sutra_xuanzang_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 2304,
+      "length": 689
+    },
+    {
+      "name": "sutra:heart_sutra_xuanzang_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 3008,
+      "length": 689
+    },
+    {
+      "name": "sutra:heart_sutra_xuanzang_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 3712,
+      "length": 737
+    },
+    {
+      "name": "sutra:heart_sutra_xuanzang_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 4480,
+      "length": 737
+    },
+    {
+      "name": "sutra:heart_sutra_japanese_romaji:LAT",
+      "category": "sutra_koan",
+      "offset": 5248,
+      "length": 722
+    },
+    {
+      "name": "sutra:heart_sutra_japanese_romaji:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 6016,
+      "length": 722
+    },
+    {
+      "name": "sutra:heart_sutra_max_muller_en:LAT",
+      "category": "sutra_koan",
+      "offset": 6784,
+      "length": 933
+    },
+    {
+      "name": "sutra:heart_sutra_max_muller_en:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 7744,
+      "length": 933
+    },
+    {
+      "name": "hermetica:tabula_smaragdina_latin_and_newton:LAT",
+      "category": "hermetic_rare",
+      "offset": 8704,
+      "length": 948
+    },
+    {
+      "name": "hermetica:tabula_smaragdina_latin_and_newton:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 9664,
+      "length": 948
+    },
+    {
+      "name": "daozang:yinfujing_and_qingjingjing_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 10624,
+      "length": 832
+    },
+    {
+      "name": "daozang:yinfujing_and_qingjingjing_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 11520,
+      "length": 832
+    },
+    {
+      "name": "daozang:yinfujing_and_qingjingjing_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 12416,
+      "length": 940
+    },
+    {
+      "name": "daozang:yinfujing_and_qingjingjing_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 13376,
+      "length": 940
+    },
+    {
+      "name": "private_repo:open_silkroad_v1_5:LAT",
+      "category": "east_asian_rare",
+      "offset": 14336,
+      "length": 417399
+    },
+    {
+      "name": "private_repo:open_silkroad_v1_5:PINYIN",
+      "category": "east_asian_rare",
+      "offset": 431744,
+      "length": 666395
+    },
+    {
+      "name": "private_repo:open_silkroad_v1_5:WADEGILES",
+      "category": "east_asian_rare",
+      "offset": 1098176,
+      "length": 742168
+    },
+    {
+      "name": "private_repo:wellcome_ms3563:LAT",
+      "category": "east_asian_rare",
+      "offset": 1840384,
+      "length": 6447
+    },
+    {
+      "name": "private_repo:wellcome_ms3563:LAT:REV",
+      "category": "east_asian_rare",
+      "offset": 1846848,
+      "length": 6447
+    },
+    {
+      "name": "private_repo:xuannu_qimen_2026:LAT",
+      "category": "east_asian_rare",
+      "offset": 1853312,
+      "length": 538034
+    },
+    {
+      "name": "private_repo:xuannu_qimen_2026:PINYIN",
+      "category": "east_asian_rare",
+      "offset": 2391360,
+      "length": 9575
+    },
+    {
+      "name": "private_repo:xuannu_qimen_2026:PINYIN:REV",
+      "category": "east_asian_rare",
+      "offset": 2400960,
+      "length": 9575
+    },
+    {
+      "name": "private_repo:xuannu_qimen_2026:WADEGILES",
+      "category": "east_asian_rare",
+      "offset": 2410560,
+      "length": 10721
+    },
+    {
+      "name": "private_repo:xuannu_qimen_2026:WADEGILES:REV",
+      "category": "east_asian_rare",
+      "offset": 2421312,
+      "length": 10721
+    },
+    {
+      "name": "ssot:qimen_tongzong_rb00023161:LAT",
+      "category": "east_asian_rare",
+      "offset": 2432064,
+      "length": 14949
+    },
+    {
+      "name": "ssot:qimen_tongzong_rb00023161:LAT:REV",
+      "category": "east_asian_rare",
+      "offset": 2447040,
+      "length": 14949
+    },
+    {
+      "name": "ssot:qimen_tongzong_rb00023161:PINYIN",
+      "category": "east_asian_rare",
+      "offset": 2462016,
+      "length": 1794
+    },
+    {
+      "name": "ssot:qimen_tongzong_rb00023161:PINYIN:REV",
+      "category": "east_asian_rare",
+      "offset": 2463872,
+      "length": 1794
+    },
+    {
+      "name": "ssot:qimen_tongzong_rb00023161:WADEGILES",
+      "category": "east_asian_rare",
+      "offset": 2465728,
+      "length": 1982
+    },
+    {
+      "name": "ssot:qimen_tongzong_rb00023161:WADEGILES:REV",
+      "category": "east_asian_rare",
+      "offset": 2467712,
+      "length": 1982
+    },
+    {
+      "name": "ssot:qimen_astrolabe_spec:LAT",
+      "category": "east_asian_rare",
+      "offset": 2469696,
+      "length": 1531
+    },
+    {
+      "name": "ssot:qimen_astrolabe_spec:LAT:REV",
+      "category": "east_asian_rare",
+      "offset": 2471232,
+      "length": 1531
+    },
+    {
+      "name": "ssot:qimen_astrolabe_spec:PINYIN",
+      "category": "east_asian_rare",
+      "offset": 2472768,
+      "length": 17147
+    },
+    {
+      "name": "ssot:qimen_astrolabe_spec:PINYIN:REV",
+      "category": "east_asian_rare",
+      "offset": 2489920,
+      "length": 17147
+    },
+    {
+      "name": "ssot:qimen_astrolabe_spec:WADEGILES",
+      "category": "east_asian_rare",
+      "offset": 2507072,
+      "length": 19351
+    },
+    {
+      "name": "ssot:qimen_astrolabe_spec:WADEGILES:REV",
+      "category": "east_asian_rare",
+      "offset": 2526464,
+      "length": 19351
+    },
+    {
+      "name": "ssot:xuannu_local_bundle:LAT",
+      "category": "east_asian_rare",
+      "offset": 2545856,
+      "length": 2795
+    },
+    {
+      "name": "ssot:xuannu_local_bundle:LAT:REV",
+      "category": "east_asian_rare",
+      "offset": 2548672,
+      "length": 2795
+    },
+    {
+      "name": "ssot:wujing_zongyao_and_classical_iroha:LAT",
+      "category": "east_asian_rare",
+      "offset": 2551488,
+      "length": 47665
+    },
+    {
+      "name": "ssot:wujing_zongyao_and_classical_iroha:LAT:REV",
+      "category": "east_asian_rare",
+      "offset": 2599168,
+      "length": 47665
+    },
+    {
+      "name": "ssot:wujing_zongyao_and_classical_iroha:PINYIN",
+      "category": "east_asian_rare",
+      "offset": 2646848,
+      "length": 8505
+    },
+    {
+      "name": "ssot:wujing_zongyao_and_classical_iroha:PINYIN:REV",
+      "category": "east_asian_rare",
+      "offset": 2655360,
+      "length": 8505
+    },
+    {
+      "name": "ssot:wujing_zongyao_and_classical_iroha:WADEGILES",
+      "category": "east_asian_rare",
+      "offset": 2663872,
+      "length": 9629
+    },
+    {
+      "name": "ssot:wujing_zongyao_and_classical_iroha:WADEGILES:REV",
+      "category": "east_asian_rare",
+      "offset": 2673536,
+      "length": 9629
+    },
+    {
+      "name": "ssot:shuishu_eap143_eap460:LAT",
+      "category": "east_asian_rare",
+      "offset": 2683200,
+      "length": 767445
+    },
+    {
+      "name": "harvest:diamond_sutra_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 3450688,
+      "length": 14549
+    },
+    {
+      "name": "harvest:diamond_sutra_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 3465280,
+      "length": 14549
+    },
+    {
+      "name": "harvest:diamond_sutra_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 3479872,
+      "length": 246299
+    },
+    {
+      "name": "harvest:diamond_sutra_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 3726208,
+      "length": 275660
+    },
+    {
+      "name": "harvest:diamond_sutra_gemmell_en:LAT",
+      "category": "sutra_koan",
+      "offset": 4001920,
+      "length": 126145
+    },
+    {
+      "name": "harvest:diamond_sutra_gemmell_en:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 4128128,
+      "length": 126145
+    },
+    {
+      "name": "harvest:wumenguan_mumonkan_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 4254336,
+      "length": 14611
+    },
+    {
+      "name": "harvest:wumenguan_mumonkan_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 4268992,
+      "length": 14611
+    },
+    {
+      "name": "harvest:wumenguan_mumonkan_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 4283648,
+      "length": 669254
+    },
+    {
+      "name": "harvest:wumenguan_mumonkan_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 4952960,
+      "length": 741342
+    },
+    {
+      "name": "harvest:biyanlu_blue_cliff_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 5694336,
+      "length": 410339
+    },
+    {
+      "name": "harvest:taoteching_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 6104704,
+      "length": 14618
+    },
+    {
+      "name": "harvest:taoteching_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 6119360,
+      "length": 14618
+    },
+    {
+      "name": "harvest:taoteching_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 6134016,
+      "length": 15305
+    },
+    {
+      "name": "harvest:taoteching_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 6149376,
+      "length": 15305
+    },
+    {
+      "name": "harvest:taoteching_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 6164736,
+      "length": 16953
+    },
+    {
+      "name": "harvest:taoteching_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 6181696,
+      "length": 16953
+    },
+    {
+      "name": "harvest:zhuangzi_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 6198656,
+      "length": 200695
+    },
+    {
+      "name": "harvest:iching_zhouyi_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 6399360,
+      "length": 14584
+    },
+    {
+      "name": "harvest:iching_zhouyi_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 6413952,
+      "length": 14584
+    },
+    {
+      "name": "harvest:iching_zhouyi_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 6428544,
+      "length": 58649
+    },
+    {
+      "name": "harvest:iching_zhouyi_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 6487232,
+      "length": 58649
+    },
+    {
+      "name": "harvest:iching_zhouyi_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 6545920,
+      "length": 66607
+    },
+    {
+      "name": "harvest:iching_zhouyi_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 6612544,
+      "length": 66607
+    },
+    {
+      "name": "harvest:suntzu_bingfa_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 6679168,
+      "length": 14607
+    },
+    {
+      "name": "harvest:suntzu_bingfa_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 6693824,
+      "length": 14607
+    },
+    {
+      "name": "harvest:suntzu_bingfa_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 6708480,
+      "length": 16426
+    },
+    {
+      "name": "harvest:suntzu_bingfa_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 6724928,
+      "length": 16426
+    },
+    {
+      "name": "harvest:suntzu_bingfa_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 6741376,
+      "length": 18660
+    },
+    {
+      "name": "harvest:suntzu_bingfa_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 6760064,
+      "length": 18660
+    },
+    {
+      "name": "harvest:suntzu_art_of_war_giles_en:LAT",
+      "category": "sutra_koan",
+      "offset": 6778752,
+      "length": 241426
+    },
+    {
+      "name": "harvest:liutao_wujing_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 7020224,
+      "length": 14546
+    },
+    {
+      "name": "harvest:liutao_wujing_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 7034816,
+      "length": 14546
+    },
+    {
+      "name": "harvest:liutao_wujing_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 7049408,
+      "length": 2558
+    },
+    {
+      "name": "harvest:liutao_wujing_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 7051968,
+      "length": 2558
+    },
+    {
+      "name": "harvest:liutao_wujing_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 7054528,
+      "length": 2839
+    },
+    {
+      "name": "harvest:liutao_wujing_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 7057408,
+      "length": 2839
+    },
+    {
+      "name": "harvest:sanshiliuji_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 7060288,
+      "length": 14549
+    },
+    {
+      "name": "harvest:sanshiliuji_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 7074880,
+      "length": 14549
+    },
+    {
+      "name": "harvest:sanshiliuji_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 7089472,
+      "length": 260392
+    },
+    {
+      "name": "harvest:sanshiliuji_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 7349888,
+      "length": 296742
+    },
+    {
+      "name": "harvest:huangdi_yinfujing_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 7646656,
+      "length": 14600
+    },
+    {
+      "name": "harvest:huangdi_yinfujing_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 7661312,
+      "length": 14600
+    },
+    {
+      "name": "harvest:huangdi_yinfujing_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 7675968,
+      "length": 20903
+    },
+    {
+      "name": "harvest:huangdi_yinfujing_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 7696896,
+      "length": 20903
+    },
+    {
+      "name": "harvest:huangdi_yinfujing_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 7717824,
+      "length": 23338
+    },
+    {
+      "name": "harvest:huangdi_yinfujing_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 7741184,
+      "length": 23338
+    },
+    {
+      "name": "harvest:baopuzi_daozang_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 7764544,
+      "length": 14543
+    },
+    {
+      "name": "harvest:baopuzi_daozang_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 7779136,
+      "length": 14543
+    },
+    {
+      "name": "harvest:baopuzi_daozang_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 7793728,
+      "length": 599646
+    },
+    {
+      "name": "harvest:baopuzi_daozang_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 8393408,
+      "length": 671305
+    },
+    {
+      "name": "harvest:huainanzi_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 9064768,
+      "length": 14607
+    },
+    {
+      "name": "harvest:huainanzi_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 9079424,
+      "length": 14607
+    },
+    {
+      "name": "harvest:huainanzi_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 9094080,
+      "length": 29778
+    },
+    {
+      "name": "harvest:huainanzi_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 9123904,
+      "length": 29778
+    },
+    {
+      "name": "harvest:huainanzi_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 9153728,
+      "length": 33464
+    },
+    {
+      "name": "harvest:huainanzi_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 9187200,
+      "length": 33464
+    },
+    {
+      "name": "harvest:bruno_de_la_causa:LAT",
+      "category": "hermetic_rare",
+      "offset": 9220672,
+      "length": 161769
+    },
+    {
+      "name": "harvest:bruno_de_la_causa:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 9382464,
+      "length": 161769
+    },
+    {
+      "name": "harvest:bruno_cena_de_le_ceneri:LAT",
+      "category": "hermetic_rare",
+      "offset": 9544256,
+      "length": 162151
+    },
+    {
+      "name": "harvest:bruno_cena_de_le_ceneri:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 9706432,
+      "length": 162151
+    },
+    {
+      "name": "harvest:bruno_infinito_universo:LAT",
+      "category": "hermetic_rare",
+      "offset": 9868608,
+      "length": 188431
+    },
+    {
+      "name": "harvest:bruno_infinito_universo:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 10057088,
+      "length": 188431
+    },
+    {
+      "name": "harvest:bruno_spaccio_bestia:LAT",
+      "category": "hermetic_rare",
+      "offset": 10245568,
+      "length": 166056
+    },
+    {
+      "name": "harvest:bruno_spaccio_bestia:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 10411648,
+      "length": 166056
+    },
+    {
+      "name": "harvest:bruno_cabala_pegaseo:LAT",
+      "category": "hermetic_rare",
+      "offset": 10577728,
+      "length": 435666
+    },
+    {
+      "name": "harvest:bruno_de_umbris_idearum_latin:LAT",
+      "category": "hermetic_rare",
+      "offset": 11013440,
+      "length": 565693
+    },
+    {
+      "name": "harvest:westcott_sefer_yetzirah_en:LAT",
+      "category": "hermetic_rare",
+      "offset": 11579136,
+      "length": 173646
+    },
+    {
+      "name": "harvest:westcott_sefer_yetzirah_en:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 11752832,
+      "length": 173646
+    },
+    {
+      "name": "harvest:mathers_kabbalah_unveiled_en:LAT",
+      "category": "hermetic_rare",
+      "offset": 11926528,
+      "length": 84695
+    },
+    {
+      "name": "harvest:mathers_kabbalah_unveiled_en:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 12011264,
+      "length": 84695
+    },
+    {
+      "name": "harvest:key_of_solomon_mathers_en:LAT",
+      "category": "hermetic_rare",
+      "offset": 12096000,
+      "length": 219239
+    },
+    {
+      "name": "harvest:mead_corpus_hermeticum_v1:LAT",
+      "category": "hermetic_rare",
+      "offset": 12315264,
+      "length": 186125
+    },
+    {
+      "name": "harvest:mead_corpus_hermeticum_v1:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 12501440,
+      "length": 186125
+    },
+    {
+      "name": "harvest:mead_corpus_hermeticum_v3:LAT",
+      "category": "hermetic_rare",
+      "offset": 12687616,
+      "length": 199761
+    },
+    {
+      "name": "harvest:mead_corpus_hermeticum_v3:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 12887424,
+      "length": 199761
+    },
+    {
+      "name": "harvest:dee_monas_euclid_preface:LAT",
+      "category": "hermetic_rare",
+      "offset": 13087232,
+      "length": 587572
+    },
+    {
+      "name": "repo:runepoem_oe.txt",
+      "category": "esoteric_222_archive",
+      "offset": 13674816,
+      "length": 2327
+    },
+    {
+      "name": "repo:runepoem_translit.txt",
+      "category": "esoteric_222_archive",
+      "offset": 13677184,
+      "length": 2533
+    },
+    {
+      "name": "repo:self_reliance.txt",
+      "category": "esoteric_222_archive",
+      "offset": 13679744,
+      "length": 41875
+    },
+    {
+      "name": "repo:solved_plaintext.txt",
+      "category": "esoteric_222_archive",
+      "offset": 13721664,
+      "length": 9101
+    },
+    {
+      "name": "repo:words_expanded.txt",
+      "category": "esoteric_222_archive",
+      "offset": 13730816,
+      "length": 4088
+    },
+    {
+      "name": "repo:agrippa_occult_philosophy_book1_1651jf.txt",
+      "category": "esoteric_222_archive",
+      "offset": 13734912,
+      "length": 275534
+    },
+    {
+      "name": "repo:agrippa_occult_philosophy_book2_1651jf.txt",
+      "category": "esoteric_222_archive",
+      "offset": 14010496,
+      "length": 210341
+    },
+    {
+      "name": "repo:agrippa_occult_philosophy_book3_1651jf.txt",
+      "category": "esoteric_222_archive",
+      "offset": 14220864,
+      "length": 349221
+    },
+    {
+      "name": "repo:blavatsky_secret_doctrine_v1.txt",
+      "category": "esoteric_222_archive",
+      "offset": 14570112,
+      "length": 1413842
+    },
+    {
+      "name": "repo:cicada_2012_2013_puzzle_texts.txt",
+      "category": "esoteric_222_archive",
+      "offset": 15984000,
+      "length": 1250
+    },
+    {
+      "name": "repo:cicada_koans_and_lp_sections.txt",
+      "category": "esoteric_222_archive",
+      "offset": 15985280,
+      "length": 3067
+    },
+    {
+      "name": "repo:cicada_pgp_messages.txt",
+      "category": "esoteric_222_archive",
+      "offset": 15988352,
+      "length": 1385
+    },
+    {
+      "name": "repo:crowley_book_of_lies_clean.txt",
+      "category": "esoteric_222_archive",
+      "offset": 15989760,
+      "length": 43175
+    },
+    {
+      "name": "repo:crowley_book_of_the_law_hermetic.txt",
+      "category": "esoteric_222_archive",
+      "offset": 16032960,
+      "length": 22176
+    },
+    {
+      "name": "repo:crowley_liber777_clean.txt",
+      "category": "esoteric_222_archive",
+      "offset": 16055168,
+      "length": 82444
+    },
+    {
+      "name": "repo:dante_inferno_cary.txt",
+      "category": "esoteric_222_archive",
+      "offset": 16137664,
+      "length": 147154
+    },
+    {
+      "name": "repo:dante_inferno_longfellow.txt",
+      "category": "esoteric_222_archive",
+      "offset": 16284864,
+      "length": 456721
+    },
+    {
+      "name": "repo:declaration_of_independence.txt",
+      "category": "esoteric_222_archive",
+      "offset": 16741632,
+      "length": 8076
+    },
+    {
+      "name": "repo:emerson_essays_first_series.txt",
+      "category": "esoteric_222_archive",
+      "offset": 16749760,
+      "length": 310029
+    },
+    {
+      "name": "repo:emerson_essays_second_series.txt",
+      "category": "esoteric_222_archive",
+      "offset": 17059840,
+      "length": 247121
+    },
+    {
+      "name": "repo:homer_odyssey_butler.txt",
+      "category": "esoteric_222_archive",
+      "offset": 17307008,
+      "length": 498058
+    },
+    {
+      "name": "repo:kjb_ecclesiastes.txt",
+      "category": "esoteric_222_archive",
+      "offset": 17805120,
+      "length": 20430
+    },
+    {
+      "name": "repo:kjb_genesis.txt",
+      "category": "esoteric_222_archive",
+      "offset": 17825600,
+      "length": 143407
+    },
+    {
+      "name": "repo:kjb_gospel_john.txt",
+      "category": "esoteric_222_archive",
+      "offset": 17969024,
+      "length": 70696
+    },
+    {
+      "name": "repo:kjb_psalms.txt",
+      "category": "esoteric_222_archive",
+      "offset": 18039744,
+      "length": 162110
+    },
+    {
+      "name": "repo:kjb_revelation.txt",
+      "category": "esoteric_222_archive",
+      "offset": 18201856,
+      "length": 44743
+    },
+    {
+      "name": "repo:levi_history_of_magic.txt",
+      "category": "esoteric_222_archive",
+      "offset": 18246656,
+      "length": 801435
+    },
+    {
+      "name": "repo:lovecraft_call_of_cthulhu.txt",
+      "category": "esoteric_222_archive",
+      "offset": 19048128,
+      "length": 53653
+    },
+    {
+      "name": "repo:lovecraft_charles_dexter_ward.txt",
+      "category": "esoteric_222_archive",
+      "offset": 19101824,
+      "length": 198432
+    },
+    {
+      "name": "repo:lovecraft_colour_out_of_space.txt",
+      "category": "esoteric_222_archive",
+      "offset": 19300288,
+      "length": 52252
+    },
+    {
+      "name": "repo:lovecraft_dunwich_horror.txt",
+      "category": "esoteric_222_archive",
+      "offset": 19352576,
+      "length": 76429
+    },
+    {
+      "name": "repo:lovecraft_mountains_madness.txt",
+      "category": "esoteric_222_archive",
+      "offset": 19429056,
+      "length": 186768
+    },
+    {
+      "name": "repo:lovecraft_shunned_house.txt",
+      "category": "esoteric_222_archive",
+      "offset": 19615872,
+      "length": 48670
+    },
+    {
+      "name": "repo:lp1_english_forward.txt",
+      "category": "esoteric_222_archive",
+      "offset": 19664576,
+      "length": 3015
+    },
+    {
+      "name": "repo:lp1_english_reversed.txt",
+      "category": "esoteric_222_archive",
+      "offset": 19667648,
+      "length": 3015
+    },
+    {
+      "name": "repo:mabinogion_vol1_guest_edwards_ed.txt",
+      "category": "esoteric_222_archive",
+      "offset": 19670720,
+      "length": 132028
+    },
+    {
+      "name": "repo:mabinogion_vol2_guest_edwards_ed.txt",
+      "category": "esoteric_222_archive",
+      "offset": 19802752,
+      "length": 142826
+    },
+    {
+      "name": "repo:magna_carta.txt",
+      "category": "esoteric_222_archive",
+      "offset": 19945600,
+      "length": 59983
+    },
+    {
+      "name": "repo:manly_hall_initiates_flame.txt",
+      "category": "esoteric_222_archive",
+      "offset": 20005632,
+      "length": 55838
+    },
+    {
+      "name": "repo:melville_moby_dick.txt",
+      "category": "esoteric_222_archive",
+      "offset": 20061504,
+      "length": 905601
+    },
+    {
+      "name": "repo:plato_republic_jowett.txt",
+      "category": "esoteric_222_archive",
+      "offset": 20967168,
+      "length": 892536
+    },
+    {
+      "name": "repo:poe_complete_works.txt",
+      "category": "esoteric_222_archive",
+      "offset": 21859712,
+      "length": 1911789
+    },
+    {
+      "name": "repo:poe_tales_vol2.txt",
+      "category": "esoteric_222_archive",
+      "offset": 23771520,
+      "length": 411920
+    },
+    {
+      "name": "repo:shakespeare_hamlet.txt",
+      "category": "esoteric_222_archive",
+      "offset": 24183488,
+      "length": 128090
+    },
+    {
+      "name": "repo:shakespeare_tempest.txt",
+      "category": "esoteric_222_archive",
+      "offset": 24311616,
+      "length": 88077
+    },
+    {
+      "name": "repo:us_constitution.txt",
+      "category": "esoteric_222_archive",
+      "offset": 24399744,
+      "length": 21351
+    },
+    {
+      "name": "repo:aesop_fables.txt",
+      "category": "esoteric_222_archive",
+      "offset": 24421120,
+      "length": 170721
+    },
+    {
+      "name": "repo:arabian_nights_burton_v1.txt",
+      "category": "esoteric_222_archive",
+      "offset": 24591872,
+      "length": 720867
+    },
+    {
+      "name": "repo:arabian_nights_lane.txt",
+      "category": "esoteric_222_archive",
+      "offset": 25312768,
+      "length": 1083003
+    },
+    {
+      "name": "repo:aristotle_nicomachean_ethics.txt",
+      "category": "esoteric_222_archive",
+      "offset": 26395776,
+      "length": 489983
+    },
+    {
+      "name": "repo:bacon_novum_organum.txt",
+      "category": "esoteric_222_archive",
+      "offset": 26885760,
+      "length": 423722
+    },
+    {
+      "name": "repo:bhagavad_gita_arnold.txt",
+      "category": "esoteric_222_archive",
+      "offset": 27309504,
+      "length": 101023
+    },
+    {
+      "name": "repo:bible_douay_rheims.txt",
+      "category": "esoteric_222_archive",
+      "offset": 27410560,
+      "length": 3821136
+    },
+    {
+      "name": "repo:blavatsky_secret_doctrine_v2.txt",
+      "category": "esoteric_222_archive",
+      "offset": 31231744,
+      "length": 1684067
+    },
+    {
+      "name": "repo:bunyan_pilgrims_progress.txt",
+      "category": "esoteric_222_archive",
+      "offset": 32915840,
+      "length": 230924
+    },
+    {
+      "name": "repo:carroll_sylvie_and_bruno.txt",
+      "category": "esoteric_222_archive",
+      "offset": 33146816,
+      "length": 277085
+    },
+    {
+      "name": "repo:cervantes_don_quixote_ormsby.txt",
+      "category": "esoteric_222_archive",
+      "offset": 33423936,
+      "length": 1717355
+    },
+    {
+      "name": "repo:cicero_tusculan_disputations.txt",
+      "category": "esoteric_222_archive",
+      "offset": 35141312,
+      "length": 779628
+    },
+    {
+      "name": "repo:dequincey_opium_eater.txt",
+      "category": "esoteric_222_archive",
+      "offset": 35920960,
+      "length": 178793
+    },
+    {
+      "name": "repo:gibbon_decline_fall_v1.txt",
+      "category": "esoteric_222_archive",
+      "offset": 36099776,
+      "length": 857348
+    },
+    {
+      "name": "repo:goethe_faust_taylor.txt",
+      "category": "esoteric_222_archive",
+      "offset": 36957184,
+      "length": 175557
+    },
+    {
+      "name": "repo:gospel_of_buddha_carus.txt",
+      "category": "esoteric_222_archive",
+      "offset": 37132800,
+      "length": 373639
+    },
+    {
+      "name": "repo:grimm_fairy_tales.txt",
+      "category": "esoteric_222_archive",
+      "offset": 37506496,
+      "length": 389746
+    },
+    {
+      "name": "repo:herodotus_histories.txt",
+      "category": "esoteric_222_archive",
+      "offset": 37896256,
+      "length": 163829
+    },
+    {
+      "name": "repo:hesiod_theogony_works.txt",
+      "category": "esoteric_222_archive",
+      "offset": 38060096,
+      "length": 384328
+    },
+    {
+      "name": "repo:homer_iliad.txt",
+      "category": "esoteric_222_archive",
+      "offset": 38444480,
+      "length": 612882
+    },
+    {
+      "name": "repo:kant_critique_pure_reason.txt",
+      "category": "esoteric_222_archive",
+      "offset": 39057408,
+      "length": 993160
+    },
+    {
+      "name": "repo:kjb_ezekiel.txt",
+      "category": "esoteric_222_archive",
+      "offset": 40050624,
+      "length": 163305
+    },
+    {
+      "name": "repo:kjb_isaiah.txt",
+      "category": "esoteric_222_archive",
+      "offset": 40213952,
+      "length": 155431
+    },
+    {
+      "name": "repo:kjb_job.txt",
+      "category": "esoteric_222_archive",
+      "offset": 40369408,
+      "length": 83348
+    },
+    {
+      "name": "repo:leibniz_theodicy.txt",
+      "category": "esoteric_222_archive",
+      "offset": 40452800,
+      "length": 825301
+    },
+    {
+      "name": "repo:lucretius_nature_things.txt",
+      "category": "esoteric_222_archive",
+      "offset": 41278144,
+      "length": 323002
+    },
+    {
+      "name": "repo:mahabharata_v1_ganguli.txt",
+      "category": "esoteric_222_archive",
+      "offset": 41601152,
+      "length": 665877
+    },
+    {
+      "name": "repo:mill_on_liberty.txt",
+      "category": "esoteric_222_archive",
+      "offset": 42267072,
+      "length": 250146
+    },
+    {
+      "name": "repo:milton_paradise_regained.txt",
+      "category": "esoteric_222_archive",
+      "offset": 42517248,
+      "length": 80612
+    },
+    {
+      "name": "repo:nietzsche_twilight_idols.txt",
+      "category": "esoteric_222_archive",
+      "offset": 42597888,
+      "length": 328796
+    },
+    {
+      "name": "repo:ovid_metamorphoses.txt",
+      "category": "esoteric_222_archive",
+      "offset": 42926720,
+      "length": 536554
+    },
+    {
+      "name": "repo:ovid_metamorphoses_viii_xv.txt",
+      "category": "esoteric_222_archive",
+      "offset": 43463296,
+      "length": 593283
+    },
+    {
+      "name": "repo:paine_age_of_reason.txt",
+      "category": "esoteric_222_archive",
+      "offset": 44056640,
+      "length": 315015
+    },
+    {
+      "name": "repo:paine_common_sense.txt",
+      "category": "esoteric_222_archive",
+      "offset": 44371712,
+      "length": 98641
+    },
+    {
+      "name": "repo:plato_symposium.txt",
+      "category": "esoteric_222_archive",
+      "offset": 44470400,
+      "length": 147576
+    },
+    {
+      "name": "repo:plato_timaeus.txt",
+      "category": "esoteric_222_archive",
+      "offset": 44617984,
+      "length": 321376
+    },
+    {
+      "name": "repo:schopenhauer_world_will.txt",
+      "category": "esoteric_222_archive",
+      "offset": 44939392,
+      "length": 856861
+    },
+    {
+      "name": "repo:shelley_frankenstein.txt",
+      "category": "esoteric_222_archive",
+      "offset": 45796288,
+      "length": 332220
+    },
+    {
+      "name": "repo:stoker_dracula.txt",
+      "category": "esoteric_222_archive",
+      "offset": 46128512,
+      "length": 627852
+    },
+    {
+      "name": "repo:suetonius_twelve_caesars.txt",
+      "category": "esoteric_222_archive",
+      "offset": 46756416,
+      "length": 1031948
+    },
+    {
+      "name": "repo:tao_te_ching_legge.txt",
+      "category": "esoteric_222_archive",
+      "offset": 47788416,
+      "length": 56484
+    },
+    {
+      "name": "repo:thucydides_peloponnesian_war.txt",
+      "category": "esoteric_222_archive",
+      "offset": 47844928,
+      "length": 900726
+    },
+    {
+      "name": "repo:tyndale_new_testament.txt",
+      "category": "esoteric_222_archive",
+      "offset": 48745664,
+      "length": 1338204
+    },
+    {
+      "name": "repo:upanishads_hume.txt",
+      "category": "esoteric_222_archive",
+      "offset": 50083904,
+      "length": 90514
+    },
+    {
+      "name": "repo:virgil_aeneid_dryden.txt",
+      "category": "esoteric_222_archive",
+      "offset": 50174464,
+      "length": 463511
+    },
+    {
+      "name": "repo:virgil_aeneid_latin.txt",
+      "category": "esoteric_222_archive",
+      "offset": 50638016,
+      "length": 373868
+    },
+    {
+      "name": "repo:voltaire_candide.txt",
+      "category": "esoteric_222_archive",
+      "offset": 51011904,
+      "length": 164266
+    },
+    {
+      "name": "ext:voltaire_candide",
+      "category": "esoteric_222_archive",
+      "offset": 51176192,
+      "length": 149610
+    },
+    {
+      "name": "ext:thucydides_crawley",
+      "category": "esoteric_222_archive",
+      "offset": 51325824,
+      "length": 886037
+    },
+    {
+      "name": "ext:virgil_aeneid_dryden",
+      "category": "esoteric_222_archive",
+      "offset": 52211904,
+      "length": 448863
+    },
+    {
+      "name": "ext:nietzsche_zarathustra",
+      "category": "esoteric_222_archive",
+      "offset": 52660800,
+      "length": 464857
+    },
+    {
+      "name": "ext:nietzsche_bge",
+      "category": "esoteric_222_archive",
+      "offset": 53125696,
+      "length": 290077
+    },
+    {
+      "name": "ext:carroll_alice",
+      "category": "esoteric_222_archive",
+      "offset": 53415808,
+      "length": 102582
+    },
+    {
+      "name": "ext:carroll_looking_glass",
+      "category": "esoteric_222_archive",
+      "offset": 53518400,
+      "length": 115526
+    },
+    {
+      "name": "ext:dickens_two_cities",
+      "category": "esoteric_222_archive",
+      "offset": 53633984,
+      "length": 557074
+    },
+    {
+      "name": "ext:abbott_flatland",
+      "category": "esoteric_222_archive",
+      "offset": 54191104,
+      "length": 147860
+    },
+    {
+      "name": "ext:wells_time_machine",
+      "category": "esoteric_222_archive",
+      "offset": 54339008,
+      "length": 134244
+    },
+    {
+      "name": "ext:blake_songs_heaven_hell",
+      "category": "esoteric_222_archive",
+      "offset": 54473280,
+      "length": 21367
+    },
+    {
+      "name": "ext:thoreau_walden",
+      "category": "esoteric_222_archive",
+      "offset": 54494656,
+      "length": 472460
+    },
+    {
+      "name": "ext:marcus_aurelius_meditations",
+      "category": "esoteric_222_archive",
+      "offset": 54967168,
+      "length": 293788
+    },
+    {
+      "name": "ext:plato_republic",
+      "category": "esoteric_222_archive",
+      "offset": 55260992,
+      "length": 892536
+    },
+    {
+      "name": "ext:milton_paradise_lost",
+      "category": "esoteric_222_archive",
+      "offset": 56153536,
+      "length": 343553
+    },
+    {
+      "name": "ext:chesterton_orthodoxy",
+      "category": "esoteric_222_archive",
+      "offset": 56497152,
+      "length": 266492
+    },
+    {
+      "name": "ext:poe_raven_tales",
+      "category": "esoteric_222_archive",
+      "offset": 56763648,
+      "length": 390109
+    },
+    {
+      "name": "special:pep20_this_x12",
+      "category": "esoteric_222_archive",
+      "offset": 57153792,
+      "length": 7728
+    },
+    {
+      "name": "special:lp1_solved_x4",
+      "category": "esoteric_222_archive",
+      "offset": 57161536,
+      "length": 11856
+    },
+    {
+      "name": "ext:bacon_advancement_learning",
+      "category": "esoteric_222_archive",
+      "offset": 57173440,
+      "length": 366951
+    },
+    {
+      "name": "ext:bacon_essays",
+      "category": "esoteric_222_archive",
+      "offset": 57540416,
+      "length": 222005
+    },
+    {
+      "name": "ext:bacon_new_atlantis",
+      "category": "esoteric_222_archive",
+      "offset": 57762432,
+      "length": 64072
+    },
+    {
+      "name": "ext:bierce_devils_dictionary",
+      "category": "esoteric_222_archive",
+      "offset": 57826560,
+      "length": 265823
+    },
+    {
+      "name": "ext:blake_songs",
+      "category": "esoteric_222_archive",
+      "offset": 58092416,
+      "length": 21367
+    },
+    {
+      "name": "ext:boethius_consolation",
+      "category": "esoteric_222_archive",
+      "offset": 58113792,
+      "length": 180244
+    },
+    {
+      "name": "ext:browne_religio_hydriotaphia_cyrus",
+      "category": "esoteric_222_archive",
+      "offset": 58294080,
+      "length": 257495
+    },
+    {
+      "name": "ext:bunyan_pilgrims_progress",
+      "category": "esoteric_222_archive",
+      "offset": 58551616,
+      "length": 216203
+    },
+    {
+      "name": "ext:cervantes_don_quixote",
+      "category": "esoteric_222_archive",
+      "offset": 58767872,
+      "length": 1702708
+    },
+    {
+      "name": "ext:chambers_king_in_yellow",
+      "category": "esoteric_222_archive",
+      "offset": 60470592,
+      "length": 293529
+    },
+    {
+      "name": "ext:conrad_heart_of_darkness",
+      "category": "esoteric_222_archive",
+      "offset": 60764160,
+      "length": 155444
+    },
+    {
+      "name": "ext:dante_divine_comedy_longfellow",
+      "category": "esoteric_222_archive",
+      "offset": 60919616,
+      "length": 456721
+    },
+    {
+      "name": "ext:darwin_origin_species",
+      "category": "esoteric_222_archive",
+      "offset": 61376384,
+      "length": 716868
+    },
+    {
+      "name": "ext:defoe_robinson_crusoe",
+      "category": "esoteric_222_archive",
+      "offset": 62093312,
+      "length": 457007
+    },
+    {
+      "name": "ext:descartes_method",
+      "category": "esoteric_222_archive",
+      "offset": 62550336,
+      "length": 97478
+    },
+    {
+      "name": "ext:doyle_sherlock_adventures",
+      "category": "esoteric_222_archive",
+      "offset": 62647872,
+      "length": 412283
+    },
+    {
+      "name": "ext:doyle_sherlock_hound",
+      "category": "esoteric_222_archive",
+      "offset": 63060160,
+      "length": 235179
+    },
+    {
+      "name": "ext:doyle_sherlock_memoirs",
+      "category": "esoteric_222_archive",
+      "offset": 63295360,
+      "length": 379256
+    },
+    {
+      "name": "ext:doyle_sherlock_return_dancing_men",
+      "category": "esoteric_222_archive",
+      "offset": 63674624,
+      "length": 449217
+    },
+    {
+      "name": "ext:doyle_sherlock_scarlet",
+      "category": "esoteric_222_archive",
+      "offset": 64123904,
+      "length": 177708
+    },
+    {
+      "name": "ext:dunsany_gods_of_pegumb",
+      "category": "esoteric_222_archive",
+      "offset": 64301632,
+      "length": 60348
+    },
+    {
+      "name": "ext:emerson_essays_1",
+      "category": "esoteric_222_archive",
+      "offset": 64361984,
+      "length": 396108
+    },
+    {
+      "name": "ext:hobbes_leviathan",
+      "category": "esoteric_222_archive",
+      "offset": 64758144,
+      "length": 897067
+    },
+    {
+      "name": "ext:homer_iliad_lang",
+      "category": "esoteric_222_archive",
+      "offset": 65655232,
+      "length": 805422
+    },
+    {
+      "name": "ext:homer_odyssey_butler",
+      "category": "esoteric_222_archive",
+      "offset": 66460672,
+      "length": 498058
+    },
+    {
+      "name": "ext:hume_human_understanding",
+      "category": "esoteric_222_archive",
+      "offset": 66958784,
+      "length": 260921
+    },
+    {
+      "name": "ext:joyce_dubliners",
+      "category": "esoteric_222_archive",
+      "offset": 67219712,
+      "length": 273004
+    },
+    {
+      "name": "ext:kafka_metamorphosis",
+      "category": "esoteric_222_archive",
+      "offset": 67492736,
+      "length": 88646
+    },
+    {
+      "name": "ext:kant_pure_reason",
+      "category": "esoteric_222_archive",
+      "offset": 67581440,
+      "length": 978484
+    },
+    {
+      "name": "ext:kjv_complete",
+      "category": "esoteric_222_archive",
+      "offset": 68559936,
+      "length": 3013637
+    },
+    {
+      "name": "ext:locke_human_understanding",
+      "category": "esoteric_222_archive",
+      "offset": 71573632,
+      "length": 623845
+    },
+    {
+      "name": "ext:lucretius_nature_things",
+      "category": "esoteric_222_archive",
+      "offset": 72197504,
+      "length": 308315
+    },
+    {
+      "name": "ext:machen_great_god_pan",
+      "category": "esoteric_222_archive",
+      "offset": 72505856,
+      "length": 87499
+    },
+    {
+      "name": "ext:marcus_aurelius",
+      "category": "esoteric_222_archive",
+      "offset": 72593408,
+      "length": 293788
+    },
+    {
+      "name": "ext:melville_bartleby_piazza",
+      "category": "esoteric_222_archive",
+      "offset": 72887232,
+      "length": 347874
+    },
+    {
+      "name": "ext:more_utopia",
+      "category": "esoteric_222_archive",
+      "offset": 73235136,
+      "length": 176447
+    },
+    {
+      "name": "ext:poe_tales",
+      "category": "esoteric_222_archive",
+      "offset": 73411584,
+      "length": 390109
+    },
+    {
+      "name": "ext:poe_works_v2_gold_bug",
+      "category": "esoteric_222_archive",
+      "offset": 73801728,
+      "length": 411920
+    },
+    {
+      "name": "ext:poe_works_v3",
+      "category": "esoteric_222_archive",
+      "offset": 74213696,
+      "length": 427200
+    },
+    {
+      "name": "ext:poe_works_v4",
+      "category": "esoteric_222_archive",
+      "offset": 74640960,
+      "length": 375945
+    },
+    {
+      "name": "ext:poe_works_v5",
+      "category": "esoteric_222_archive",
+      "offset": 75016960,
+      "length": 306776
+    },
+    {
+      "name": "ext:r12c2_apuleius_golden_ass",
+      "category": "esoteric_222_archive",
+      "offset": 75323776,
+      "length": 330167
+    },
+    {
+      "name": "ext:r12c2_aquinas_summa1",
+      "category": "esoteric_222_archive",
+      "offset": 75653952,
+      "length": 2073852
+    },
+    {
+      "name": "ext:r12c2_augustine_city_of_god",
+      "category": "esoteric_222_archive",
+      "offset": 77727808,
+      "length": 961080
+    },
+    {
+      "name": "ext:r12c2_boehme_aurora",
+      "category": "esoteric_222_archive",
+      "offset": 78688896,
+      "length": 152011
+    },
+    {
+      "name": "ext:r12c2_bruno_heroic",
+      "category": "esoteric_222_archive",
+      "offset": 78840960,
+      "length": 114911
+    },
+    {
+      "name": "ext:r12c2_enoch_charles",
+      "category": "esoteric_222_archive",
+      "offset": 78955904,
+      "length": 180254
+    },
+    {
+      "name": "ext:r12c2_frazer_golden_bough",
+      "category": "esoteric_222_archive",
+      "offset": 79136192,
+      "length": 1702261
+    },
+    {
+      "name": "ext:r12c2_ginsburg_kabbalah",
+      "category": "esoteric_222_archive",
+      "offset": 80838464,
+      "length": 200548
+    },
+    {
+      "name": "ext:r12c2_inge_mysticism",
+      "category": "esoteric_222_archive",
+      "offset": 81039040,
+      "length": 192486
+    },
+    {
+      "name": "ext:r12c2_james_varieties",
+      "category": "esoteric_222_archive",
+      "offset": 81231552,
+      "length": 809575
+    },
+    {
+      "name": "ext:r12c2_kempis_imitation",
+      "category": "esoteric_222_archive",
+      "offset": 82041152,
+      "length": 255276
+    },
+    {
+      "name": "ext:r12c2_plato_phaedo",
+      "category": "esoteric_222_archive",
+      "offset": 82296448,
+      "length": 172708
+    },
+    {
+      "name": "ext:r12c2_plato_phaedrus",
+      "category": "esoteric_222_archive",
+      "offset": 82469184,
+      "length": 158435
+    },
+    {
+      "name": "ext:r12c2_plotinus_enneads",
+      "category": "esoteric_222_archive",
+      "offset": 82627648,
+      "length": 205007
+    },
+    {
+      "name": "ext:r12c2_plotinus_select",
+      "category": "esoteric_222_archive",
+      "offset": 82832704,
+      "length": 89772
+    },
+    {
+      "name": "ext:r12c2_seneca_letters",
+      "category": "esoteric_222_archive",
+      "offset": 82922496,
+      "length": 449519
+    },
+    {
+      "name": "ext:r12c2_swedenborg_divine_love",
+      "category": "esoteric_222_archive",
+      "offset": 83372032,
+      "length": 128243
+    },
+    {
+      "name": "ext:r12c2_swedenborg_heaven_hell",
+      "category": "esoteric_222_archive",
+      "offset": 83500288,
+      "length": 19677
+    },
+    {
+      "name": "ext:r12c2_swedenborg_new_jerusalem",
+      "category": "esoteric_222_archive",
+      "offset": 83520000,
+      "length": 472477
+    },
+    {
+      "name": "ext:r12c2_underhill_mysticism",
+      "category": "esoteric_222_archive",
+      "offset": 83992512,
+      "length": 381925
+    },
+    {
+      "name": "ext:r12c2_underhill_practical",
+      "category": "esoteric_222_archive",
+      "offset": 84374464,
+      "length": 191022
+    },
+    {
+      "name": "ext:r12c2_william_law_call",
+      "category": "esoteric_222_archive",
+      "offset": 84565504,
+      "length": 350312
+    },
+    {
+      "name": "ext:russell_problems_philosophy",
+      "category": "esoteric_222_archive",
+      "offset": 84915840,
+      "length": 186494
+    },
+    {
+      "name": "ext:shakespeare_complete",
+      "category": "esoteric_222_archive",
+      "offset": 85102336,
+      "length": 3868434
+    },
+    {
+      "name": "ext:shelley_frankenstein",
+      "category": "esoteric_222_archive",
+      "offset": 88970816,
+      "length": 317825
+    },
+    {
+      "name": "ext:spinoza_ethics",
+      "category": "esoteric_222_archive",
+      "offset": 89288704,
+      "length": 370821
+    },
+    {
+      "name": "ext:stevenson_jekyll_hyde",
+      "category": "esoteric_222_archive",
+      "offset": 89659584,
+      "length": 102645
+    },
+    {
+      "name": "ext:stevenson_treasure_island",
+      "category": "esoteric_222_archive",
+      "offset": 89762240,
+      "length": 262421
+    },
+    {
+      "name": "ext:stoker_dracula",
+      "category": "esoteric_222_archive",
+      "offset": 90024704,
+      "length": 613205
+    },
+    {
+      "name": "ext:swift_gulliver",
+      "category": "esoteric_222_archive",
+      "offset": 90637952,
+      "length": 437225
+    },
+    {
+      "name": "ext:twain_mysterious_stranger",
+      "category": "esoteric_222_archive",
+      "offset": 91075200,
+      "length": 164069
+    },
+    {
+      "name": "ext:us_founding_documents",
+      "category": "esoteric_222_archive",
+      "offset": 91239296,
+      "length": 8076
+    },
+    {
+      "name": "ext:verne_20000_leagues",
+      "category": "esoteric_222_archive",
+      "offset": 91247424,
+      "length": 442588
+    },
+    {
+      "name": "ext:verne_80_days",
+      "category": "esoteric_222_archive",
+      "offset": 91690048,
+      "length": 275361
+    },
+    {
+      "name": "ext:verne_journey_center_earth",
+      "category": "esoteric_222_archive",
+      "offset": 91965440,
+      "length": 363256
+    },
+    {
+      "name": "ext:wells_country_of_the_blind",
+      "category": "esoteric_222_archive",
+      "offset": 92328704,
+      "length": 664248
+    },
+    {
+      "name": "ext:wells_invisible_man",
+      "category": "esoteric_222_archive",
+      "offset": 92992960,
+      "length": 200627
+    },
+    {
+      "name": "ext:wells_island_dr_moreau",
+      "category": "esoteric_222_archive",
+      "offset": 93193600,
+      "length": 177465
+    },
+    {
+      "name": "ext:wells_war_of_the_worlds",
+      "category": "esoteric_222_archive",
+      "offset": 93371072,
+      "length": 251346
+    },
+    {
+      "name": "ext:whitman_leaves_of_grass",
+      "category": "esoteric_222_archive",
+      "offset": 93622464,
+      "length": 510423
+    },
+    {
+      "name": "ext:wilde_dorian_gray",
+      "category": "esoteric_222_archive",
+      "offset": 94132928,
+      "length": 316235
+    },
+    {
+      "name": "w2c:cicada_tao_te_ching_legge",
+      "category": "esoteric_222_archive",
+      "offset": 94449216,
+      "length": 41771
+    },
+    {
+      "name": "w2c:cicada_dhammapada_muller",
+      "category": "esoteric_222_archive",
+      "offset": 94491008,
+      "length": 47676
+    },
+    {
+      "name": "w2c:cicada_upanishads_paramananda",
+      "category": "esoteric_222_archive",
+      "offset": 94538688,
+      "length": 75881
+    },
+    {
+      "name": "w2c:cicada_mabinogion_guest",
+      "category": "esoteric_222_archive",
+      "offset": 94614592,
+      "length": 413413
+    },
+    {
+      "name": "w2c:cicada_prose_edda_brodeur",
+      "category": "esoteric_222_archive",
+      "offset": 95028032,
+      "length": 262877
+    },
+    {
+      "name": "w2c:cicada_poetic_edda_bellows",
+      "category": "esoteric_222_archive",
+      "offset": 95290944,
+      "length": 35825
+    },
+    {
+      "name": "w2c:cicada_volsunga_saga_morris",
+      "category": "esoteric_222_archive",
+      "offset": 95326784,
+      "length": 220004
+    },
+    {
+      "name": "w2c:cicada_beowulf_gumummere",
+      "category": "esoteric_222_archive",
+      "offset": 95546816,
+      "length": 168670
+    },
+    {
+      "name": "w2c:cicada_kalevala_crawford",
+      "category": "esoteric_222_archive",
+      "offset": 95715520,
+      "length": 602442
+    },
+    {
+      "name": "w2c:cicada_gilgamesh_langdon",
+      "category": "esoteric_222_archive",
+      "offset": 96318016,
+      "length": 154941
+    },
+    {
+      "name": "w2c:cicada_egyptian_book_of_dead_budge",
+      "category": "esoteric_222_archive",
+      "offset": 96472960,
+      "length": 51305
+    },
+    {
+      "name": "w2c:cicada_blake_poems_complete",
+      "category": "esoteric_222_archive",
+      "offset": 96524288,
+      "length": 26166
+    },
+    {
+      "name": "w2c:cicada_blake_jerusalem_milton",
+      "category": "esoteric_222_archive",
+      "offset": 96550464,
+      "length": 18761
+    },
+    {
+      "name": "w2c:cicada_agrippa_three_books_occult",
+      "category": "esoteric_222_archive",
+      "offset": 96569280,
+      "length": 132299
+    },
+    {
+      "name": "w2c:cicada_mead_thrice_greatest_hermes_v2",
+      "category": "esoteric_222_archive",
+      "offset": 96701632,
+      "length": 82233
+    },
+    {
+      "name": "w2c:cicada_levi_transcendental_magic",
+      "category": "esoteric_222_archive",
+      "offset": 96783872,
+      "length": 8722
+    },
+    {
+      "name": "w2c:cicada_blavatsky_isis_unveiled_1",
+      "category": "esoteric_222_archive",
+      "offset": 96792640,
+      "length": 499770
+    },
+    {
+      "name": "w2c:cicada_crowley_book_of_lies",
+      "category": "esoteric_222_archive",
+      "offset": 97292416,
+      "length": 804533
+    },
+    {
+      "name": "w2c:cicada_gurdjieff_ouspensky_tertium_organum",
+      "category": "esoteric_222_archive",
+      "offset": 98096960,
+      "length": 449736
+    },
+    {
+      "name": "w2c:cicada_joyce_ulysses",
+      "category": "esoteric_222_archive",
+      "offset": 98546752,
+      "length": 1128603
+    },
+    {
+      "name": "w2c:cicada_borges_adj_ciphers_trithemius_wilkins",
+      "category": "esoteric_222_archive",
+      "offset": 99675392,
+      "length": 52730
+    },
+    {
+      "name": "w2c:cicada_babbage_passages_philosopher",
+      "category": "esoteric_222_archive",
+      "offset": 99728128,
+      "length": 636930
+    },
+    {
+      "name": "w2c:cicada_coleridge_kubla_ancient_mariner",
+      "category": "esoteric_222_archive",
+      "offset": 100365120,
+      "length": 14523
+    },
+    {
+      "name": "w2c:cicada_shelley_prometheus_unbound",
+      "category": "esoteric_222_archive",
+      "offset": 100379648,
+      "length": 106682
+    },
+    {
+      "name": "w2c:cicada_yeats_wind_among_reeds",
+      "category": "esoteric_222_archive",
+      "offset": 100486336,
+      "length": 329719
+    },
+    {
+      "name": "w2c:cicada_de_quincey_opium_eater",
+      "category": "esoteric_222_archive",
+      "offset": 100816064,
+      "length": 164132
+    },
+    {
+      "name": "stdlib:python_core_rfc_docs",
+      "category": "esoteric_222_archive",
+      "offset": 100980224,
+      "length": 175416
+    },
+    {
+      "name": "meta:repo_top_markdowns",
+      "category": "esoteric_222_archive",
+      "offset": 101155648,
+      "length": 442954
+    }
+  ]
+}

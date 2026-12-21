@@ -1,0 +1,104 @@
+{
+  "tag": "pre_sweep",
+  "total_cases": 8,
+  "recovered": 8,
+  "pass_rate": "100%",
+  "cases": [
+    {
+      "case": 1,
+      "kernel": "kernel_mt19937_std",
+      "planted_seed": 3301003301,
+      "m": 35,
+      "red": 2,
+      "atbash": 1,
+      "pos": 4123,
+      "recovered_run_len": 16,
+      "mseeds_per_sec": 6.38,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "kernel": "kernel_mt19937_std",
+      "planted_seed": 246813579,
+      "m": 33,
+      "red": 0,
+      "atbash": 0,
+      "pos": 8800,
+      "recovered_run_len": 16,
+      "mseeds_per_sec": 6.74,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "kernel": "kernel_php_mt",
+      "planted_seed": 3141592653,
+      "m": 29,
+      "red": 1,
+      "atbash": 1,
+      "pos": 1500,
+      "recovered_run_len": 16,
+      "mseeds_per_sec": 4.22,
+      "passed": true
+    },
+    {
+      "case": 4,
+      "kernel": "kernel_cpython3",
+      "planted_seed": 2999888777,
+      "m": 34,
+      "red": 0,
+      "atbash": 0,
+      "pos": 6200,
+      "recovered_run_len": 16,
+      "mseeds_per_sec": 4.65,
+      "passed": true
+    },
+    {
+      "case": 5,
+      "kernel": "kernel_tex_lehmer",
+      "planted_seed": 123456789,
+      "m": 29,
+      "red": 1,
+      "atbash": 1,
+      "pos": 3300,
+      "recovered_run_len": 16,
+      "mseeds_per_sec": 6.22,
+      "passed": true
+    },
+    {
+      "case": 6,
+      "kernel": "kernel_tex_pdftex",
+      "planted_seed": 98765432,
+      "m": 31,
+      "red": 0,
+      "atbash": 0,
+      "pos": 9900,
+      "recovered_run_len": 16,
+      "mseeds_per_sec": 6.34,
+      "passed": true
+    },
+    {
+      "case": 7,
+      "kernel": "kernel_lua_awk",
+      "planted_seed": 2500003301,
+      "m": 29,
+      "red": 3,
+      "atbash": 0,
+      "pos": 7100,
+      "recovered_run_len": 16,
+      "mseeds_per_sec": 4.68,
+      "passed": true
+    },
+    {
+      "case": 8,
+      "kernel": "kernel_lua_awk",
+      "planted_seed": 4000003301,
+      "m": 33,
+      "red": 0,
+      "atbash": 1,
+      "pos": 2222,
+      "recovered_run_len": 16,
+      "mseeds_per_sec": 4.96,
+      "passed": true
+    }
+  ]
+}

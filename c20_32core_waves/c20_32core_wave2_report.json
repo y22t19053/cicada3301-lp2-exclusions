@@ -1,0 +1,22 @@
+{
+  "threads": 32,
+  "elapsed_sec": 53.029,
+  "planted_controls_passed": 3,
+  "sha256_hits_found": 0,
+  "stage1_dict_prog_rsum_streams": 60827644,
+  "stage1_top_sc24": -2.62139,
+  "stage2_orderfree_streams": 998534,
+  "stage2_max_ioc220": 1.37756,
+  "stage2_max_ioc480": 1.2301,
+  "stage2_best_tag": "PER_MAJORITY_ph0",
+  "stage3_twokeyword_streams": 8776078,
+  "stage3_top_sc24": -2.71049,
+  "stage4_poly_gromark_autokey_streams": 10154874,
+  "stage5_tier2_wave2_fwd_runes": 37298213,
+  "stage5_tier2_rev_runes": 80780413,
+  "stage5_top_fwd_sc44": -99,
+  "stage5_top_rev_sc44": -99,
+  "stage5_top_dict_sc44": -99,
+  "stage6_tier3_wave2_affine_streams": 596726608,
+  "stage6_top_sc24": -2.58108
+}

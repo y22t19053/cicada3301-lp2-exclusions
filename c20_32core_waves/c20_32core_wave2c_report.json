@@ -1,0 +1,12 @@
+{
+  "elapsed_sec": 4.10609,
+  "planted_controls_passed": 2,
+  "sha256_hits_found": 0,
+  "wave2c_corpus_runes": 7150506,
+  "hill2x2_matrices_tested": 682080,
+  "hill2x2_top_sc": -99,
+  "playfair29_top_sc": -3.7471,
+  "bifid29_top_sc": -3.90045,
+  "w2c_tier2_top_sc44": -3.10569,
+  "w2c_tier3_top_sc24": -2.74186
+}

@@ -1,0 +1,27 @@
+{
+  "kernel": "kernel_cpython3",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "compute_units": 24,
+  "seed_lo": 0,
+  "seed_hi": 4294967296,
+  "seeds_swept": 4294967296,
+  "elapsed_sec": 124.154,
+  "mseeds_per_sec": 34.5939,
+  "prefilter_5gram_hits": 59350316,
+  "near_hits_ge10": 1,
+  "hits_ge14": 0,
+  "max_run": 10,
+  "best_record": {
+    "seed": 2777775896,
+    "subgen": 3,
+    "m": 29,
+    "red": 0,
+    "direct": 0,
+    "atbash": 0,
+    "pos": 4430,
+    "run_len": 10
+  },
+  "notable_records_ge11": [
+
+  ]
+}

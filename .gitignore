@@ -1,0 +1,15 @@
+*.exe
+*.obj
+*.pdb
+*.dll
+*.so
+*.dylib
+*.bin
+*.npz
+*.tar.gz
+*.zip
+__pycache__/
+build/
+work_*/
+lattices_*/
+.pytest_cache/

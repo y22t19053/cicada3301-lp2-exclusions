@@ -1,0 +1,552 @@
+[
+  {
+    "name": "repo:runepoem_oe.txt",
+    "offset": 0,
+    "length": 2327
+  },
+  {
+    "name": "repo:runepoem_translit.txt",
+    "offset": 2391,
+    "length": 2533
+  },
+  {
+    "name": "repo:self_reliance.txt",
+    "offset": 4988,
+    "length": 41875
+  },
+  {
+    "name": "repo:solved_plaintext.txt",
+    "offset": 46927,
+    "length": 9101
+  },
+  {
+    "name": "repo:words_expanded.txt",
+    "offset": 56092,
+    "length": 4088
+  },
+  {
+    "name": "repo:agrippa_occult_philosophy_book1_1651jf.txt",
+    "offset": 60244,
+    "length": 275534
+  },
+  {
+    "name": "repo:agrippa_occult_philosophy_book2_1651jf.txt",
+    "offset": 335842,
+    "length": 210341
+  },
+  {
+    "name": "repo:agrippa_occult_philosophy_book3_1651jf.txt",
+    "offset": 546247,
+    "length": 349221
+  },
+  {
+    "name": "repo:blavatsky_secret_doctrine_v1.txt",
+    "offset": 895532,
+    "length": 1413842
+  },
+  {
+    "name": "repo:cicada_2012_2013_puzzle_texts.txt",
+    "offset": 2309438,
+    "length": 1250
+  },
+  {
+    "name": "repo:cicada_koans_and_lp_sections.txt",
+    "offset": 2310752,
+    "length": 3067
+  },
+  {
+    "name": "repo:cicada_pgp_messages.txt",
+    "offset": 2313883,
+    "length": 1385
+  },
+  {
+    "name": "repo:crowley_book_of_lies_clean.txt",
+    "offset": 2315332,
+    "length": 43175
+  },
+  {
+    "name": "repo:crowley_book_of_the_law_hermetic.txt",
+    "offset": 2358571,
+    "length": 22176
+  },
+  {
+    "name": "repo:crowley_liber777_clean.txt",
+    "offset": 2380811,
+    "length": 82444
+  },
+  {
+    "name": "repo:dante_inferno_cary.txt",
+    "offset": 2463319,
+    "length": 147154
+  },
+  {
+    "name": "repo:dante_inferno_longfellow.txt",
+    "offset": 2610537,
+    "length": 456721
+  },
+  {
+    "name": "repo:declaration_of_independence.txt",
+    "offset": 3067322,
+    "length": 8076
+  },
+  {
+    "name": "repo:emerson_essays_first_series.txt",
+    "offset": 3075462,
+    "length": 310029
+  },
+  {
+    "name": "repo:emerson_essays_second_series.txt",
+    "offset": 3385555,
+    "length": 247121
+  },
+  {
+    "name": "repo:homer_odyssey_butler.txt",
+    "offset": 3632740,
+    "length": 498058
+  },
+  {
+    "name": "repo:kjb_ecclesiastes.txt",
+    "offset": 4130862,
+    "length": 20430
+  },
+  {
+    "name": "repo:kjb_genesis.txt",
+    "offset": 4151356,
+    "length": 143407
+  },
+  {
+    "name": "repo:kjb_gospel_john.txt",
+    "offset": 4294827,
+    "length": 70696
+  },
+  {
+    "name": "repo:kjb_psalms.txt",
+    "offset": 4365587,
+    "length": 162110
+  },
+  {
+    "name": "repo:kjb_revelation.txt",
+    "offset": 4527761,
+    "length": 44743
+  },
+  {
+    "name": "repo:levi_history_of_magic.txt",
+    "offset": 4572568,
+    "length": 801435
+  },
+  {
+    "name": "repo:lovecraft_call_of_cthulhu.txt",
+    "offset": 5374067,
+    "length": 53653
+  },
+  {
+    "name": "repo:lovecraft_charles_dexter_ward.txt",
+    "offset": 5427784,
+    "length": 198432
+  },
+  {
+    "name": "repo:lovecraft_colour_out_of_space.txt",
+    "offset": 5626280,
+    "length": 52252
+  },
+  {
+    "name": "repo:lovecraft_dunwich_horror.txt",
+    "offset": 5678596,
+    "length": 76429
+  },
+  {
+    "name": "repo:lovecraft_mountains_madness.txt",
+    "offset": 5755089,
+    "length": 186768
+  },
+  {
+    "name": "repo:lovecraft_shunned_house.txt",
+    "offset": 5941921,
+    "length": 48670
+  },
+  {
+    "name": "repo:lp1_english_forward.txt",
+    "offset": 5990655,
+    "length": 3015
+  },
+  {
+    "name": "repo:lp1_english_reversed.txt",
+    "offset": 5993734,
+    "length": 3015
+  },
+  {
+    "name": "repo:mabinogion_vol1_guest_edwards_ed.txt",
+    "offset": 5996813,
+    "length": 132028
+  },
+  {
+    "name": "repo:mabinogion_vol2_guest_edwards_ed.txt",
+    "offset": 6128905,
+    "length": 142826
+  },
+  {
+    "name": "repo:magna_carta.txt",
+    "offset": 6271795,
+    "length": 59983
+  },
+  {
+    "name": "repo:manly_hall_initiates_flame.txt",
+    "offset": 6331842,
+    "length": 55838
+  },
+  {
+    "name": "repo:melville_moby_dick.txt",
+    "offset": 6387744,
+    "length": 905601
+  },
+  {
+    "name": "repo:plato_republic_jowett.txt",
+    "offset": 7293409,
+    "length": 892536
+  },
+  {
+    "name": "repo:poe_complete_works.txt",
+    "offset": 8186009,
+    "length": 1911789
+  },
+  {
+    "name": "repo:poe_tales_vol2.txt",
+    "offset": 10097862,
+    "length": 411920
+  },
+  {
+    "name": "repo:shakespeare_hamlet.txt",
+    "offset": 10509846,
+    "length": 128090
+  },
+  {
+    "name": "repo:shakespeare_tempest.txt",
+    "offset": 10638000,
+    "length": 88077
+  },
+  {
+    "name": "repo:us_constitution.txt",
+    "offset": 10726141,
+    "length": 21351
+  },
+  {
+    "name": "repo:aesop_fables.txt",
+    "offset": 10747556,
+    "length": 170721
+  },
+  {
+    "name": "repo:arabian_nights_burton_v1.txt",
+    "offset": 10918341,
+    "length": 720867
+  },
+  {
+    "name": "repo:arabian_nights_lane.txt",
+    "offset": 11639272,
+    "length": 1083003
+  },
+  {
+    "name": "repo:aristotle_nicomachean_ethics.txt",
+    "offset": 12722339,
+    "length": 489983
+  },
+  {
+    "name": "repo:bacon_novum_organum.txt",
+    "offset": 13212386,
+    "length": 423722
+  },
+  {
+    "name": "repo:bhagavad_gita_arnold.txt",
+    "offset": 13636172,
+    "length": 101023
+  },
+  {
+    "name": "repo:bible_douay_rheims.txt",
+    "offset": 13737259,
+    "length": 3821136
+  },
+  {
+    "name": "repo:blavatsky_secret_doctrine_v2.txt",
+    "offset": 17558459,
+    "length": 1684067
+  },
+  {
+    "name": "repo:bunyan_pilgrims_progress.txt",
+    "offset": 19242590,
+    "length": 230924
+  },
+  {
+    "name": "repo:carroll_sylvie_and_bruno.txt",
+    "offset": 19473578,
+    "length": 277085
+  },
+  {
+    "name": "repo:cervantes_don_quixote_ormsby.txt",
+    "offset": 19750727,
+    "length": 1717355
+  },
+  {
+    "name": "repo:cicero_tusculan_disputations.txt",
+    "offset": 21468146,
+    "length": 779628
+  },
+  {
+    "name": "repo:dequincey_opium_eater.txt",
+    "offset": 22247838,
+    "length": 178793
+  },
+  {
+    "name": "repo:gibbon_decline_fall_v1.txt",
+    "offset": 22426695,
+    "length": 857348
+  },
+  {
+    "name": "repo:goethe_faust_taylor.txt",
+    "offset": 23284107,
+    "length": 175557
+  },
+  {
+    "name": "repo:gospel_of_buddha_carus.txt",
+    "offset": 23459728,
+    "length": 373639
+  },
+  {
+    "name": "repo:grimm_fairy_tales.txt",
+    "offset": 23833431,
+    "length": 389746
+  },
+  {
+    "name": "repo:herodotus_histories.txt",
+    "offset": 24223241,
+    "length": 163829
+  },
+  {
+    "name": "repo:hesiod_theogony_works.txt",
+    "offset": 24387134,
+    "length": 384328
+  },
+  {
+    "name": "repo:homer_iliad.txt",
+    "offset": 24771526,
+    "length": 612882
+  },
+  {
+    "name": "repo:kant_critique_pure_reason.txt",
+    "offset": 25384472,
+    "length": 993160
+  },
+  {
+    "name": "repo:kjb_ezekiel.txt",
+    "offset": 26377696,
+    "length": 163305
+  },
+  {
+    "name": "repo:kjb_isaiah.txt",
+    "offset": 26541065,
+    "length": 155431
+  },
+  {
+    "name": "repo:kjb_job.txt",
+    "offset": 26696560,
+    "length": 83348
+  },
+  {
+    "name": "repo:leibniz_theodicy.txt",
+    "offset": 26779972,
+    "length": 825301
+  },
+  {
+    "name": "repo:lucretius_nature_things.txt",
+    "offset": 27605337,
+    "length": 323002
+  },
+  {
+    "name": "repo:mahabharata_v1_ganguli.txt",
+    "offset": 27928403,
+    "length": 665877
+  },
+  {
+    "name": "repo:mill_on_liberty.txt",
+    "offset": 28594344,
+    "length": 250146
+  },
+  {
+    "name": "repo:milton_paradise_regained.txt",
+    "offset": 28844554,
+    "length": 80612
+  },
+  {
+    "name": "repo:nietzsche_twilight_idols.txt",
+    "offset": 28925230,
+    "length": 328796
+  },
+  {
+    "name": "repo:ovid_metamorphoses.txt",
+    "offset": 29254090,
+    "length": 536554
+  },
+  {
+    "name": "repo:ovid_metamorphoses_viii_xv.txt",
+    "offset": 29790708,
+    "length": 593283
+  },
+  {
+    "name": "repo:paine_age_of_reason.txt",
+    "offset": 30384055,
+    "length": 315015
+  },
+  {
+    "name": "repo:paine_common_sense.txt",
+    "offset": 30699134,
+    "length": 98641
+  },
+  {
+    "name": "repo:plato_symposium.txt",
+    "offset": 30797839,
+    "length": 147576
+  },
+  {
+    "name": "repo:plato_timaeus.txt",
+    "offset": 30945479,
+    "length": 321376
+  },
+  {
+    "name": "repo:schopenhauer_world_will.txt",
+    "offset": 31266919,
+    "length": 856861
+  },
+  {
+    "name": "repo:shelley_frankenstein.txt",
+    "offset": 32123844,
+    "length": 332220
+  },
+  {
+    "name": "repo:stoker_dracula.txt",
+    "offset": 32456128,
+    "length": 627852
+  },
+  {
+    "name": "repo:suetonius_twelve_caesars.txt",
+    "offset": 33084044,
+    "length": 1031948
+  },
+  {
+    "name": "repo:tao_te_ching_legge.txt",
+    "offset": 34116056,
+    "length": 56484
+  },
+  {
+    "name": "repo:thucydides_peloponnesian_war.txt",
+    "offset": 34172604,
+    "length": 900726
+  },
+  {
+    "name": "repo:tyndale_new_testament.txt",
+    "offset": 35073394,
+    "length": 1338204
+  },
+  {
+    "name": "repo:upanishads_hume.txt",
+    "offset": 36411662,
+    "length": 90514
+  },
+  {
+    "name": "repo:virgil_aeneid_dryden.txt",
+    "offset": 36502240,
+    "length": 463511
+  },
+  {
+    "name": "repo:virgil_aeneid_latin.txt",
+    "offset": 36965815,
+    "length": 373868
+  },
+  {
+    "name": "repo:voltaire_candide.txt",
+    "offset": 37339747,
+    "length": 164266
+  },
+  {
+    "name": "ext:voltaire_candide",
+    "offset": 37504077,
+    "length": 149610
+  },
+  {
+    "name": "ext:thucydides_crawley",
+    "offset": 37653751,
+    "length": 886037
+  },
+  {
+    "name": "ext:virgil_aeneid_dryden",
+    "offset": 38539852,
+    "length": 448863
+  },
+  {
+    "name": "ext:nietzsche_zarathustra",
+    "offset": 38988779,
+    "length": 464857
+  },
+  {
+    "name": "ext:nietzsche_bge",
+    "offset": 39453700,
+    "length": 290077
+  },
+  {
+    "name": "ext:carroll_alice",
+    "offset": 39743841,
+    "length": 102582
+  },
+  {
+    "name": "ext:carroll_looking_glass",
+    "offset": 39846487,
+    "length": 115526
+  },
+  {
+    "name": "ext:dickens_two_cities",
+    "offset": 39962077,
+    "length": 557074
+  },
+  {
+    "name": "ext:abbott_flatland",
+    "offset": 40519215,
+    "length": 147860
+  },
+  {
+    "name": "ext:wells_time_machine",
+    "offset": 40667139,
+    "length": 134244
+  },
+  {
+    "name": "ext:blake_songs_heaven_hell",
+    "offset": 40801447,
+    "length": 21367
+  },
+  {
+    "name": "ext:thoreau_walden",
+    "offset": 40822878,
+    "length": 472460
+  },
+  {
+    "name": "ext:marcus_aurelius_meditations",
+    "offset": 41295402,
+    "length": 293788
+  },
+  {
+    "name": "ext:plato_republic",
+    "offset": 41589254,
+    "length": 892536
+  },
+  {
+    "name": "ext:milton_paradise_lost",
+    "offset": 42481854,
+    "length": 343553
+  },
+  {
+    "name": "ext:chesterton_orthodoxy",
+    "offset": 42825471,
+    "length": 266492
+  },
+  {
+    "name": "ext:poe_raven_tales",
+    "offset": 43092027,
+    "length": 390109
+  }
+]

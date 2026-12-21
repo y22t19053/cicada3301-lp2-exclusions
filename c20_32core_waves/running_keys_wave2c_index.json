@@ -1,0 +1,142 @@
+[
+  {
+    "name": "w2c:cicada_tao_te_ching_legge",
+    "offset": 0,
+    "length": 41771
+  },
+  {
+    "name": "w2c:cicada_dhammapada_muller",
+    "offset": 41835,
+    "length": 47676
+  },
+  {
+    "name": "w2c:cicada_upanishads_paramananda",
+    "offset": 89575,
+    "length": 75881
+  },
+  {
+    "name": "w2c:cicada_mabinogion_guest",
+    "offset": 165520,
+    "length": 413413
+  },
+  {
+    "name": "w2c:cicada_prose_edda_brodeur",
+    "offset": 578997,
+    "length": 262877
+  },
+  {
+    "name": "w2c:cicada_poetic_edda_bellows",
+    "offset": 841938,
+    "length": 35825
+  },
+  {
+    "name": "w2c:cicada_volsunga_saga_morris",
+    "offset": 877827,
+    "length": 220004
+  },
+  {
+    "name": "w2c:cicada_beowulf_gumummere",
+    "offset": 1097895,
+    "length": 168670
+  },
+  {
+    "name": "w2c:cicada_kalevala_crawford",
+    "offset": 1266629,
+    "length": 602442
+  },
+  {
+    "name": "w2c:cicada_gilgamesh_langdon",
+    "offset": 1869135,
+    "length": 154941
+  },
+  {
+    "name": "w2c:cicada_egyptian_book_of_dead_budge",
+    "offset": 2024140,
+    "length": 51305
+  },
+  {
+    "name": "w2c:cicada_blake_poems_complete",
+    "offset": 2075509,
+    "length": 26166
+  },
+  {
+    "name": "w2c:cicada_blake_jerusalem_milton",
+    "offset": 2101739,
+    "length": 18761
+  },
+  {
+    "name": "w2c:cicada_agrippa_three_books_occult",
+    "offset": 2120564,
+    "length": 132299
+  },
+  {
+    "name": "w2c:cicada_mead_thrice_greatest_hermes_v2",
+    "offset": 2252927,
+    "length": 82233
+  },
+  {
+    "name": "w2c:cicada_levi_transcendental_magic",
+    "offset": 2335224,
+    "length": 8722
+  },
+  {
+    "name": "w2c:cicada_blavatsky_isis_unveiled_1",
+    "offset": 2344010,
+    "length": 499770
+  },
+  {
+    "name": "w2c:cicada_crowley_book_of_lies",
+    "offset": 2843844,
+    "length": 804533
+  },
+  {
+    "name": "w2c:cicada_gurdjieff_ouspensky_tertium_organum",
+    "offset": 3648441,
+    "length": 449736
+  },
+  {
+    "name": "w2c:cicada_joyce_ulysses",
+    "offset": 4098241,
+    "length": 1128603
+  },
+  {
+    "name": "w2c:cicada_borges_adj_ciphers_trithemius_wilkins",
+    "offset": 5226908,
+    "length": 52730
+  },
+  {
+    "name": "w2c:cicada_babbage_passages_philosopher",
+    "offset": 5279702,
+    "length": 636930
+  },
+  {
+    "name": "w2c:cicada_coleridge_kubla_ancient_mariner",
+    "offset": 5916696,
+    "length": 14523
+  },
+  {
+    "name": "w2c:cicada_shelley_prometheus_unbound",
+    "offset": 5931283,
+    "length": 106682
+  },
+  {
+    "name": "w2c:cicada_yeats_wind_among_reeds",
+    "offset": 6038029,
+    "length": 329719
+  },
+  {
+    "name": "w2c:cicada_de_quincey_opium_eater",
+    "offset": 6367812,
+    "length": 164132
+  },
+  {
+    "name": "stdlib:python_core_rfc_docs",
+    "offset": 6532008,
+    "length": 175416
+  },
+  {
+    "name": "meta:repo_top_markdowns",
+    "offset": 6707488,
+    "length": 442954
+  }
+]

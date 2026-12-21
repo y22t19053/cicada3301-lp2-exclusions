@@ -1,0 +1,66 @@
+{
+  "tag": "13A_STAGE0_12B_ABDE_VAULT",
+  "minted_at_utc": "2026-12-16T14:42:21Z",
+  "zero_knowledge_guarantee": "ONLY 32-byte salted SHA-256 digest transmitted; zero plaintext or filenames sent.",
+  "salted_bundle_size_bytes": 129467,
+  "salted_bundle_sha256": "aee75599f4f85d87d75da626bd100f1cf1239e7a2042554c6c527a95081b9f0c",
+  "rfc3161_primary_digicert": {
+    "tsa_url": "http://timestamp.digicert.com",
+    "tsq_bytes": 59,
+    "tsq_sha256": "d1ea975777cc68b23c45cac36cec914f0d6496d05bd9ead0ce8aa775d1aef1ab",
+    "tsr_bytes": 5996,
+    "tsr_sha256": "655c1ab0f5b9ad2f5e23c921582ddbc5f7d74da9068efb1d66a44720c52e0014",
+    "openssl_offline_verify": "Verification: OK",
+    "tst_info": {
+      "status": "Granted.",
+      "policy_oid": "2.16.840.1.114412.7.1",
+      "hash_algorithm": "sha256",
+      "serial_number": "0xD626E756B6167005D09733E7E64D2189",
+      "tsa_timestamp_gmt": "Dec 16 14:42:09 2026 GMT"
+    }
+  },
+  "rfc3161_secondary_backup": {
+    "tsa_provider": "Sectigo",
+    "tsa_url": "http://timestamp.sectigo.com",
+    "tsr_bytes": 6624,
+    "tsr_sha256": "4224c8b42da6ee4d59bc98968a6120240cb12b111cd7000d8e4b03b649c83ae0",
+    "certifi_offline_verified": true,
+    "parsed_tst_info": {
+      "status": "Granted.",
+      "policy_oid": "1.3.6.1.4.1.6449.2.1.1",
+      "hash_algorithm": "sha256",
+      "serial_number": "0x24AF40F114B80F5D06C7E373BB0FE2545C527B2D",
+      "tsa_timestamp_gmt": "Dec 16 14:42:12 2026 GMT"
+    }
+  },
+  "opentimestamps_bitcoin_anchor": {
+    "ots_bytes": 845,
+    "ots_sha256": "421dfa62c972344b639d2353e72d0d030e136386158084c07937f573addcb723",
+    "calendars_anchored": [
+      {
+        "calendar_url": "https://a.pool.opentimestamps.org/digest",
+        "http_status": 200,
+        "response_bytes": 277,
+        "response_sha256": "7466e45879de1d6d8c27f089ef1a80aa1780ec86155a5c83a62f2a197d78a165"
+      },
+      {
+        "calendar_url": "https://b.pool.opentimestamps.org/digest",
+        "http_status": 200,
+        "response_bytes": 240,
+        "response_sha256": "9cab14d8183d0a203243a9df55846bf7e0c43c6091d79d30fd7d70ee2d1cc6a3"
+      },
+      {
+        "calendar_url": "https://alice.btc.calendar.opentimestamps.org/digest",
+        "http_status": 200,
+        "response_bytes": 242,
+        "response_sha256": "1770211dc9630eb54f6752882f0d64543d29947ea4a683d12f12f5b6826c5cf4"
+      }
+    ]
+  },
+  "local_proof_files": {
+    "tsq": "<EXCLUSIONS_ROOT>\\priority_vault\\13A_STAGE0_12B_ABDE_VAULT.tsq",
+    "digicert_tsr": "<EXCLUSIONS_ROOT>\\priority_vault\\13A_STAGE0_12B_ABDE_VAULT_digicert.tsr",
+    "ots": "<EXCLUSIONS_ROOT>\\priority_vault\\13A_STAGE0_12B_ABDE_VAULT.ots",
+    "detached_proof_zip": "<EXCLUSIONS_ROOT>\\priority_vault\\13A_STAGE0_12B_ABDE_VAULT_detached_proofs.zip"
+  }
+}

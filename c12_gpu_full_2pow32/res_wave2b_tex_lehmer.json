@@ -1,0 +1,27 @@
+{
+  "kernel": "kernel_tex_lehmer",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "compute_units": 24,
+  "seed_lo": 0,
+  "seed_hi": 2147483647,
+  "seeds_swept": 2147483647,
+  "elapsed_sec": 11.8995,
+  "mseeds_per_sec": 180.468,
+  "prefilter_5gram_hits": 118679185,
+  "near_hits_ge10": 6,
+  "hits_ge14": 0,
+  "max_run": 10,
+  "best_record": {
+    "seed": 237293197,
+    "subgen": 4,
+    "m": 37,
+    "red": 1,
+    "direct": 0,
+    "atbash": 1,
+    "pos": 2920,
+    "run_len": 10
+  },
+  "notable_records_ge11": [
+
+  ]
+}

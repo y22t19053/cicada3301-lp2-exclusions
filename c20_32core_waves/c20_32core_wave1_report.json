@@ -1,0 +1,13 @@
+{
+  "threads": 32,
+  "corpus_runes": 43482200,
+  "planted_controls_passed": true,
+  "any_commitment_hit": false,
+  "stages": [
+    "Stage1_Tier2_VDELETE_CorpusSweep: 43.5M offsets x 3 modes in 50.74s, escalated=128, top_screen=-3.085, hits=0",
+    "Stage2_Tier2_PeriodicAndVProduct: 720 periodic V-DELETE climbs (best=-2.542) + 37.5M V-PRODUCT offsets (best=-2.744) in 1.67s, hits=0",
+    "Stage3_Tier3_ExhaustiveGromark29pow5: 41,022,296 primers (Vig+Beaufort) in 1.16s, escalated=128, best_screen=-2.436, hits=0",
+    "Stage4_Tier3_AffineRunningKey56xCorpus: 56 projections x 43.5M offsets in 58.44s, escalated=128, best_screen=-2.306, hits=0",
+    "Stage5_Tier3_PlaintextAutokey: 53,760 multi-start climbs (L=1..20 x a=1..28 x Vig/Beau x F) in 0.96s, best=-3.167, hits=0"
+  ]
+}

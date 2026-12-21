@@ -1,0 +1,17 @@
+{
+  "kernel": "kernel_tex_pdftex",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "compute_units": 24,
+  "seed_lo": 0,
+  "seed_hi": 268435456,
+  "seeds_swept": 268435456,
+  "elapsed_sec": 2.3525,
+  "mseeds_per_sec": 114.106,
+  "prefilter_5gram_hits": 3710235,
+  "near_hits_ge10": 0,
+  "hits_ge14": 0,
+  "max_run": 9,
+  "notable_records_ge11": [
+
+  ]
+}

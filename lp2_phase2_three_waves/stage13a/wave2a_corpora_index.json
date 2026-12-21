@@ -1,0 +1,3742 @@
+{
+  "gp29_bin": "<EXCLUSIONS_ROOT>\\stage13a\\work_s2\\wave2a_all106_multireg_gp29.bin",
+  "gp36_bin": "<EXCLUSIONS_ROOT>\\stage13a\\work_s2\\wave2a_all106_multireg_gp36.bin",
+  "profiles_npz": "<EXCLUSIONS_ROOT>\\stage13a\\work_s2\\wave2a_register_profiles.npz",
+  "cicada_standard_books_loaded": 100,
+  "german_books_loaded": 9,
+  "latin_verified_books_loaded": 17,
+  "pinyin_wordcompound_books_loaded": 10,
+  "gp29_num_streams": 396,
+  "gp29_total_runes": 120313535,
+  "gp36_num_streams": 136,
+  "gp36_total_symbols": 67224455,
+  "build_elapsed_sec": 199.83,
+  "streams29": [
+    {
+      "id": 0,
+      "name": "cicada106:keys/runepoem_oe.txt",
+      "category": "cicada106_en",
+      "offset": 0,
+      "length": 2516
+    },
+    {
+      "id": 1,
+      "name": "cicada106:keys/runepoem_oe.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 2548,
+      "length": 2516
+    },
+    {
+      "id": 2,
+      "name": "cicada106:keys/runepoem_translit.txt",
+      "category": "cicada106_en",
+      "offset": 5096,
+      "length": 2517
+    },
+    {
+      "id": 3,
+      "name": "cicada106:keys/runepoem_translit.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 7645,
+      "length": 2517
+    },
+    {
+      "id": 4,
+      "name": "cicada106:keys/self_reliance.txt",
+      "category": "cicada106_en",
+      "offset": 10194,
+      "length": 41397
+    },
+    {
+      "id": 5,
+      "name": "cicada106:keys/self_reliance.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 51623,
+      "length": 41397
+    },
+    {
+      "id": 6,
+      "name": "cicada106:keys/solved_plaintext.txt",
+      "category": "cicada106_en",
+      "offset": 93052,
+      "length": 8985
+    },
+    {
+      "id": 7,
+      "name": "cicada106:keys/solved_plaintext.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 102069,
+      "length": 8985
+    },
+    {
+      "id": 8,
+      "name": "cicada106:keys/thematic.txt",
+      "category": "cicada106_en",
+      "offset": 111086,
+      "length": 332
+    },
+    {
+      "id": 9,
+      "name": "cicada106:keys/thematic.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 111450,
+      "length": 332
+    },
+    {
+      "id": 10,
+      "name": "cicada106:keys/words_expanded.txt",
+      "category": "cicada106_en",
+      "offset": 111814,
+      "length": 4078
+    },
+    {
+      "id": 11,
+      "name": "cicada106:keys/words_expanded.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 115924,
+      "length": 4078
+    },
+    {
+      "id": 12,
+      "name": "cicada106:keys/armada18/agrippa_occult_philosophy_book1_1651jf.txt",
+      "category": "cicada106_en",
+      "offset": 120034,
+      "length": 272868
+    },
+    {
+      "id": 13,
+      "name": "cicada106:keys/armada18/agrippa_occult_philosophy_book1_1651jf.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 392934,
+      "length": 272868
+    },
+    {
+      "id": 14,
+      "name": "cicada106:keys/armada18/agrippa_occult_philosophy_book2_1651jf.txt",
+      "category": "cicada106_en",
+      "offset": 665834,
+      "length": 207923
+    },
+    {
+      "id": 15,
+      "name": "cicada106:keys/armada18/agrippa_occult_philosophy_book2_1651jf.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 873789,
+      "length": 207923
+    },
+    {
+      "id": 16,
+      "name": "cicada106:keys/armada18/agrippa_occult_philosophy_book3_1651jf.txt",
+      "category": "cicada106_en",
+      "offset": 1081744,
+      "length": 345779
+    },
+    {
+      "id": 17,
+      "name": "cicada106:keys/armada18/agrippa_occult_philosophy_book3_1651jf.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 1427555,
+      "length": 345779
+    },
+    {
+      "id": 18,
+      "name": "cicada106:keys/armada18/blavatsky_secret_doctrine_v1.txt",
+      "category": "cicada106_en",
+      "offset": 1773366,
+      "length": 1403055
+    },
+    {
+      "id": 19,
+      "name": "cicada106:keys/armada18/blavatsky_secret_doctrine_v1.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 3176453,
+      "length": 1403055
+    },
+    {
+      "id": 20,
+      "name": "cicada106:keys/armada18/cicada_2012_2013_puzzle_texts.txt",
+      "category": "cicada106_en",
+      "offset": 4579540,
+      "length": 1236
+    },
+    {
+      "id": 21,
+      "name": "cicada106:keys/armada18/cicada_2012_2013_puzzle_texts.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 4580808,
+      "length": 1236
+    },
+    {
+      "id": 22,
+      "name": "cicada106:keys/armada18/cicada_koans_and_lp_sections.txt",
+      "category": "cicada106_en",
+      "offset": 4582076,
+      "length": 3039
+    },
+    {
+      "id": 23,
+      "name": "cicada106:keys/armada18/cicada_koans_and_lp_sections.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 4585147,
+      "length": 3039
+    },
+    {
+      "id": 24,
+      "name": "cicada106:keys/armada18/cicada_pgp_messages.txt",
+      "category": "cicada106_en",
+      "offset": 4588218,
+      "length": 1374
+    },
+    {
+      "id": 25,
+      "name": "cicada106:keys/armada18/cicada_pgp_messages.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 4589624,
+      "length": 1374
+    },
+    {
+      "id": 26,
+      "name": "cicada106:keys/armada18/crowley_book_of_lies_clean.txt",
+      "category": "cicada106_en",
+      "offset": 4591030,
+      "length": 42675
+    },
+    {
+      "id": 27,
+      "name": "cicada106:keys/armada18/crowley_book_of_lies_clean.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 4633737,
+      "length": 42675
+    },
+    {
+      "id": 28,
+      "name": "cicada106:keys/armada18/crowley_book_of_the_law_hermetic.txt",
+      "category": "cicada106_en",
+      "offset": 4676444,
+      "length": 21843
+    },
+    {
+      "id": 29,
+      "name": "cicada106:keys/armada18/crowley_book_of_the_law_hermetic.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 4698319,
+      "length": 21843
+    },
+    {
+      "id": 30,
+      "name": "cicada106:keys/armada18/crowley_liber777_clean.txt",
+      "category": "cicada106_en",
+      "offset": 4720194,
+      "length": 81686
+    },
+    {
+      "id": 31,
+      "name": "cicada106:keys/armada18/crowley_liber777_clean.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 4801912,
+      "length": 81686
+    },
+    {
+      "id": 32,
+      "name": "cicada106:keys/armada18/dante_inferno_cary.txt",
+      "category": "cicada106_en",
+      "offset": 4883630,
+      "length": 145750
+    },
+    {
+      "id": 33,
+      "name": "cicada106:keys/armada18/dante_inferno_cary.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 5029412,
+      "length": 145750
+    },
+    {
+      "id": 34,
+      "name": "cicada106:keys/armada18/dante_inferno_longfellow.txt",
+      "category": "cicada106_en",
+      "offset": 5175194,
+      "length": 451809
+    },
+    {
+      "id": 35,
+      "name": "cicada106:keys/armada18/dante_inferno_longfellow.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 5627035,
+      "length": 451809
+    },
+    {
+      "id": 36,
+      "name": "cicada106:keys/armada18/declaration_of_independence.txt",
+      "category": "cicada106_en",
+      "offset": 6078876,
+      "length": 7994
+    },
+    {
+      "id": 37,
+      "name": "cicada106:keys/armada18/declaration_of_independence.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 6086902,
+      "length": 7994
+    },
+    {
+      "id": 38,
+      "name": "cicada106:keys/armada18/emerson_essays_first_series.txt",
+      "category": "cicada106_en",
+      "offset": 6094928,
+      "length": 306467
+    },
+    {
+      "id": 39,
+      "name": "cicada106:keys/armada18/emerson_essays_first_series.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 6401427,
+      "length": 306467
+    },
+    {
+      "id": 40,
+      "name": "cicada106:keys/armada18/emerson_essays_second_series.txt",
+      "category": "cicada106_en",
+      "offset": 6707926,
+      "length": 244298
+    },
+    {
+      "id": 41,
+      "name": "cicada106:keys/armada18/emerson_essays_second_series.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 6952256,
+      "length": 244298
+    },
+    {
+      "id": 42,
+      "name": "cicada106:keys/armada18/homer_odyssey_butler.txt",
+      "category": "cicada106_en",
+      "offset": 7196586,
+      "length": 492208
+    },
+    {
+      "id": 43,
+      "name": "cicada106:keys/armada18/homer_odyssey_butler.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 7688826,
+      "length": 492208
+    },
+    {
+      "id": 44,
+      "name": "cicada106:keys/armada18/kjb_ecclesiastes.txt",
+      "category": "cicada106_en",
+      "offset": 8181066,
+      "length": 20218
+    },
+    {
+      "id": 45,
+      "name": "cicada106:keys/armada18/kjb_ecclesiastes.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 8201316,
+      "length": 20218
+    },
+    {
+      "id": 46,
+      "name": "cicada106:keys/armada18/kjb_genesis.txt",
+      "category": "cicada106_en",
+      "offset": 8221566,
+      "length": 141639
+    },
+    {
+      "id": 47,
+      "name": "cicada106:keys/armada18/kjb_genesis.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 8363237,
+      "length": 141639
+    },
+    {
+      "id": 48,
+      "name": "cicada106:keys/armada18/kjb_gospel_john.txt",
+      "category": "cicada106_en",
+      "offset": 8504908,
+      "length": 69831
+    },
+    {
+      "id": 49,
+      "name": "cicada106:keys/armada18/kjb_gospel_john.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 8574771,
+      "length": 69831
+    },
+    {
+      "id": 50,
+      "name": "cicada106:keys/armada18/kjb_psalms.txt",
+      "category": "cicada106_en",
+      "offset": 8644634,
+      "length": 160386
+    },
+    {
+      "id": 51,
+      "name": "cicada106:keys/armada18/kjb_psalms.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 8805052,
+      "length": 160386
+    },
+    {
+      "id": 52,
+      "name": "cicada106:keys/armada18/kjb_revelation.txt",
+      "category": "cicada106_en",
+      "offset": 8965470,
+      "length": 44158
+    },
+    {
+      "id": 53,
+      "name": "cicada106:keys/armada18/kjb_revelation.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 9009660,
+      "length": 44158
+    },
+    {
+      "id": 54,
+      "name": "cicada106:keys/armada18/levi_history_of_magic.txt",
+      "category": "cicada106_en",
+      "offset": 9053850,
+      "length": 793760
+    },
+    {
+      "id": 55,
+      "name": "cicada106:keys/armada18/levi_history_of_magic.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 9847642,
+      "length": 793760
+    },
+    {
+      "id": 56,
+      "name": "cicada106:keys/armada18/lovecraft_call_of_cthulhu.txt",
+      "category": "cicada106_en",
+      "offset": 10641434,
+      "length": 53181
+    },
+    {
+      "id": 57,
+      "name": "cicada106:keys/armada18/lovecraft_call_of_cthulhu.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 10694647,
+      "length": 53181
+    },
+    {
+      "id": 58,
+      "name": "cicada106:keys/armada18/lovecraft_charles_dexter_ward.txt",
+      "category": "cicada106_en",
+      "offset": 10747860,
+      "length": 196460
+    },
+    {
+      "id": 59,
+      "name": "cicada106:keys/armada18/lovecraft_charles_dexter_ward.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 10944352,
+      "length": 196460
+    },
+    {
+      "id": 60,
+      "name": "cicada106:keys/armada18/lovecraft_colour_out_of_space.txt",
+      "category": "cicada106_en",
+      "offset": 11140844,
+      "length": 51723
+    },
+    {
+      "id": 61,
+      "name": "cicada106:keys/armada18/lovecraft_colour_out_of_space.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 11192599,
+      "length": 51723
+    },
+    {
+      "id": 62,
+      "name": "cicada106:keys/armada18/lovecraft_dunwich_horror.txt",
+      "category": "cicada106_en",
+      "offset": 11244354,
+      "length": 75661
+    },
+    {
+      "id": 63,
+      "name": "cicada106:keys/armada18/lovecraft_dunwich_horror.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 11320047,
+      "length": 75661
+    },
+    {
+      "id": 64,
+      "name": "cicada106:keys/armada18/lovecraft_mountains_madness.txt",
+      "category": "cicada106_en",
+      "offset": 11395740,
+      "length": 185015
+    },
+    {
+      "id": 65,
+      "name": "cicada106:keys/armada18/lovecraft_mountains_madness.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 11580787,
+      "length": 185015
+    },
+    {
+      "id": 66,
+      "name": "cicada106:keys/armada18/lovecraft_shunned_house.txt",
+      "category": "cicada106_en",
+      "offset": 11765834,
+      "length": 48211
+    },
+    {
+      "id": 67,
+      "name": "cicada106:keys/armada18/lovecraft_shunned_house.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 11814077,
+      "length": 48211
+    },
+    {
+      "id": 68,
+      "name": "cicada106:keys/armada18/lp1_english_forward.txt",
+      "category": "cicada106_en",
+      "offset": 11862320,
+      "length": 2988
+    },
+    {
+      "id": 69,
+      "name": "cicada106:keys/armada18/lp1_english_forward.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 11865340,
+      "length": 2988
+    },
+    {
+      "id": 70,
+      "name": "cicada106:keys/armada18/lp1_english_reversed.txt",
+      "category": "cicada106_en",
+      "offset": 11868360,
+      "length": 2989
+    },
+    {
+      "id": 71,
+      "name": "cicada106:keys/armada18/lp1_english_reversed.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 11871381,
+      "length": 2989
+    },
+    {
+      "id": 72,
+      "name": "cicada106:keys/armada18/mabinogion_vol1_guest_edwards_ed.txt",
+      "category": "cicada106_en",
+      "offset": 11874402,
+      "length": 130416
+    },
+    {
+      "id": 73,
+      "name": "cicada106:keys/armada18/mabinogion_vol1_guest_edwards_ed.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 12004850,
+      "length": 130416
+    },
+    {
+      "id": 74,
+      "name": "cicada106:keys/armada18/mabinogion_vol2_guest_edwards_ed.txt",
+      "category": "cicada106_en",
+      "offset": 12135298,
+      "length": 141232
+    },
+    {
+      "id": 75,
+      "name": "cicada106:keys/armada18/mabinogion_vol2_guest_edwards_ed.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 12276562,
+      "length": 141232
+    },
+    {
+      "id": 76,
+      "name": "cicada106:keys/armada18/magna_carta.txt",
+      "category": "cicada106_en",
+      "offset": 12417826,
+      "length": 59349
+    },
+    {
+      "id": 77,
+      "name": "cicada106:keys/armada18/magna_carta.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 12477207,
+      "length": 59349
+    },
+    {
+      "id": 78,
+      "name": "cicada106:keys/armada18/manly_hall_initiates_flame.txt",
+      "category": "cicada106_en",
+      "offset": 12536588,
+      "length": 55235
+    },
+    {
+      "id": 79,
+      "name": "cicada106:keys/armada18/manly_hall_initiates_flame.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 12591855,
+      "length": 55235
+    },
+    {
+      "id": 80,
+      "name": "cicada106:keys/armada18/melville_moby_dick.txt",
+      "category": "cicada106_en",
+      "offset": 12647122,
+      "length": 897172
+    },
+    {
+      "id": 81,
+      "name": "cicada106:keys/armada18/melville_moby_dick.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 13544326,
+      "length": 897172
+    },
+    {
+      "id": 82,
+      "name": "cicada106:keys/armada18/plato_republic_jowett.txt",
+      "category": "cicada106_en",
+      "offset": 14441530,
+      "length": 881237
+    },
+    {
+      "id": 83,
+      "name": "cicada106:keys/armada18/plato_republic_jowett.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 15322799,
+      "length": 881237
+    },
+    {
+      "id": 84,
+      "name": "cicada106:keys/armada18/poe_complete_works.txt",
+      "category": "cicada106_en",
+      "offset": 16204068,
+      "length": 1892199
+    },
+    {
+      "id": 85,
+      "name": "cicada106:keys/armada18/poe_complete_works.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 18096299,
+      "length": 1892199
+    },
+    {
+      "id": 86,
+      "name": "cicada106:keys/armada18/poe_tales_vol2.txt",
+      "category": "cicada106_en",
+      "offset": 19988530,
+      "length": 407771
+    },
+    {
+      "id": 87,
+      "name": "cicada106:keys/armada18/poe_tales_vol2.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 20396333,
+      "length": 407771
+    },
+    {
+      "id": 88,
+      "name": "cicada106:keys/armada18/shakespeare_hamlet.txt",
+      "category": "cicada106_en",
+      "offset": 20804136,
+      "length": 126766
+    },
+    {
+      "id": 89,
+      "name": "cicada106:keys/armada18/shakespeare_hamlet.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 20930934,
+      "length": 126766
+    },
+    {
+      "id": 90,
+      "name": "cicada106:keys/armada18/shakespeare_tempest.txt",
+      "category": "cicada106_en",
+      "offset": 21057732,
+      "length": 87193
+    },
+    {
+      "id": 91,
+      "name": "cicada106:keys/armada18/shakespeare_tempest.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 21144957,
+      "length": 87193
+    },
+    {
+      "id": 92,
+      "name": "cicada106:keys/armada18/us_constitution.txt",
+      "category": "cicada106_en",
+      "offset": 21232182,
+      "length": 21101
+    },
+    {
+      "id": 93,
+      "name": "cicada106:keys/armada18/us_constitution.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 21253315,
+      "length": 21101
+    },
+    {
+      "id": 94,
+      "name": "cicada106:keys/armada19/aesop_fables.txt",
+      "category": "cicada106_en",
+      "offset": 21274448,
+      "length": 168631
+    },
+    {
+      "id": 95,
+      "name": "cicada106:keys/armada19/aesop_fables.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 21443111,
+      "length": 168631
+    },
+    {
+      "id": 96,
+      "name": "cicada106:keys/armada19/arabian_nights_burton_v1.txt",
+      "category": "cicada106_en",
+      "offset": 21611774,
+      "length": 713502
+    },
+    {
+      "id": 97,
+      "name": "cicada106:keys/armada19/arabian_nights_burton_v1.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 22325308,
+      "length": 713502
+    },
+    {
+      "id": 98,
+      "name": "cicada106:keys/armada19/arabian_nights_lane.txt",
+      "category": "cicada106_en",
+      "offset": 23038842,
+      "length": 1074406
+    },
+    {
+      "id": 99,
+      "name": "cicada106:keys/armada19/arabian_nights_lane.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 24113280,
+      "length": 1074406
+    },
+    {
+      "id": 100,
+      "name": "cicada106:keys/armada19/aristotle_nicomachean_ethics.txt",
+      "category": "cicada106_en",
+      "offset": 25187718,
+      "length": 484275
+    },
+    {
+      "id": 101,
+      "name": "cicada106:keys/armada19/aristotle_nicomachean_ethics.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 25672025,
+      "length": 484275
+    },
+    {
+      "id": 102,
+      "name": "cicada106:keys/armada19/bacon_novum_organum.txt",
+      "category": "cicada106_en",
+      "offset": 26156332,
+      "length": 419323
+    },
+    {
+      "id": 103,
+      "name": "cicada106:keys/armada19/bacon_novum_organum.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 26575687,
+      "length": 419323
+    },
+    {
+      "id": 104,
+      "name": "cicada106:keys/armada19/bhagavad_gita_arnold.txt",
+      "category": "cicada106_en",
+      "offset": 26995042,
+      "length": 100142
+    },
+    {
+      "id": 105,
+      "name": "cicada106:keys/armada19/bhagavad_gita_arnold.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 27095216,
+      "length": 100142
+    },
+    {
+      "id": 106,
+      "name": "cicada106:keys/armada19/bible_douay_rheims.txt",
+      "category": "cicada106_en",
+      "offset": 27195390,
+      "length": 3779144
+    },
+    {
+      "id": 107,
+      "name": "cicada106:keys/armada19/bible_douay_rheims.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 30974566,
+      "length": 3779144
+    },
+    {
+      "id": 108,
+      "name": "cicada106:keys/armada19/blavatsky_secret_doctrine_v2.txt",
+      "category": "cicada106_en",
+      "offset": 34753742,
+      "length": 1671275
+    },
+    {
+      "id": 109,
+      "name": "cicada106:keys/armada19/blavatsky_secret_doctrine_v2.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 36425049,
+      "length": 1671275
+    },
+    {
+      "id": 110,
+      "name": "cicada106:keys/armada19/bunyan_pilgrims_progress.txt",
+      "category": "cicada106_en",
+      "offset": 38096356,
+      "length": 228415
+    },
+    {
+      "id": 111,
+      "name": "cicada106:keys/armada19/bunyan_pilgrims_progress.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 38324803,
+      "length": 228415
+    },
+    {
+      "id": 112,
+      "name": "cicada106:keys/armada19/carroll_sylvie_and_bruno.txt",
+      "category": "cicada106_en",
+      "offset": 38553250,
+      "length": 274230
+    },
+    {
+      "id": 113,
+      "name": "cicada106:keys/armada19/carroll_sylvie_and_bruno.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 38827512,
+      "length": 274230
+    },
+    {
+      "id": 114,
+      "name": "cicada106:keys/armada19/cervantes_don_quixote_ormsby.txt",
+      "category": "cicada106_en",
+      "offset": 39101774,
+      "length": 1697722
+    },
+    {
+      "id": 115,
+      "name": "cicada106:keys/armada19/cervantes_don_quixote_ormsby.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 40799528,
+      "length": 1697722
+    },
+    {
+      "id": 116,
+      "name": "cicada106:keys/armada19/cicero_tusculan_disputations.txt",
+      "category": "cicada106_latin",
+      "offset": 42497282,
+      "length": 771191
+    },
+    {
+      "id": 117,
+      "name": "cicada106:keys/armada19/cicero_tusculan_disputations.txt:REV",
+      "category": "cicada106_latin_rev",
+      "offset": 43268505,
+      "length": 771191
+    },
+    {
+      "id": 118,
+      "name": "cicada106:keys/armada19/dequincey_opium_eater.txt",
+      "category": "cicada106_en",
+      "offset": 44039728,
+      "length": 177020
+    },
+    {
+      "id": 119,
+      "name": "cicada106:keys/armada19/dequincey_opium_eater.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 44216780,
+      "length": 177020
+    },
+    {
+      "id": 120,
+      "name": "cicada106:keys/armada19/gibbon_decline_fall_v1.txt",
+      "category": "cicada106_en",
+      "offset": 44393832,
+      "length": 848181
+    },
+    {
+      "id": 121,
+      "name": "cicada106:keys/armada19/gibbon_decline_fall_v1.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 45242045,
+      "length": 848181
+    },
+    {
+      "id": 122,
+      "name": "cicada106:keys/armada19/goethe_faust_taylor.txt",
+      "category": "cicada106_en",
+      "offset": 46090258,
+      "length": 174053
+    },
+    {
+      "id": 123,
+      "name": "cicada106:keys/armada19/goethe_faust_taylor.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 46264343,
+      "length": 174053
+    },
+    {
+      "id": 124,
+      "name": "cicada106:keys/armada19/gospel_of_buddha_carus.txt",
+      "category": "cicada106_en",
+      "offset": 46438428,
+      "length": 371844
+    },
+    {
+      "id": 125,
+      "name": "cicada106:keys/armada19/gospel_of_buddha_carus.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 46810304,
+      "length": 371844
+    },
+    {
+      "id": 126,
+      "name": "cicada106:keys/armada19/grimm_fairy_tales.txt",
+      "category": "cicada106_en",
+      "offset": 47182180,
+      "length": 385224
+    },
+    {
+      "id": 127,
+      "name": "cicada106:keys/armada19/grimm_fairy_tales.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 47567436,
+      "length": 385224
+    },
+    {
+      "id": 128,
+      "name": "cicada106:keys/armada19/herodotus_histories.txt",
+      "category": "cicada106_en",
+      "offset": 47952692,
+      "length": 162080
+    },
+    {
+      "id": 129,
+      "name": "cicada106:keys/armada19/herodotus_histories.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 48114804,
+      "length": 162080
+    },
+    {
+      "id": 130,
+      "name": "cicada106:keys/armada19/hesiod_theogony_works.txt",
+      "category": "cicada106_en",
+      "offset": 48276916,
+      "length": 380924
+    },
+    {
+      "id": 131,
+      "name": "cicada106:keys/armada19/hesiod_theogony_works.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 48657872,
+      "length": 380924
+    },
+    {
+      "id": 132,
+      "name": "cicada106:keys/armada19/homer_iliad.txt",
+      "category": "cicada106_en",
+      "offset": 49038828,
+      "length": 606209
+    },
+    {
+      "id": 133,
+      "name": "cicada106:keys/armada19/homer_iliad.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 49645069,
+      "length": 606209
+    },
+    {
+      "id": 134,
+      "name": "cicada106:keys/armada19/kant_critique_pure_reason.txt",
+      "category": "cicada106_en",
+      "offset": 50251310,
+      "length": 983301
+    },
+    {
+      "id": 135,
+      "name": "cicada106:keys/armada19/kant_critique_pure_reason.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 51234643,
+      "length": 983301
+    },
+    {
+      "id": 136,
+      "name": "cicada106:keys/armada19/kjb_ezekiel.txt",
+      "category": "cicada106_en",
+      "offset": 52217976,
+      "length": 161473
+    },
+    {
+      "id": 137,
+      "name": "cicada106:keys/armada19/kjb_ezekiel.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 52379481,
+      "length": 161473
+    },
+    {
+      "id": 138,
+      "name": "cicada106:keys/armada19/kjb_isaiah.txt",
+      "category": "cicada106_en",
+      "offset": 52540986,
+      "length": 153886
+    },
+    {
+      "id": 139,
+      "name": "cicada106:keys/armada19/kjb_isaiah.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 52694904,
+      "length": 153886
+    },
+    {
+      "id": 140,
+      "name": "cicada106:keys/armada19/kjb_job.txt",
+      "category": "cicada106_en",
+      "offset": 52848822,
+      "length": 82455
+    },
+    {
+      "id": 141,
+      "name": "cicada106:keys/armada19/kjb_job.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 52931309,
+      "length": 82455
+    },
+    {
+      "id": 142,
+      "name": "cicada106:keys/armada19/leibniz_theodicy.txt",
+      "category": "cicada106_en",
+      "offset": 53013796,
+      "length": 815575
+    },
+    {
+      "id": 143,
+      "name": "cicada106:keys/armada19/leibniz_theodicy.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 53829403,
+      "length": 815575
+    },
+    {
+      "id": 144,
+      "name": "cicada106:keys/armada19/lucretius_nature_things.txt",
+      "category": "cicada106_en",
+      "offset": 54645010,
+      "length": 320039
+    },
+    {
+      "id": 145,
+      "name": "cicada106:keys/armada19/lucretius_nature_things.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 54965081,
+      "length": 320039
+    },
+    {
+      "id": 146,
+      "name": "cicada106:keys/armada19/mahabharata_v1_ganguli.txt",
+      "category": "cicada106_en",
+      "offset": 55285152,
+      "length": 659167
+    },
+    {
+      "id": 147,
+      "name": "cicada106:keys/armada19/mahabharata_v1_ganguli.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 55944351,
+      "length": 659167
+    },
+    {
+      "id": 148,
+      "name": "cicada106:keys/armada19/mill_on_liberty.txt",
+      "category": "cicada106_en",
+      "offset": 56603550,
+      "length": 247594
+    },
+    {
+      "id": 149,
+      "name": "cicada106:keys/armada19/mill_on_liberty.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 56851176,
+      "length": 247594
+    },
+    {
+      "id": 150,
+      "name": "cicada106:keys/armada19/milton_paradise_regained.txt",
+      "category": "cicada106_en",
+      "offset": 57098802,
+      "length": 79892
+    },
+    {
+      "id": 151,
+      "name": "cicada106:keys/armada19/milton_paradise_regained.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 57178726,
+      "length": 79892
+    },
+    {
+      "id": 152,
+      "name": "cicada106:keys/armada19/nietzsche_twilight_idols.txt",
+      "category": "cicada106_en",
+      "offset": 57258650,
+      "length": 325394
+    },
+    {
+      "id": 153,
+      "name": "cicada106:keys/armada19/nietzsche_twilight_idols.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 57584076,
+      "length": 325394
+    },
+    {
+      "id": 154,
+      "name": "cicada106:keys/armada19/ovid_metamorphoses.txt",
+      "category": "cicada106_en",
+      "offset": 57909502,
+      "length": 532179
+    },
+    {
+      "id": 155,
+      "name": "cicada106:keys/armada19/ovid_metamorphoses.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 58441713,
+      "length": 532179
+    },
+    {
+      "id": 156,
+      "name": "cicada106:keys/armada19/ovid_metamorphoses_viii_xv.txt",
+      "category": "cicada106_en",
+      "offset": 58973924,
+      "length": 588221
+    },
+    {
+      "id": 157,
+      "name": "cicada106:keys/armada19/ovid_metamorphoses_viii_xv.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 59562177,
+      "length": 588221
+    },
+    {
+      "id": 158,
+      "name": "cicada106:keys/armada19/paine_age_of_reason.txt",
+      "category": "cicada106_en",
+      "offset": 60150430,
+      "length": 311406
+    },
+    {
+      "id": 159,
+      "name": "cicada106:keys/armada19/paine_age_of_reason.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 60461868,
+      "length": 311406
+    },
+    {
+      "id": 160,
+      "name": "cicada106:keys/armada19/paine_common_sense.txt",
+      "category": "cicada106_en",
+      "offset": 60773306,
+      "length": 97652
+    },
+    {
+      "id": 161,
+      "name": "cicada106:keys/armada19/paine_common_sense.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 60870990,
+      "length": 97652
+    },
+    {
+      "id": 162,
+      "name": "cicada106:keys/armada19/plato_symposium.txt",
+      "category": "cicada106_en",
+      "offset": 60968674,
+      "length": 145870
+    },
+    {
+      "id": 163,
+      "name": "cicada106:keys/armada19/plato_symposium.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 61114576,
+      "length": 145870
+    },
+    {
+      "id": 164,
+      "name": "cicada106:keys/armada19/plato_timaeus.txt",
+      "category": "cicada106_en",
+      "offset": 61260478,
+      "length": 317534
+    },
+    {
+      "id": 165,
+      "name": "cicada106:keys/armada19/plato_timaeus.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 61578044,
+      "length": 317534
+    },
+    {
+      "id": 166,
+      "name": "cicada106:keys/armada19/schopenhauer_world_will.txt",
+      "category": "cicada106_en",
+      "offset": 61895610,
+      "length": 847654
+    },
+    {
+      "id": 167,
+      "name": "cicada106:keys/armada19/schopenhauer_world_will.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 62743296,
+      "length": 847654
+    },
+    {
+      "id": 168,
+      "name": "cicada106:keys/armada19/shelley_frankenstein.txt",
+      "category": "cicada106_en",
+      "offset": 63590982,
+      "length": 328812
+    },
+    {
+      "id": 169,
+      "name": "cicada106:keys/armada19/shelley_frankenstein.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 63919826,
+      "length": 328812
+    },
+    {
+      "id": 170,
+      "name": "cicada106:keys/armada19/stoker_dracula.txt",
+      "category": "cicada106_en",
+      "offset": 64248670,
+      "length": 620640
+    },
+    {
+      "id": 171,
+      "name": "cicada106:keys/armada19/stoker_dracula.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 64869342,
+      "length": 620640
+    },
+    {
+      "id": 172,
+      "name": "cicada106:keys/armada19/suetonius_twelve_caesars.txt",
+      "category": "cicada106_en",
+      "offset": 65490014,
+      "length": 1020531
+    },
+    {
+      "id": 173,
+      "name": "cicada106:keys/armada19/suetonius_twelve_caesars.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 66510577,
+      "length": 1020531
+    },
+    {
+      "id": 174,
+      "name": "cicada106:keys/armada19/tao_te_ching_legge.txt",
+      "category": "cicada106_en",
+      "offset": 67531140,
+      "length": 55984
+    },
+    {
+      "id": 175,
+      "name": "cicada106:keys/armada19/tao_te_ching_legge.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 67587156,
+      "length": 55984
+    },
+    {
+      "id": 176,
+      "name": "cicada106:keys/armada19/thucydides_peloponnesian_war.txt",
+      "category": "cicada106_en",
+      "offset": 67643172,
+      "length": 890624
+    },
+    {
+      "id": 177,
+      "name": "cicada106:keys/armada19/thucydides_peloponnesian_war.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 68533828,
+      "length": 890624
+    },
+    {
+      "id": 178,
+      "name": "cicada106:keys/armada19/tyndale_new_testament.txt",
+      "category": "cicada106_en",
+      "offset": 69424484,
+      "length": 1323091
+    },
+    {
+      "id": 179,
+      "name": "cicada106:keys/armada19/tyndale_new_testament.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 70747607,
+      "length": 1323091
+    },
+    {
+      "id": 180,
+      "name": "cicada106:keys/armada19/upanishads_hume.txt",
+      "category": "cicada106_en",
+      "offset": 72070730,
+      "length": 89598
+    },
+    {
+      "id": 181,
+      "name": "cicada106:keys/armada19/upanishads_hume.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 72160360,
+      "length": 89598
+    },
+    {
+      "id": 182,
+      "name": "cicada106:keys/armada19/virgil_aeneid_dryden.txt",
+      "category": "cicada106_latin",
+      "offset": 72249990,
+      "length": 459947
+    },
+    {
+      "id": 183,
+      "name": "cicada106:keys/armada19/virgil_aeneid_dryden.txt:REV",
+      "category": "cicada106_latin_rev",
+      "offset": 72709969,
+      "length": 459947
+    },
+    {
+      "id": 184,
+      "name": "cicada106:keys/armada19/virgil_aeneid_latin.txt",
+      "category": "cicada106_latin",
+      "offset": 73169948,
+      "length": 371820
+    },
+    {
+      "id": 185,
+      "name": "cicada106:keys/armada19/virgil_aeneid_latin.txt:REV",
+      "category": "cicada106_latin_rev",
+      "offset": 73541800,
+      "length": 371820
+    },
+    {
+      "id": 186,
+      "name": "cicada106:keys/armada19/voltaire_candide.txt",
+      "category": "cicada106_en",
+      "offset": 73913652,
+      "length": 162552
+    },
+    {
+      "id": 187,
+      "name": "cicada106:keys/armada19/voltaire_candide.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 74076236,
+      "length": 162552
+    },
+    {
+      "id": 188,
+      "name": "cicada106:keys/campaign12/walden.txt",
+      "category": "cicada106_en",
+      "offset": 74238820,
+      "length": 467415
+    },
+    {
+      "id": 189,
+      "name": "cicada106:keys/campaign12/walden.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 74706267,
+      "length": 467415
+    },
+    {
+      "id": 190,
+      "name": "cicada106:kjv.txt",
+      "category": "cicada106_en",
+      "offset": 75173714,
+      "length": 2980530
+    },
+    {
+      "id": 191,
+      "name": "cicada106:kjv.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 78154276,
+      "length": 2980530
+    },
+    {
+      "id": 192,
+      "name": "cicada106:moby.txt",
+      "category": "cicada106_en",
+      "offset": 81134838,
+      "length": 897172
+    },
+    {
+      "id": 193,
+      "name": "cicada106:moby.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 82032042,
+      "length": 897172
+    },
+    {
+      "id": 194,
+      "name": "cicada106:pride.txt",
+      "category": "cicada106_en",
+      "offset": 82929246,
+      "length": 534307
+    },
+    {
+      "id": 195,
+      "name": "cicada106:pride.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 83463585,
+      "length": 534307
+    },
+    {
+      "id": 196,
+      "name": "cicada106:war.txt",
+      "category": "cicada106_en",
+      "offset": 83997924,
+      "length": 2373790
+    },
+    {
+      "id": 197,
+      "name": "cicada106:war.txt:REV",
+      "category": "cicada106_en_rev",
+      "offset": 86371746,
+      "length": 2373790
+    },
+    {
+      "id": 198,
+      "name": "cicada106:scream314_lp.md",
+      "category": "cicada106_en",
+      "offset": 88745568,
+      "length": 35154
+    },
+    {
+      "id": 199,
+      "name": "cicada106:scream314_lp.md:REV",
+      "category": "cicada106_en_rev",
+      "offset": 88780754,
+      "length": 35154
+    },
+    {
+      "id": 200,
+      "name": "german:embedded_hermetic_faust_zarathustra_boehme_de.txt",
+      "category": "german_12c",
+      "offset": 88815940,
+      "length": 6105
+    },
+    {
+      "id": 201,
+      "name": "german:embedded_hermetic_faust_zarathustra_boehme_de.txt:REV",
+      "category": "german_12c_rev",
+      "offset": 88822077,
+      "length": 6105
+    },
+    {
+      "id": 202,
+      "name": "german:pg10800_kant_kritik_reinen_vernunft_de.txt",
+      "category": "german_12c",
+      "offset": 88828214,
+      "length": 2392753
+    },
+    {
+      "id": 203,
+      "name": "german:pg10800_kant_kritik_reinen_vernunft_de.txt:REV",
+      "category": "german_12c_rev",
+      "offset": 91220999,
+      "length": 2392753
+    },
+    {
+      "id": 204,
+      "name": "german:pg2229_goethe_faust_part1_de.txt",
+      "category": "german_12c",
+      "offset": 93613784,
+      "length": 148123
+    },
+    {
+      "id": 205,
+      "name": "german:pg2229_goethe_faust_part1_de.txt:REV",
+      "category": "german_12c_rev",
+      "offset": 93761939,
+      "length": 148123
+    },
+    {
+      "id": 206,
+      "name": "german:pg2230_goethe_faust_part2_de.txt",
+      "category": "german_12c",
+      "offset": 93910094,
+      "length": 233071
+    },
+    {
+      "id": 207,
+      "name": "german:pg2230_goethe_faust_part2_de.txt:REV",
+      "category": "german_12c_rev",
+      "offset": 94143197,
+      "length": 233071
+    },
+    {
+      "id": 208,
+      "name": "german:pg38850_schopenhauer_aphorismen_de.txt",
+      "category": "german_12c",
+      "offset": 94376300,
+      "length": 201532
+    },
+    {
+      "id": 209,
+      "name": "german:pg38850_schopenhauer_aphorismen_de.txt:REV",
+      "category": "german_12c_rev",
+      "offset": 94577864,
+      "length": 201532
+    },
+    {
+      "id": 210,
+      "name": "german:pg7203_nietzsche_geburt_tragoedie_de.txt",
+      "category": "german_12c",
+      "offset": 94779428,
+      "length": 134455
+    },
+    {
+      "id": 211,
+      "name": "german:pg7203_nietzsche_geburt_tragoedie_de.txt:REV",
+      "category": "german_12c_rev",
+      "offset": 94913915,
+      "length": 134455
+    },
+    {
+      "id": 212,
+      "name": "german:pg7205_nietzsche_zarathustra_de.txt",
+      "category": "german_12c",
+      "offset": 95048402,
+      "length": 408148
+    },
+    {
+      "id": 213,
+      "name": "german:pg7205_nietzsche_zarathustra_de.txt:REV",
+      "category": "german_12c_rev",
+      "offset": 95456582,
+      "length": 408148
+    },
+    {
+      "id": 214,
+      "name": "german:pg7206_nietzsche_goetzen_daemmerung_de.txt",
+      "category": "german_12c",
+      "offset": 95864762,
+      "length": 238107
+    },
+    {
+      "id": 215,
+      "name": "german:pg7206_nietzsche_goetzen_daemmerung_de.txt:REV",
+      "category": "german_12c_rev",
+      "offset": 96102901,
+      "length": 238107
+    },
+    {
+      "id": 216,
+      "name": "german:pg7207_nietzsche_jenseits_gut_boese_de.txt",
+      "category": "german_12c",
+      "offset": 96341040,
+      "length": 464454
+    },
+    {
+      "id": 217,
+      "name": "german:pg7207_nietzsche_jenseits_gut_boese_de.txt:REV",
+      "category": "german_12c_rev",
+      "offset": 96805526,
+      "length": 464454
+    },
+    {
+      "id": 218,
+      "name": "latin_ver:pg16439_apicii_librorum_x_qui_dicuntur_de_re.txt",
+      "category": "latin_12c",
+      "offset": 97270012,
+      "length": 143895
+    },
+    {
+      "id": 219,
+      "name": "latin_ver:pg16439_apicii_librorum_x_qui_dicuntur_de_re.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 97413939,
+      "length": 143895
+    },
+    {
+      "id": 220,
+      "name": "latin_ver:pg218_caesar_de_bello_gallico.txt",
+      "category": "latin_12c",
+      "offset": 97557866,
+      "length": 120255
+    },
+    {
+      "id": 221,
+      "name": "latin_ver:pg218_caesar_de_bello_gallico.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 97678153,
+      "length": 120255
+    },
+    {
+      "id": 222,
+      "name": "latin_ver:pg32549_declaration_of_faith_in_latin_and_th.txt",
+      "category": "latin_12c",
+      "offset": 97798440,
+      "length": 8941
+    },
+    {
+      "id": 223,
+      "name": "latin_ver:pg32549_declaration_of_faith_in_latin_and_th.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 97807413,
+      "length": 8941
+    },
+    {
+      "id": 224,
+      "name": "latin_ver:pg33849_confessiones.txt",
+      "category": "latin_12c",
+      "offset": 97816386,
+      "length": 703092
+    },
+    {
+      "id": 225,
+      "name": "latin_ver:pg33849_confessiones.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 98519510,
+      "length": 703092
+    },
+    {
+      "id": 226,
+      "name": "latin_ver:pg4317_prophetia_ionae.txt",
+      "category": "latin_12c",
+      "offset": 99222634,
+      "length": 4654
+    },
+    {
+      "id": 227,
+      "name": "latin_ver:pg4317_prophetia_ionae.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 99227320,
+      "length": 4654
+    },
+    {
+      "id": 228,
+      "name": "latin_ver:pg46456_mysterium_arcae_boul.txt",
+      "category": "latin_12c",
+      "offset": 99232006,
+      "length": 327625
+    },
+    {
+      "id": 229,
+      "name": "latin_ver:pg46456_mysterium_arcae_boul.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 99559663,
+      "length": 327625
+    },
+    {
+      "id": 230,
+      "name": "latin_ver:pg49764_aristophanis_lysistrata.txt",
+      "category": "latin_12c",
+      "offset": 99887320,
+      "length": 58279
+    },
+    {
+      "id": 231,
+      "name": "latin_ver:pg49764_aristophanis_lysistrata.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 99945631,
+      "length": 58279
+    },
+    {
+      "id": 232,
+      "name": "latin_ver:pg50280_latin_phrase_book.txt",
+      "category": "latin_12c",
+      "offset": 100003942,
+      "length": 285565
+    },
+    {
+      "id": 233,
+      "name": "latin_ver:pg50280_latin_phrase_book.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 100289539,
+      "length": 285565
+    },
+    {
+      "id": 234,
+      "name": "latin_ver:pg56744_puer_romanus.txt",
+      "category": "latin_12c",
+      "offset": 100575136,
+      "length": 104871
+    },
+    {
+      "id": 235,
+      "name": "latin_ver:pg56744_puer_romanus.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 100680039,
+      "length": 104871
+    },
+    {
+      "id": 236,
+      "name": "latin_ver:pg57232_pons_tironum.txt",
+      "category": "latin_12c",
+      "offset": 100784942,
+      "length": 78318
+    },
+    {
+      "id": 237,
+      "name": "latin_ver:pg57232_pons_tironum.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 100863292,
+      "length": 78318
+    },
+    {
+      "id": 238,
+      "name": "latin_ver:pg57615_fabulae_virginibus_puerisque_aut_nar.txt",
+      "category": "latin_12c",
+      "offset": 100941642,
+      "length": 142854
+    },
+    {
+      "id": 239,
+      "name": "latin_ver:pg57615_fabulae_virginibus_puerisque_aut_nar.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 101084528,
+      "length": 142854
+    },
+    {
+      "id": 240,
+      "name": "latin_ver:pg64146_mons_spes_et_novell_ali.txt",
+      "category": "latin_12c",
+      "offset": 101227414,
+      "length": 259027
+    },
+    {
+      "id": 241,
+      "name": "latin_ver:pg64146_mons_spes_et_novell_ali.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 101486473,
+      "length": 259027
+    },
+    {
+      "id": 242,
+      "name": "latin_ver:pg68935_insula_thesauraria.txt",
+      "category": "latin_12c",
+      "offset": 101745532,
+      "length": 389437
+    },
+    {
+      "id": 243,
+      "name": "latin_ver:pg68935_insula_thesauraria.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 102135001,
+      "length": 389437
+    },
+    {
+      "id": 244,
+      "name": "latin_ver:pg825_latin_vulgate_bible_book_titles_and_.txt",
+      "category": "latin_12c",
+      "offset": 102524470,
+      "length": 6002
+    },
+    {
+      "id": 245,
+      "name": "latin_ver:pg825_latin_vulgate_bible_book_titles_and_.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 102530504,
+      "length": 6002
+    },
+    {
+      "id": 246,
+      "name": "latin_ver:pg826_latin_vulgate_esther_liber_esther.txt",
+      "category": "latin_12c",
+      "offset": 102536538,
+      "length": 37303
+    },
+    {
+      "id": 247,
+      "name": "latin_ver:pg826_latin_vulgate_esther_liber_esther.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 102573873,
+      "length": 37303
+    },
+    {
+      "id": 248,
+      "name": "latin_ver:pg827_latin_vulgate_esther_liber_esther.txt",
+      "category": "latin_12c",
+      "offset": 102611208,
+      "length": 35711
+    },
+    {
+      "id": 249,
+      "name": "latin_ver:pg827_latin_vulgate_esther_liber_esther.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 102646951,
+      "length": 35711
+    },
+    {
+      "id": 250,
+      "name": "latin_ver:pg828_latin_vulgate_daniel_prophetia_danie.txt",
+      "category": "latin_12c",
+      "offset": 102682694,
+      "length": 63665
+    },
+    {
+      "id": 251,
+      "name": "latin_ver:pg828_latin_vulgate_daniel_prophetia_danie.txt:REV",
+      "category": "latin_12c_rev",
+      "offset": 102746391,
+      "length": 63665
+    },
+    {
+      "id": 252,
+      "name": "pinyin_wc:pg12407_suntzu_bingfa_chinese.txt",
+      "category": "pinyin_12c",
+      "offset": 102810088,
+      "length": 16417
+    },
+    {
+      "id": 253,
+      "name": "pinyin_wc:pg12407_suntzu_bingfa_chinese.txt:REV",
+      "category": "pinyin_12c_rev",
+      "offset": 102826537,
+      "length": 16417
+    },
+    {
+      "id": 254,
+      "name": "pinyin_wc:pg23938_diamond_sutra_chinese.txt",
+      "category": "pinyin_12c",
+      "offset": 102842986,
+      "length": 246403
+    },
+    {
+      "id": 255,
+      "name": "pinyin_wc:pg23938_diamond_sutra_chinese.txt:REV",
+      "category": "pinyin_12c_rev",
+      "offset": 103089421,
+      "length": 246403
+    },
+    {
+      "id": 256,
+      "name": "pinyin_wc:pg24041_liutao_wujing_chinese.txt",
+      "category": "pinyin_12c",
+      "offset": 103335856,
+      "length": 2526
+    },
+    {
+      "id": 257,
+      "name": "pinyin_wc:pg24041_liutao_wujing_chinese.txt:REV",
+      "category": "pinyin_12c_rev",
+      "offset": 103338414,
+      "length": 2526
+    },
+    {
+      "id": 258,
+      "name": "pinyin_wc:pg24048_sanshiliuji_chinese.txt",
+      "category": "pinyin_12c",
+      "offset": 103340972,
+      "length": 260637
+    },
+    {
+      "id": 259,
+      "name": "pinyin_wc:pg24048_sanshiliuji_chinese.txt:REV",
+      "category": "pinyin_12c_rev",
+      "offset": 103601641,
+      "length": 260637
+    },
+    {
+      "id": 260,
+      "name": "pinyin_wc:pg24050_huangdi_yinfujing_chinese.txt",
+      "category": "pinyin_12c",
+      "offset": 103862310,
+      "length": 20884
+    },
+    {
+      "id": 261,
+      "name": "pinyin_wc:pg24050_huangdi_yinfujing_chinese.txt:REV",
+      "category": "pinyin_12c_rev",
+      "offset": 103883226,
+      "length": 20884
+    },
+    {
+      "id": 262,
+      "name": "pinyin_wc:pg24112_huainanzi_chinese.txt",
+      "category": "pinyin_12c",
+      "offset": 103904142,
+      "length": 29753
+    },
+    {
+      "id": 263,
+      "name": "pinyin_wc:pg24112_huainanzi_chinese.txt:REV",
+      "category": "pinyin_12c_rev",
+      "offset": 103933927,
+      "length": 29753
+    },
+    {
+      "id": 264,
+      "name": "pinyin_wc:pg25202_wumenguan_mumonkan_chinese.txt",
+      "category": "pinyin_12c",
+      "offset": 103963712,
+      "length": 669573
+    },
+    {
+      "id": 265,
+      "name": "pinyin_wc:pg25202_wumenguan_mumonkan_chinese.txt:REV",
+      "category": "pinyin_12c_rev",
+      "offset": 104633317,
+      "length": 669573
+    },
+    {
+      "id": 266,
+      "name": "pinyin_wc:pg25245_baopuzi_daozang_chinese.txt",
+      "category": "pinyin_12c",
+      "offset": 105302922,
+      "length": 600109
+    },
+    {
+      "id": 267,
+      "name": "pinyin_wc:pg25245_baopuzi_daozang_chinese.txt:REV",
+      "category": "pinyin_12c_rev",
+      "offset": 105903063,
+      "length": 600109
+    },
+    {
+      "id": 268,
+      "name": "pinyin_wc:pg25501_iching_zhouyi_chinese.txt",
+      "category": "pinyin_12c",
+      "offset": 106503204,
+      "length": 58699
+    },
+    {
+      "id": 269,
+      "name": "pinyin_wc:pg25501_iching_zhouyi_chinese.txt:REV",
+      "category": "pinyin_12c_rev",
+      "offset": 106561935,
+      "length": 58699
+    },
+    {
+      "id": 270,
+      "name": "pinyin_wc:pg7337_taoteching_chinese.txt",
+      "category": "pinyin_12c",
+      "offset": 106620666,
+      "length": 15294
+    },
+    {
+      "id": 271,
+      "name": "pinyin_wc:pg7337_taoteching_chinese.txt:REV",
+      "category": "pinyin_12c_rev",
+      "offset": 106635992,
+      "length": 15294
+    },
+    {
+      "id": 272,
+      "name": "priv:sutra:heart_sutra_sanskrit_iast:LAT",
+      "category": "sutra_koan",
+      "offset": 106651318,
+      "length": 1140
+    },
+    {
+      "id": 273,
+      "name": "priv:sutra:heart_sutra_sanskrit_iast:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 106652490,
+      "length": 1140
+    },
+    {
+      "id": 274,
+      "name": "priv:sutra:heart_sutra_xuanzang_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 106653662,
+      "length": 689
+    },
+    {
+      "id": 275,
+      "name": "priv:sutra:heart_sutra_xuanzang_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 106654383,
+      "length": 689
+    },
+    {
+      "id": 276,
+      "name": "priv:sutra:heart_sutra_xuanzang_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 106655104,
+      "length": 737
+    },
+    {
+      "id": 277,
+      "name": "priv:sutra:heart_sutra_xuanzang_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 106655873,
+      "length": 737
+    },
+    {
+      "id": 278,
+      "name": "priv:sutra:heart_sutra_japanese_romaji:LAT",
+      "category": "sutra_koan",
+      "offset": 106656642,
+      "length": 722
+    },
+    {
+      "id": 279,
+      "name": "priv:sutra:heart_sutra_japanese_romaji:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 106657396,
+      "length": 722
+    },
+    {
+      "id": 280,
+      "name": "priv:sutra:heart_sutra_max_muller_en:LAT",
+      "category": "sutra_koan",
+      "offset": 106658150,
+      "length": 933
+    },
+    {
+      "id": 281,
+      "name": "priv:sutra:heart_sutra_max_muller_en:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 106659115,
+      "length": 933
+    },
+    {
+      "id": 282,
+      "name": "priv:hermetica:tabula_smaragdina_latin_and_newton:LAT",
+      "category": "hermetic_rare",
+      "offset": 106660080,
+      "length": 948
+    },
+    {
+      "id": 283,
+      "name": "priv:hermetica:tabula_smaragdina_latin_and_newton:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 106661060,
+      "length": 948
+    },
+    {
+      "id": 284,
+      "name": "priv:daozang:yinfujing_and_qingjingjing_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 106662040,
+      "length": 832
+    },
+    {
+      "id": 285,
+      "name": "priv:daozang:yinfujing_and_qingjingjing_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 106662904,
+      "length": 832
+    },
+    {
+      "id": 286,
+      "name": "priv:daozang:yinfujing_and_qingjingjing_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 106663768,
+      "length": 940
+    },
+    {
+      "id": 287,
+      "name": "priv:daozang:yinfujing_and_qingjingjing_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 106664740,
+      "length": 940
+    },
+    {
+      "id": 288,
+      "name": "priv:private_repo:open_silkroad_v1_5:LAT",
+      "category": "east_asian_rare",
+      "offset": 106665712,
+      "length": 417399
+    },
+    {
+      "id": 289,
+      "name": "priv:private_repo:open_silkroad_v1_5:PINYIN",
+      "category": "east_asian_rare",
+      "offset": 107083143,
+      "length": 666395
+    },
+    {
+      "id": 290,
+      "name": "priv:private_repo:open_silkroad_v1_5:WADEGILES",
+      "category": "east_asian_rare",
+      "offset": 107749570,
+      "length": 742168
+    },
+    {
+      "id": 291,
+      "name": "priv:private_repo:wellcome_ms3563:LAT",
+      "category": "east_asian_rare",
+      "offset": 108491770,
+      "length": 6447
+    },
+    {
+      "id": 292,
+      "name": "priv:private_repo:wellcome_ms3563:LAT:REV",
+      "category": "east_asian_rare",
+      "offset": 108498249,
+      "length": 6447
+    },
+    {
+      "id": 293,
+      "name": "priv:private_repo:xuannu_qimen_2026:LAT",
+      "category": "east_asian_rare",
+      "offset": 108504728,
+      "length": 538034
+    },
+    {
+      "id": 294,
+      "name": "priv:private_repo:xuannu_qimen_2026:PINYIN",
+      "category": "east_asian_rare",
+      "offset": 109042794,
+      "length": 9575
+    },
+    {
+      "id": 295,
+      "name": "priv:private_repo:xuannu_qimen_2026:PINYIN:REV",
+      "category": "east_asian_rare",
+      "offset": 109052401,
+      "length": 9575
+    },
+    {
+      "id": 296,
+      "name": "priv:private_repo:xuannu_qimen_2026:WADEGILES",
+      "category": "east_asian_rare",
+      "offset": 109062008,
+      "length": 10721
+    },
+    {
+      "id": 297,
+      "name": "priv:private_repo:xuannu_qimen_2026:WADEGILES:REV",
+      "category": "east_asian_rare",
+      "offset": 109072761,
+      "length": 10721
+    },
+    {
+      "id": 298,
+      "name": "priv:ssot:qimen_tongzong_rb00023161:LAT",
+      "category": "east_asian_rare",
+      "offset": 109083514,
+      "length": 14949
+    },
+    {
+      "id": 299,
+      "name": "priv:ssot:qimen_tongzong_rb00023161:LAT:REV",
+      "category": "east_asian_rare",
+      "offset": 109098495,
+      "length": 14949
+    },
+    {
+      "id": 300,
+      "name": "priv:ssot:qimen_tongzong_rb00023161:PINYIN",
+      "category": "east_asian_rare",
+      "offset": 109113476,
+      "length": 1794
+    },
+    {
+      "id": 301,
+      "name": "priv:ssot:qimen_tongzong_rb00023161:PINYIN:REV",
+      "category": "east_asian_rare",
+      "offset": 109115302,
+      "length": 1794
+    },
+    {
+      "id": 302,
+      "name": "priv:ssot:qimen_tongzong_rb00023161:WADEGILES",
+      "category": "east_asian_rare",
+      "offset": 109117128,
+      "length": 1982
+    },
+    {
+      "id": 303,
+      "name": "priv:ssot:qimen_tongzong_rb00023161:WADEGILES:REV",
+      "category": "east_asian_rare",
+      "offset": 109119142,
+      "length": 1982
+    },
+    {
+      "id": 304,
+      "name": "priv:ssot:qimen_astrolabe_spec:LAT",
+      "category": "east_asian_rare",
+      "offset": 109121156,
+      "length": 1531
+    },
+    {
+      "id": 305,
+      "name": "priv:ssot:qimen_astrolabe_spec:LAT:REV",
+      "category": "east_asian_rare",
+      "offset": 109122719,
+      "length": 1531
+    },
+    {
+      "id": 306,
+      "name": "priv:ssot:qimen_astrolabe_spec:PINYIN",
+      "category": "east_asian_rare",
+      "offset": 109124282,
+      "length": 17147
+    },
+    {
+      "id": 307,
+      "name": "priv:ssot:qimen_astrolabe_spec:PINYIN:REV",
+      "category": "east_asian_rare",
+      "offset": 109141461,
+      "length": 17147
+    },
+    {
+      "id": 308,
+      "name": "priv:ssot:qimen_astrolabe_spec:WADEGILES",
+      "category": "east_asian_rare",
+      "offset": 109158640,
+      "length": 19351
+    },
+    {
+      "id": 309,
+      "name": "priv:ssot:qimen_astrolabe_spec:WADEGILES:REV",
+      "category": "east_asian_rare",
+      "offset": 109178023,
+      "length": 19351
+    },
+    {
+      "id": 310,
+      "name": "priv:ssot:xuannu_local_bundle:LAT",
+      "category": "east_asian_rare",
+      "offset": 109197406,
+      "length": 2795
+    },
+    {
+      "id": 311,
+      "name": "priv:ssot:xuannu_local_bundle:LAT:REV",
+      "category": "east_asian_rare",
+      "offset": 109200233,
+      "length": 2795
+    },
+    {
+      "id": 312,
+      "name": "priv:ssot:wujing_zongyao_and_classical_iroha:LAT",
+      "category": "east_asian_rare",
+      "offset": 109203060,
+      "length": 47665
+    },
+    {
+      "id": 313,
+      "name": "priv:ssot:wujing_zongyao_and_classical_iroha:LAT:REV",
+      "category": "east_asian_rare",
+      "offset": 109250757,
+      "length": 47665
+    },
+    {
+      "id": 314,
+      "name": "priv:ssot:wujing_zongyao_and_classical_iroha:PINYIN",
+      "category": "east_asian_rare",
+      "offset": 109298454,
+      "length": 8505
+    },
+    {
+      "id": 315,
+      "name": "priv:ssot:wujing_zongyao_and_classical_iroha:PINYIN:REV",
+      "category": "east_asian_rare",
+      "offset": 109306991,
+      "length": 8505
+    },
+    {
+      "id": 316,
+      "name": "priv:ssot:wujing_zongyao_and_classical_iroha:WADEGILES",
+      "category": "east_asian_rare",
+      "offset": 109315528,
+      "length": 9629
+    },
+    {
+      "id": 317,
+      "name": "priv:ssot:wujing_zongyao_and_classical_iroha:WADEGILES:REV",
+      "category": "east_asian_rare",
+      "offset": 109325189,
+      "length": 9629
+    },
+    {
+      "id": 318,
+      "name": "priv:ssot:shuishu_eap143_eap460:LAT",
+      "category": "east_asian_rare",
+      "offset": 109334850,
+      "length": 767445
+    },
+    {
+      "id": 319,
+      "name": "priv:harvest:diamond_sutra_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 110102327,
+      "length": 14549
+    },
+    {
+      "id": 320,
+      "name": "priv:harvest:diamond_sutra_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 110116908,
+      "length": 14549
+    },
+    {
+      "id": 321,
+      "name": "priv:harvest:diamond_sutra_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 110131489,
+      "length": 246299
+    },
+    {
+      "id": 322,
+      "name": "priv:harvest:diamond_sutra_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 110377820,
+      "length": 275660
+    },
+    {
+      "id": 323,
+      "name": "priv:harvest:diamond_sutra_gemmell_en:LAT",
+      "category": "sutra_koan",
+      "offset": 110653512,
+      "length": 126145
+    },
+    {
+      "id": 324,
+      "name": "priv:harvest:diamond_sutra_gemmell_en:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 110779689,
+      "length": 126145
+    },
+    {
+      "id": 325,
+      "name": "priv:harvest:wumenguan_mumonkan_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 110905866,
+      "length": 14611
+    },
+    {
+      "id": 326,
+      "name": "priv:harvest:wumenguan_mumonkan_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 110920509,
+      "length": 14611
+    },
+    {
+      "id": 327,
+      "name": "priv:harvest:wumenguan_mumonkan_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 110935152,
+      "length": 669254
+    },
+    {
+      "id": 328,
+      "name": "priv:harvest:wumenguan_mumonkan_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 111604438,
+      "length": 741342
+    },
+    {
+      "id": 329,
+      "name": "priv:harvest:biyanlu_blue_cliff_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 112345812,
+      "length": 410339
+    },
+    {
+      "id": 330,
+      "name": "priv:harvest:taoteching_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 112756183,
+      "length": 14618
+    },
+    {
+      "id": 331,
+      "name": "priv:harvest:taoteching_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 112770833,
+      "length": 14618
+    },
+    {
+      "id": 332,
+      "name": "priv:harvest:taoteching_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 112785483,
+      "length": 15305
+    },
+    {
+      "id": 333,
+      "name": "priv:harvest:taoteching_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 112800820,
+      "length": 15305
+    },
+    {
+      "id": 334,
+      "name": "priv:harvest:taoteching_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 112816157,
+      "length": 16953
+    },
+    {
+      "id": 335,
+      "name": "priv:harvest:taoteching_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 112833142,
+      "length": 16953
+    },
+    {
+      "id": 336,
+      "name": "priv:harvest:zhuangzi_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 112850127,
+      "length": 200695
+    },
+    {
+      "id": 337,
+      "name": "priv:harvest:iching_zhouyi_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 113050854,
+      "length": 14584
+    },
+    {
+      "id": 338,
+      "name": "priv:harvest:iching_zhouyi_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 113065470,
+      "length": 14584
+    },
+    {
+      "id": 339,
+      "name": "priv:harvest:iching_zhouyi_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 113080086,
+      "length": 58649
+    },
+    {
+      "id": 340,
+      "name": "priv:harvest:iching_zhouyi_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 113138767,
+      "length": 58649
+    },
+    {
+      "id": 341,
+      "name": "priv:harvest:iching_zhouyi_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 113197448,
+      "length": 66607
+    },
+    {
+      "id": 342,
+      "name": "priv:harvest:iching_zhouyi_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 113264087,
+      "length": 66607
+    },
+    {
+      "id": 343,
+      "name": "priv:harvest:suntzu_bingfa_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 113330726,
+      "length": 14607
+    },
+    {
+      "id": 344,
+      "name": "priv:harvest:suntzu_bingfa_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 113345365,
+      "length": 14607
+    },
+    {
+      "id": 345,
+      "name": "priv:harvest:suntzu_bingfa_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 113360004,
+      "length": 16426
+    },
+    {
+      "id": 346,
+      "name": "priv:harvest:suntzu_bingfa_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 113376462,
+      "length": 16426
+    },
+    {
+      "id": 347,
+      "name": "priv:harvest:suntzu_bingfa_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 113392920,
+      "length": 18660
+    },
+    {
+      "id": 348,
+      "name": "priv:harvest:suntzu_bingfa_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 113411612,
+      "length": 18660
+    },
+    {
+      "id": 349,
+      "name": "priv:harvest:suntzu_art_of_war_giles_en:LAT",
+      "category": "sutra_koan",
+      "offset": 113430304,
+      "length": 241426
+    },
+    {
+      "id": 350,
+      "name": "priv:harvest:liutao_wujing_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 113671762,
+      "length": 14546
+    },
+    {
+      "id": 351,
+      "name": "priv:harvest:liutao_wujing_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 113686340,
+      "length": 14546
+    },
+    {
+      "id": 352,
+      "name": "priv:harvest:liutao_wujing_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 113700918,
+      "length": 2558
+    },
+    {
+      "id": 353,
+      "name": "priv:harvest:liutao_wujing_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 113703508,
+      "length": 2558
+    },
+    {
+      "id": 354,
+      "name": "priv:harvest:liutao_wujing_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 113706098,
+      "length": 2839
+    },
+    {
+      "id": 355,
+      "name": "priv:harvest:liutao_wujing_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 113708969,
+      "length": 2839
+    },
+    {
+      "id": 356,
+      "name": "priv:harvest:sanshiliuji_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 113711840,
+      "length": 14549
+    },
+    {
+      "id": 357,
+      "name": "priv:harvest:sanshiliuji_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 113726421,
+      "length": 14549
+    },
+    {
+      "id": 358,
+      "name": "priv:harvest:sanshiliuji_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 113741002,
+      "length": 260392
+    },
+    {
+      "id": 359,
+      "name": "priv:harvest:sanshiliuji_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 114001426,
+      "length": 296742
+    },
+    {
+      "id": 360,
+      "name": "priv:harvest:huangdi_yinfujing_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 114298200,
+      "length": 14600
+    },
+    {
+      "id": 361,
+      "name": "priv:harvest:huangdi_yinfujing_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 114312832,
+      "length": 14600
+    },
+    {
+      "id": 362,
+      "name": "priv:harvest:huangdi_yinfujing_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 114327464,
+      "length": 20903
+    },
+    {
+      "id": 363,
+      "name": "priv:harvest:huangdi_yinfujing_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 114348399,
+      "length": 20903
+    },
+    {
+      "id": 364,
+      "name": "priv:harvest:huangdi_yinfujing_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 114369334,
+      "length": 23338
+    },
+    {
+      "id": 365,
+      "name": "priv:harvest:huangdi_yinfujing_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 114392704,
+      "length": 23338
+    },
+    {
+      "id": 366,
+      "name": "priv:harvest:baopuzi_daozang_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 114416074,
+      "length": 14543
+    },
+    {
+      "id": 367,
+      "name": "priv:harvest:baopuzi_daozang_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 114430649,
+      "length": 14543
+    },
+    {
+      "id": 368,
+      "name": "priv:harvest:baopuzi_daozang_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 114445224,
+      "length": 599646
+    },
+    {
+      "id": 369,
+      "name": "priv:harvest:baopuzi_daozang_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 115044902,
+      "length": 671305
+    },
+    {
+      "id": 370,
+      "name": "priv:harvest:huainanzi_chinese:LAT",
+      "category": "sutra_koan",
+      "offset": 115716239,
+      "length": 14607
+    },
+    {
+      "id": 371,
+      "name": "priv:harvest:huainanzi_chinese:LAT:REV",
+      "category": "sutra_koan",
+      "offset": 115730878,
+      "length": 14607
+    },
+    {
+      "id": 372,
+      "name": "priv:harvest:huainanzi_chinese:PINYIN",
+      "category": "sutra_koan",
+      "offset": 115745517,
+      "length": 29778
+    },
+    {
+      "id": 373,
+      "name": "priv:harvest:huainanzi_chinese:PINYIN:REV",
+      "category": "sutra_koan",
+      "offset": 115775327,
+      "length": 29778
+    },
+    {
+      "id": 374,
+      "name": "priv:harvest:huainanzi_chinese:WADEGILES",
+      "category": "sutra_koan",
+      "offset": 115805137,
+      "length": 33464
+    },
+    {
+      "id": 375,
+      "name": "priv:harvest:huainanzi_chinese:WADEGILES:REV",
+      "category": "sutra_koan",
+      "offset": 115838633,
+      "length": 33464
+    },
+    {
+      "id": 376,
+      "name": "priv:harvest:bruno_de_la_causa:LAT",
+      "category": "hermetic_rare",
+      "offset": 115872129,
+      "length": 161769
+    },
+    {
+      "id": 377,
+      "name": "priv:harvest:bruno_de_la_causa:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 116033930,
+      "length": 161769
+    },
+    {
+      "id": 378,
+      "name": "priv:harvest:bruno_cena_de_le_ceneri:LAT",
+      "category": "hermetic_rare",
+      "offset": 116195731,
+      "length": 162151
+    },
+    {
+      "id": 379,
+      "name": "priv:harvest:bruno_cena_de_le_ceneri:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 116357914,
+      "length": 162151
+    },
+    {
+      "id": 380,
+      "name": "priv:harvest:bruno_infinito_universo:LAT",
+      "category": "hermetic_rare",
+      "offset": 116520097,
+      "length": 188431
+    },
+    {
+      "id": 381,
+      "name": "priv:harvest:bruno_infinito_universo:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 116708560,
+      "length": 188431
+    },
+    {
+      "id": 382,
+      "name": "priv:harvest:bruno_spaccio_bestia:LAT",
+      "category": "hermetic_rare",
+      "offset": 116897023,
+      "length": 166056
+    },
+    {
+      "id": 383,
+      "name": "priv:harvest:bruno_spaccio_bestia:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 117063111,
+      "length": 166056
+    },
+    {
+      "id": 384,
+      "name": "priv:harvest:bruno_cabala_pegaseo:LAT",
+      "category": "hermetic_rare",
+      "offset": 117229199,
+      "length": 435666
+    },
+    {
+      "id": 385,
+      "name": "priv:harvest:bruno_de_umbris_idearum_latin:LAT",
+      "category": "hermetic_rare",
+      "offset": 117664897,
+      "length": 565693
+    },
+    {
+      "id": 386,
+      "name": "priv:harvest:westcott_sefer_yetzirah_en:LAT",
+      "category": "hermetic_rare",
+      "offset": 118230622,
+      "length": 173646
+    },
+    {
+      "id": 387,
+      "name": "priv:harvest:westcott_sefer_yetzirah_en:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 118404300,
+      "length": 173646
+    },
+    {
+      "id": 388,
+      "name": "priv:harvest:mathers_kabbalah_unveiled_en:LAT",
+      "category": "hermetic_rare",
+      "offset": 118577978,
+      "length": 84695
+    },
+    {
+      "id": 389,
+      "name": "priv:harvest:mathers_kabbalah_unveiled_en:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 118662705,
+      "length": 84695
+    },
+    {
+      "id": 390,
+      "name": "priv:harvest:key_of_solomon_mathers_en:LAT",
+      "category": "hermetic_rare",
+      "offset": 118747432,
+      "length": 219239
+    },
+    {
+      "id": 391,
+      "name": "priv:harvest:mead_corpus_hermeticum_v1:LAT",
+      "category": "hermetic_rare",
+      "offset": 118966703,
+      "length": 186125
+    },
+    {
+      "id": 392,
+      "name": "priv:harvest:mead_corpus_hermeticum_v1:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 119152860,
+      "length": 186125
+    },
+    {
+      "id": 393,
+      "name": "priv:harvest:mead_corpus_hermeticum_v3:LAT",
+      "category": "hermetic_rare",
+      "offset": 119339017,
+      "length": 199761
+    },
+    {
+      "id": 394,
+      "name": "priv:harvest:mead_corpus_hermeticum_v3:LAT:REV",
+      "category": "hermetic_rare",
+      "offset": 119538810,
+      "length": 199761
+    },
+    {
+      "id": 395,
+      "name": "priv:harvest:dee_monas_euclid_preface:LAT",
+      "category": "hermetic_rare",
+      "offset": 119738603,
+      "length": 587572
+    }
+  ],
+  "streams36": [
+    {
+      "id": 0,
+      "name": "cicada106:keys/runepoem_oe.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 0,
+      "length": 3078
+    },
+    {
+      "id": 1,
+      "name": "cicada106:keys/runepoem_translit.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 3110,
+      "length": 3079
+    },
+    {
+      "id": 2,
+      "name": "cicada106:keys/self_reliance.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 6221,
+      "length": 52311
+    },
+    {
+      "id": 3,
+      "name": "cicada106:keys/solved_plaintext.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 58564,
+      "length": 12050
+    },
+    {
+      "id": 4,
+      "name": "cicada106:keys/thematic.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 70646,
+      "length": 374
+    },
+    {
+      "id": 5,
+      "name": "cicada106:keys/words_expanded.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 71052,
+      "length": 4655
+    },
+    {
+      "id": 6,
+      "name": "cicada106:keys/armada18/agrippa_occult_philosophy_book1_1651jf.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 75739,
+      "length": 342254
+    },
+    {
+      "id": 7,
+      "name": "cicada106:keys/armada18/agrippa_occult_philosophy_book2_1651jf.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 418025,
+      "length": 262865
+    },
+    {
+      "id": 8,
+      "name": "cicada106:keys/armada18/agrippa_occult_philosophy_book3_1651jf.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 680922,
+      "length": 435781
+    },
+    {
+      "id": 9,
+      "name": "cicada106:keys/armada18/blavatsky_secret_doctrine_v1.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 1116735,
+      "length": 1749361
+    },
+    {
+      "id": 10,
+      "name": "cicada106:keys/armada18/cicada_2012_2013_puzzle_texts.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 2866128,
+      "length": 1564
+    },
+    {
+      "id": 11,
+      "name": "cicada106:keys/armada18/cicada_koans_and_lp_sections.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 2867724,
+      "length": 3819
+    },
+    {
+      "id": 12,
+      "name": "cicada106:keys/armada18/cicada_pgp_messages.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 2871575,
+      "length": 1728
+    },
+    {
+      "id": 13,
+      "name": "cicada106:keys/armada18/crowley_book_of_lies_clean.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 2873335,
+      "length": 55559
+    },
+    {
+      "id": 14,
+      "name": "cicada106:keys/armada18/crowley_book_of_the_law_hermetic.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 2928926,
+      "length": 28479
+    },
+    {
+      "id": 15,
+      "name": "cicada106:keys/armada18/crowley_liber777_clean.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 2957437,
+      "length": 103447
+    },
+    {
+      "id": 16,
+      "name": "cicada106:keys/armada18/dante_inferno_cary.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 3060916,
+      "length": 187958
+    },
+    {
+      "id": 17,
+      "name": "cicada106:keys/armada18/dante_inferno_longfellow.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 3248906,
+      "length": 580907
+    },
+    {
+      "id": 18,
+      "name": "cicada106:keys/armada18/declaration_of_independence.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 3829845,
+      "length": 9863
+    },
+    {
+      "id": 19,
+      "name": "cicada106:keys/armada18/emerson_essays_first_series.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 3839740,
+      "length": 386107
+    },
+    {
+      "id": 20,
+      "name": "cicada106:keys/armada18/emerson_essays_second_series.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 4225879,
+      "length": 307212
+    },
+    {
+      "id": 21,
+      "name": "cicada106:keys/armada18/homer_odyssey_butler.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 4533123,
+      "length": 630423
+    },
+    {
+      "id": 22,
+      "name": "cicada106:keys/armada18/kjb_ecclesiastes.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 5163578,
+      "length": 26464
+    },
+    {
+      "id": 23,
+      "name": "cicada106:keys/armada18/kjb_genesis.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 5190074,
+      "length": 186878
+    },
+    {
+      "id": 24,
+      "name": "cicada106:keys/armada18/kjb_gospel_john.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 5376984,
+      "length": 91594
+    },
+    {
+      "id": 25,
+      "name": "cicada106:keys/armada18/kjb_psalms.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 5468610,
+      "length": 209958
+    },
+    {
+      "id": 26,
+      "name": "cicada106:keys/armada18/kjb_revelation.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 5678600,
+      "length": 57574
+    },
+    {
+      "id": 27,
+      "name": "cicada106:keys/armada18/levi_history_of_magic.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 5736206,
+      "length": 986790
+    },
+    {
+      "id": 28,
+      "name": "cicada106:keys/armada18/lovecraft_call_of_cthulhu.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 6723028,
+      "length": 66035
+    },
+    {
+      "id": 29,
+      "name": "cicada106:keys/armada18/lovecraft_charles_dexter_ward.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 6789095,
+      "length": 244704
+    },
+    {
+      "id": 30,
+      "name": "cicada106:keys/armada18/lovecraft_colour_out_of_space.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 7033831,
+      "length": 65145
+    },
+    {
+      "id": 31,
+      "name": "cicada106:keys/armada18/lovecraft_dunwich_horror.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 7099008,
+      "length": 94883
+    },
+    {
+      "id": 32,
+      "name": "cicada106:keys/armada18/lovecraft_mountains_madness.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 7193923,
+      "length": 228461
+    },
+    {
+      "id": 33,
+      "name": "cicada106:keys/armada18/lovecraft_shunned_house.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 7422416,
+      "length": 59856
+    },
+    {
+      "id": 34,
+      "name": "cicada106:keys/armada18/lp1_english_forward.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 7482304,
+      "length": 3744
+    },
+    {
+      "id": 35,
+      "name": "cicada106:keys/armada18/lp1_english_reversed.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 7486080,
+      "length": 3743
+    },
+    {
+      "id": 36,
+      "name": "cicada106:keys/armada18/mabinogion_vol1_guest_edwards_ed.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 7489855,
+      "length": 168648
+    },
+    {
+      "id": 37,
+      "name": "cicada106:keys/armada18/mabinogion_vol2_guest_edwards_ed.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 7658535,
+      "length": 182889
+    },
+    {
+      "id": 38,
+      "name": "cicada106:keys/armada18/magna_carta.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 7841456,
+      "length": 74838
+    },
+    {
+      "id": 39,
+      "name": "cicada106:keys/armada18/manly_hall_initiates_flame.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 7916326,
+      "length": 69843
+    },
+    {
+      "id": 40,
+      "name": "cicada106:keys/armada18/melville_moby_dick.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 7986201,
+      "length": 1129514
+    },
+    {
+      "id": 41,
+      "name": "cicada106:keys/armada18/plato_republic_jowett.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 9115747,
+      "length": 1116261
+    },
+    {
+      "id": 42,
+      "name": "cicada106:keys/armada18/poe_complete_works.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 10232040,
+      "length": 2376432
+    },
+    {
+      "id": 43,
+      "name": "cicada106:keys/armada18/poe_tales_vol2.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 12608504,
+      "length": 510945
+    },
+    {
+      "id": 44,
+      "name": "cicada106:keys/armada18/shakespeare_hamlet.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 13119481,
+      "length": 165241
+    },
+    {
+      "id": 45,
+      "name": "cicada106:keys/armada18/shakespeare_tempest.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 13284754,
+      "length": 114240
+    },
+    {
+      "id": 46,
+      "name": "cicada106:keys/armada18/us_constitution.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 13399026,
+      "length": 26264
+    },
+    {
+      "id": 47,
+      "name": "cicada106:keys/armada19/aesop_fables.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 13425322,
+      "length": 217774
+    },
+    {
+      "id": 48,
+      "name": "cicada106:keys/armada19/arabian_nights_burton_v1.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 13643128,
+      "length": 916057
+    },
+    {
+      "id": 49,
+      "name": "cicada106:keys/armada19/arabian_nights_lane.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 14559217,
+      "length": 1369545
+    },
+    {
+      "id": 50,
+      "name": "cicada106:keys/armada19/aristotle_nicomachean_ethics.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 15928794,
+      "length": 609555
+    },
+    {
+      "id": 51,
+      "name": "cicada106:keys/armada19/bacon_novum_organum.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 16538381,
+      "length": 520452
+    },
+    {
+      "id": 52,
+      "name": "cicada106:keys/armada19/bhagavad_gita_arnold.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 17058865,
+      "length": 126851
+    },
+    {
+      "id": 53,
+      "name": "cicada106:keys/armada19/bible_douay_rheims.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 17185748,
+      "length": 4937219
+    },
+    {
+      "id": 54,
+      "name": "cicada106:keys/armada19/blavatsky_secret_doctrine_v2.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 22122999,
+      "length": 2091060
+    },
+    {
+      "id": 55,
+      "name": "cicada106:keys/armada19/bunyan_pilgrims_progress.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 24214091,
+      "length": 294410
+    },
+    {
+      "id": 56,
+      "name": "cicada106:keys/armada19/carroll_sylvie_and_bruno.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 24508533,
+      "length": 350993
+    },
+    {
+      "id": 57,
+      "name": "cicada106:keys/armada19/cervantes_don_quixote_ormsby.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 24859558,
+      "length": 2162345
+    },
+    {
+      "id": 58,
+      "name": "cicada106:keys/armada19/cicero_tusculan_disputations.txt:K36",
+      "category": "cicada106_latin_k36",
+      "offset": 27021935,
+      "length": 969061
+    },
+    {
+      "id": 59,
+      "name": "cicada106:keys/armada19/dequincey_opium_eater.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 27991028,
+      "length": 221484
+    },
+    {
+      "id": 60,
+      "name": "cicada106:keys/armada19/gibbon_decline_fall_v1.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 28212544,
+      "length": 1045174
+    },
+    {
+      "id": 61,
+      "name": "cicada106:keys/armada19/goethe_faust_taylor.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 29257750,
+      "length": 222468
+    },
+    {
+      "id": 62,
+      "name": "cicada106:keys/armada19/gospel_of_buddha_carus.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 29480250,
+      "length": 473630
+    },
+    {
+      "id": 63,
+      "name": "cicada106:keys/armada19/grimm_fairy_tales.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 29953912,
+      "length": 497049
+    },
+    {
+      "id": 64,
+      "name": "cicada106:keys/armada19/herodotus_histories.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 30450993,
+      "length": 205154
+    },
+    {
+      "id": 65,
+      "name": "cicada106:keys/armada19/hesiod_theogony_works.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 30656179,
+      "length": 481214
+    },
+    {
+      "id": 66,
+      "name": "cicada106:keys/armada19/homer_iliad.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 31137425,
+      "length": 772931
+    },
+    {
+      "id": 67,
+      "name": "cicada106:keys/armada19/kant_critique_pure_reason.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 31910388,
+      "length": 1210585
+    },
+    {
+      "id": 68,
+      "name": "cicada106:keys/armada19/kjb_ezekiel.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 33121005,
+      "length": 210088
+    },
+    {
+      "id": 69,
+      "name": "cicada106:keys/armada19/kjb_isaiah.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 33331125,
+      "length": 199908
+    },
+    {
+      "id": 70,
+      "name": "cicada106:keys/armada19/kjb_job.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 33531065,
+      "length": 107966
+    },
+    {
+      "id": 71,
+      "name": "cicada106:keys/armada19/leibniz_theodicy.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 33639063,
+      "length": 1021158
+    },
+    {
+      "id": 72,
+      "name": "cicada106:keys/armada19/lucretius_nature_things.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 34660253,
+      "length": 406069
+    },
+    {
+      "id": 73,
+      "name": "cicada106:keys/armada19/mahabharata_v1_ganguli.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 35066354,
+      "length": 826963
+    },
+    {
+      "id": 74,
+      "name": "cicada106:keys/armada19/mill_on_liberty.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 35893349,
+      "length": 306375
+    },
+    {
+      "id": 75,
+      "name": "cicada106:keys/armada19/milton_paradise_regained.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 36199756,
+      "length": 100865
+    },
+    {
+      "id": 76,
+      "name": "cicada106:keys/armada19/nietzsche_twilight_idols.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 36300653,
+      "length": 405993
+    },
+    {
+      "id": 77,
+      "name": "cicada106:keys/armada19/ovid_metamorphoses.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 36706678,
+      "length": 669224
+    },
+    {
+      "id": 78,
+      "name": "cicada106:keys/armada19/ovid_metamorphoses_viii_xv.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 37375934,
+      "length": 740549
+    },
+    {
+      "id": 79,
+      "name": "cicada106:keys/armada19/paine_age_of_reason.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 38116515,
+      "length": 392400
+    },
+    {
+      "id": 80,
+      "name": "cicada106:keys/armada19/paine_common_sense.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 38508947,
+      "length": 121761
+    },
+    {
+      "id": 81,
+      "name": "cicada106:keys/armada19/plato_symposium.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 38630740,
+      "length": 184496
+    },
+    {
+      "id": 82,
+      "name": "cicada106:keys/armada19/plato_timaeus.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 38815268,
+      "length": 398560
+    },
+    {
+      "id": 83,
+      "name": "cicada106:keys/armada19/schopenhauer_world_will.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 39213860,
+      "length": 1054233
+    },
+    {
+      "id": 84,
+      "name": "cicada106:keys/armada19/shelley_frankenstein.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 40268125,
+      "length": 412004
+    },
+    {
+      "id": 85,
+      "name": "cicada106:keys/armada19/stoker_dracula.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 40680161,
+      "length": 797806
+    },
+    {
+      "id": 86,
+      "name": "cicada106:keys/armada19/suetonius_twelve_caesars.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 41477999,
+      "length": 1274596
+    },
+    {
+      "id": 87,
+      "name": "cicada106:keys/armada19/tao_te_ching_legge.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 42752627,
+      "length": 70923
+    },
+    {
+      "id": 88,
+      "name": "cicada106:keys/armada19/thucydides_peloponnesian_war.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 42823582,
+      "length": 1111930
+    },
+    {
+      "id": 89,
+      "name": "cicada106:keys/armada19/tyndale_new_testament.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 43935544,
+      "length": 1694759
+    },
+    {
+      "id": 90,
+      "name": "cicada106:keys/armada19/upanishads_hume.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 45630335,
+      "length": 112093
+    },
+    {
+      "id": 91,
+      "name": "cicada106:keys/armada19/virgil_aeneid_dryden.txt:K36",
+      "category": "cicada106_latin_k36",
+      "offset": 45742460,
+      "length": 592321
+    },
+    {
+      "id": 92,
+      "name": "cicada106:keys/armada19/virgil_aeneid_latin.txt:K36",
+      "category": "cicada106_latin_k36",
+      "offset": 46334813,
+      "length": 447376
+    },
+    {
+      "id": 93,
+      "name": "cicada106:keys/armada19/voltaire_candide.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 46782221,
+      "length": 206031
+    },
+    {
+      "id": 94,
+      "name": "cicada106:keys/campaign12/walden.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 46988284,
+      "length": 592550
+    },
+    {
+      "id": 95,
+      "name": "cicada106:kjv.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 47580866,
+      "length": 3867960
+    },
+    {
+      "id": 96,
+      "name": "cicada106:moby.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 51448858,
+      "length": 1129525
+    },
+    {
+      "id": 97,
+      "name": "cicada106:pride.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 52578415,
+      "length": 672138
+    },
+    {
+      "id": 98,
+      "name": "cicada106:war.txt:K36",
+      "category": "cicada106_en_k36",
+      "offset": 53250585,
+      "length": 3003924
+    },
+    {
+      "id": 99,
+      "name": "cicada106:scream314_lp.md:K36",
+      "category": "cicada106_en_k36",
+      "offset": 56254541,
+      "length": 50020
+    },
+    {
+      "id": 100,
+      "name": "german:embedded_hermetic_faust_zarathustra_boehme_de.txt:K36",
+      "category": "german_12c_k36",
+      "offset": 56304593,
+      "length": 7480
+    },
+    {
+      "id": 101,
+      "name": "german:pg10800_kant_kritik_reinen_vernunft_de.txt:K36",
+      "category": "german_12c_k36",
+      "offset": 56312105,
+      "length": 2981932
+    },
+    {
+      "id": 102,
+      "name": "german:pg2229_goethe_faust_part1_de.txt:K36",
+      "category": "german_12c_k36",
+      "offset": 59294069,
+      "length": 184808
+    },
+    {
+      "id": 103,
+      "name": "german:pg2230_goethe_faust_part2_de.txt:K36",
+      "category": "german_12c_k36",
+      "offset": 59478909,
+      "length": 287619
+    },
+    {
+      "id": 104,
+      "name": "german:pg38850_schopenhauer_aphorismen_de.txt:K36",
+      "category": "german_12c_k36",
+      "offset": 59766560,
+      "length": 258771
+    },
+    {
+      "id": 105,
+      "name": "german:pg7203_nietzsche_geburt_tragoedie_de.txt:K36",
+      "category": "german_12c_k36",
+      "offset": 60025363,
+      "length": 162113
+    },
+    {
+      "id": 106,
+      "name": "german:pg7205_nietzsche_zarathustra_de.txt:K36",
+      "category": "german_12c_k36",
+      "offset": 60187508,
+      "length": 499674
+    },
+    {
+      "id": 107,
+      "name": "german:pg7206_nietzsche_goetzen_daemmerung_de.txt:K36",
+      "category": "german_12c_k36",
+      "offset": 60687214,
+      "length": 282118
+    },
+    {
+      "id": 108,
+      "name": "german:pg7207_nietzsche_jenseits_gut_boese_de.txt:K36",
+      "category": "german_12c_k36",
+      "offset": 60969364,
+      "length": 554654
+    },
+    {
+      "id": 109,
+      "name": "latin_ver:pg16439_apicii_librorum_x_qui_dicuntur_de_re.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 61524050,
+      "length": 178155
+    },
+    {
+      "id": 110,
+      "name": "latin_ver:pg218_caesar_de_bello_gallico.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 61702237,
+      "length": 142108
+    },
+    {
+      "id": 111,
+      "name": "latin_ver:pg32549_declaration_of_faith_in_latin_and_th.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 61844377,
+      "length": 11214
+    },
+    {
+      "id": 112,
+      "name": "latin_ver:pg33849_confessiones.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 61855623,
+      "length": 854589
+    },
+    {
+      "id": 113,
+      "name": "latin_ver:pg4317_prophetia_ionae.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 62710244,
+      "length": 5725
+    },
+    {
+      "id": 114,
+      "name": "latin_ver:pg46456_mysterium_arcae_boul.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 62716001,
+      "length": 392407
+    },
+    {
+      "id": 115,
+      "name": "latin_ver:pg49764_aristophanis_lysistrata.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 63108440,
+      "length": 71394
+    },
+    {
+      "id": 116,
+      "name": "latin_ver:pg50280_latin_phrase_book.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 63179866,
+      "length": 357950
+    },
+    {
+      "id": 117,
+      "name": "latin_ver:pg56744_puer_romanus.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 63537848,
+      "length": 136712
+    },
+    {
+      "id": 118,
+      "name": "latin_ver:pg57232_pons_tironum.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 63674592,
+      "length": 102897
+    },
+    {
+      "id": 119,
+      "name": "latin_ver:pg57615_fabulae_virginibus_puerisque_aut_nar.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 63777521,
+      "length": 187829
+    },
+    {
+      "id": 120,
+      "name": "latin_ver:pg64146_mons_spes_et_novell_ali.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 63965382,
+      "length": 308869
+    },
+    {
+      "id": 121,
+      "name": "latin_ver:pg68935_insula_thesauraria.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 64274283,
+      "length": 466032
+    },
+    {
+      "id": 122,
+      "name": "latin_ver:pg825_latin_vulgate_bible_book_titles_and_.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 64740347,
+      "length": 7135
+    },
+    {
+      "id": 123,
+      "name": "latin_ver:pg826_latin_vulgate_esther_liber_esther.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 64747514,
+      "length": 45493
+    },
+    {
+      "id": 124,
+      "name": "latin_ver:pg827_latin_vulgate_esther_liber_esther.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 64793039,
+      "length": 43355
+    },
+    {
+      "id": 125,
+      "name": "latin_ver:pg828_latin_vulgate_daniel_prophetia_danie.txt:K36",
+      "category": "latin_12c_k36",
+      "offset": 64836426,
+      "length": 78185
+    },
+    {
+      "id": 126,
+      "name": "pinyin_wc:pg12407_suntzu_bingfa_chinese.txt:K36",
+      "category": "pinyin_12c_k36",
+      "offset": 64914643,
+      "length": 19899
+    },
+    {
+      "id": 127,
+      "name": "pinyin_wc:pg23938_diamond_sutra_chinese.txt:K36",
+      "category": "pinyin_12c_k36",
+      "offset": 64934574,
+      "length": 296470
+    },
+    {
+      "id": 128,
+      "name": "pinyin_wc:pg24041_liutao_wujing_chinese.txt:K36",
+      "category": "pinyin_12c_k36",
+      "offset": 65231076,
+      "length": 3029
+    },
+    {
+      "id": 129,
+      "name": "pinyin_wc:pg24048_sanshiliuji_chinese.txt:K36",
+      "category": "pinyin_12c_k36",
+      "offset": 65234137,
+      "length": 315575
+    },
+    {
+      "id": 130,
+      "name": "pinyin_wc:pg24050_huangdi_yinfujing_chinese.txt:K36",
+      "category": "pinyin_12c_k36",
+      "offset": 65549744,
+      "length": 25240
+    },
+    {
+      "id": 131,
+      "name": "pinyin_wc:pg24112_huainanzi_chinese.txt:K36",
+      "category": "pinyin_12c_k36",
+      "offset": 65575016,
+      "length": 35783
+    },
+    {
+      "id": 132,
+      "name": "pinyin_wc:pg25202_wumenguan_mumonkan_chinese.txt:K36",
+      "category": "pinyin_12c_k36",
+      "offset": 65610831,
+      "length": 805763
+    },
+    {
+      "id": 133,
+      "name": "pinyin_wc:pg25245_baopuzi_daozang_chinese.txt:K36",
+      "category": "pinyin_12c_k36",
+      "offset": 66416626,
+      "length": 722475
+    },
+    {
+      "id": 134,
+      "name": "pinyin_wc:pg25501_iching_zhouyi_chinese.txt:K36",
+      "category": "pinyin_12c_k36",
+      "offset": 67139133,
+      "length": 71103
+    },
+    {
+      "id": 135,
+      "name": "pinyin_wc:pg7337_taoteching_chinese.txt:K36",
+      "category": "pinyin_12c_k36",
+      "offset": 67210268,
+      "length": 18507
+    }
+  ]
+}
