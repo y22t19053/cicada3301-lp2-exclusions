@@ -5,6 +5,7 @@
 *.so
 *.dylib
 *.bin
+*.gz
 *.npz
 *.tar.gz
 *.zip
@@ -13,3 +14,6 @@ build/
 work_*/
 lattices_*/
 .pytest_cache/
+c12_opencl_host
+plant_control_receipt_ci_check.json
+plant_control_receipt_v1_gpu_check.json

@@ -1,0 +1,104 @@
+{
+  "title": "LP2 Statistical Forensics & Structural Constraints",
+  "author": "Jason Yao (Independent Researcher)",
+  "handle": "@y22t19053",
+  "date_utc": "2026-12-22T00:00:00Z",
+  "lp2_stream_anchor": {
+    "unsolved_runes": 12956,
+    "segments": "0..54 (book pages 0..49, 51..55; p50 rune-free base-60 table)",
+    "printed_words": 2896,
+    "comma_joined_sha256": "023312066df471005264b9cbe7997cb77d2a9a6a2dc9b3316d22674023af1585",
+    "observed_doublets": 86,
+    "observed_doublet_rate_pct": 0.6638
+  },
+  "findings": {
+    "v_silent_alphabet_match": {
+      "rejected_m45_digits_included": {
+        "predicted_doublets": 162.6,
+        "z_score": -6.05
+      },
+      "matched_m35_m36_non_digit": {
+        "m_values": [35, 36],
+        "predicted_doublets": [78.83, 89.34],
+        "z_scores": [0.81, -0.355]
+      },
+      "stream_continuity": {
+        "word_break_straddling_doublets": 23,
+        "total_doublets": 86,
+        "expected_by_chance": 19.22,
+        "binomial_p": 0.36,
+        "line_break_straddling_doublets": 4,
+        "line_break_expected": 3.94
+      }
+    },
+    "f_interrupter_and_t7_geometry": {
+      "f_rune_count": 458,
+      "f_rune_pct": 3.535,
+      "uniform_pct": 3.448,
+      "midword_f_observed": 260,
+      "midword_f_null_mean": 255.5,
+      "midword_f_null_sd": 11.0,
+      "midword_f_z": 0.41,
+      "t7_indices_0based": [2739, 4388],
+      "t7_length_runes": 1649,
+      "t7_gaps": [400, 712, 537],
+      "t7_segments": "11..18",
+      "t7_page_boundary_holm_p": 1.0,
+      "p15_divider_indices": {
+        "red_title": 3603,
+        "dollar_divider": 3612,
+        "central_zero_doublet_gap": [3139, 3851]
+      }
+    },
+    "space_locked_english_wfst_exclusion": {
+      "positive_control_600_runes": {
+        "z_ll_with_2pct_f_interrupter": 16.48,
+        "z_ll_uncorrupted": 34.33,
+        "z_hw": -6.87,
+        "blind_lcs": 0.784
+      },
+      "lp2_targets_16_transforms": {
+        "targets": ["Seg 54", "Seg 0", "T7 Core (2739..3600)"],
+        "max_z_ll_range": [1.62, 2.77],
+        "nats_per_rune_range": [-5.11, -4.91],
+        "z_hw_range": [0.94, 3.26]
+      }
+    },
+    "v_delete_0187_word_length_analysis": {
+      "deletion_rate": 0.187,
+      "r49_w2_14word_true_book_hits_baseline": 2883,
+      "r49_w2_14word_true_book_hits_under_vdelete": [0.0, 0.1],
+      "lp2_mean_printed_word_len": 4.474,
+      "lp2_mi_z": 0.03,
+      "lp2_pct_len2": 15.47,
+      "in_order_english_vdelete": {
+        "letters_only_mean": 3.30,
+        "rune_plus_space_mean": [4.04, 4.10],
+        "mi_z": [2.70, 7.39]
+      },
+      "distributional_survivors_tested_in_wave2a_2b": [
+        {
+          "register": "Word-compound Classical Mandarin Pinyin",
+          "mean": 4.47,
+          "js": 0.0096,
+          "mi_z": 1.88,
+          "eng_llr_z": -0.24
+        },
+        {
+          "register": "German (literary/hermetic)",
+          "mean": 4.42,
+          "js": 0.0099,
+          "mi_z": 0.54,
+          "eng_llr_z": 0.31
+        },
+        {
+          "register": "Latin Prose (Classical/Vulgate)",
+          "mean_range": [4.58, 4.72],
+          "pct_len2": 14.7,
+          "mi_z": 0.42,
+          "eng_llr_z": 0.95
+        }
+      ]
+    }
+  }
+}

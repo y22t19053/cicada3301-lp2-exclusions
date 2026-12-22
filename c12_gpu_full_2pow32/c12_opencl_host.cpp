@@ -1,8 +1,12 @@
 // c12_opencl_host.cpp — Dynamic OpenCL Host + Reference Emitter for Cicada 3301 C12 Full-2^32 Sweeps
-// Compiles standalone with MSVC cl.exe /O2 /arch:AVX2 /EHsc /std:c++17 (no OpenCL SDK required; loads OpenCL.dll dynamically).
+// Compiles standalone on Windows (MSVC cl.exe /O2 /arch:AVX2 /EHsc /std:c++17) and POSIX (g++ -O3 -std=c++17 ... -ldl).
 
+#ifdef _WIN32
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
+#else
+#include <dlfcn.h>
+#endif
 #include <chrono>
 #include <cstdint>
 #include <cstdio>
@@ -46,7 +50,11 @@ typedef struct _cl_event *cl_event;
 #define CL_MEM_COPY_HOST_PTR (1 << 5)
 
 struct OpenCLAPI {
+#ifdef _WIN32
     HMODULE dll = nullptr;
+#else
+    void *dll = nullptr;
+#endif
     cl_int (*clGetPlatformIDs)(cl_uint, cl_platform_id*, cl_uint*) = nullptr;
     cl_int (*clGetDeviceIDs)(cl_platform_id, cl_device_type, cl_uint, cl_device_id*, cl_uint*) = nullptr;
     cl_int (*clGetDeviceInfo)(cl_device_id, cl_device_info, size_t, void*, size_t*) = nullptr;
@@ -69,9 +77,23 @@ struct OpenCLAPI {
     cl_int (*clReleaseContext)(cl_context) = nullptr;
 
     bool load() {
+#ifdef _WIN32
         dll = LoadLibraryA("OpenCL.dll");
         if (!dll) return false;
         #define LOAD_SYM(name) name = reinterpret_cast<decltype(name)>(GetProcAddress(dll, #name)); if (!name) return false
+#else
+        const char *cands[] = {
+            "libOpenCL.so.1",
+            "libOpenCL.so",
+            "/System/Library/Frameworks/OpenCL.framework/OpenCL",
+        };
+        for (const char *lib : cands) {
+            dll = dlopen(lib, RTLD_LAZY);
+            if (dll) break;
+        }
+        if (!dll) return false;
+        #define LOAD_SYM(name) name = reinterpret_cast<decltype(name)>(dlsym(dll, #name)); if (!name) return false
+#endif
         LOAD_SYM(clGetPlatformIDs);
         LOAD_SYM(clGetDeviceIDs);
         LOAD_SYM(clGetDeviceInfo);
@@ -179,8 +201,8 @@ static void emit_host_cpython3(uint32_t seed, int m, int direct, std::vector<int
 int main(int argc, char **argv) {
     if (argc < 2) {
         std::cerr << "Usage:\n"
-                  << "  c12_opencl_host.exe emit <mt19937_std|cpython3> <seed> <m> <red> <direct>\n"
-                  << "  c12_opencl_host.exe sweep <stream.txt> <kernels.cl> <kernel_name> <seed_lo> <seed_hi> <chunk_pow2> [json_out]\n";
+                  << "  c12_opencl_host emit <mt19937_std|cpython3> <seed> <m> <red> <direct>\n"
+                  << "  c12_opencl_host sweep <stream.txt> <kernels.cl> <kernel_name> <seed_lo> <seed_hi> <chunk_pow2> [json_out]\n";
         return 2;
     }
 
@@ -271,7 +293,7 @@ int main(int argc, char **argv) {
 
     OpenCLAPI cl;
     if (!cl.load()) {
-        std::cerr << "Failed to load OpenCL.dll\n";
+        std::cerr << "Failed to load OpenCL library (OpenCL.dll / libOpenCL.so.1)\n";
         return 2;
     }
 

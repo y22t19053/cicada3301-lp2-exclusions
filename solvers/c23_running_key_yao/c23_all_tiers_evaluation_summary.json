@@ -1,0 +1,68 @@
+{
+  "bundle_version": "c23-models-v3",
+  "decontamination": {
+    "excluded_pg_ids": [828],
+    "latin_books_included": 74,
+    "latin_cleaned_words": 3697105,
+    "english_rows": 151,
+    "english_cleaned_words": 16160799,
+    "shingle_15word_overlap": 0,
+    "c23_wfst_latin_clean_v3_sha256": "bc7a3877d00dc895c3bd69b4217c35aa0be85ef30b9422e8be4b8bd1b7a063c8"
+  },
+  "tiers": {
+    "A": {
+      "construction": "none",
+      "key_register": "English",
+      "status": "CROSSED",
+      "sealed_submission": "87/131 (66.4%, rc=2)",
+      "maintainer_wfst_cpu_recheck": "111/140 (79.3%, rc=2)"
+    },
+    "B": {
+      "construction": "keyskip",
+      "key_register": "English",
+      "status": "CROSSED",
+      "sealed_submission": "82/122 (67.2%, rc=2)",
+      "maintainer_wfst_cpu_recheck": "93/146 (63.7%, rc=2)"
+    },
+    "C": {
+      "construction": "delete (p=0.187)",
+      "key_register": "English",
+      "status": "OPEN",
+      "notes": "V-DELETE subsequence WFST engine open-sourced in vdelete/"
+    },
+    "D_v1": {
+      "construction": "keyskip",
+      "key_register": "Classical Latin",
+      "status": "VOID",
+      "notes": "PG #828 overlap disclosed and excluded in c23-models-v3"
+    },
+    "D_v2": {
+      "construction": "keyskip",
+      "key_register": "Classical Latin",
+      "status": "OPEN",
+      "blind_eval_under_v3": {
+        "auto_mode": "[auto-mode] ll_la=-3.5939 > ll_en=-4.1080 -> detected 'latin' (Tier D)",
+        "wfst_cpu": {
+          "matched_blocks": 64,
+          "total_blocks": 132,
+          "matched_pct": 48.5,
+          "checker_returncode": 3,
+          "elapsed_sec": 127.22
+        },
+        "full": {
+          "matched_blocks": 70,
+          "total_blocks": 132,
+          "matched_pct": 53.0,
+          "checker_returncode": 3,
+          "elapsed_sec": 188.18
+        }
+      }
+    },
+    "E": {
+      "construction": "keyskip+interrupters",
+      "key_register": "KJV English",
+      "status": "OPEN",
+      "notes": "F-epsilon WFST engine open-sourced in wfst_cpu/c23_fint_solver.cpp"
+    }
+  }
+}

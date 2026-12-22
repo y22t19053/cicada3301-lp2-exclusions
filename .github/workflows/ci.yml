@@ -1,0 +1,50 @@
+name: LP2 Exclusions & Solvers CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python dependencies
+        run: python3 -m pip install --no-cache-dir numpy
+
+      - name: Verify LP2 12,956-rune stream integrity
+        run: |
+          python3 -c 'from pathlib import Path; toks = [int(x) for x in Path("c12_gpu_full_2pow32/lp2_stream_12956.txt").read_text().split()]; assert len(toks) == 12956 and all(0 <= t <= 28 for t in toks); print("LP2 stream verified:", len(toks))'
+
+      - name: Build C12 OpenCL host and run CPU planted-control self-check
+        run: |
+          g++ -O3 -std=c++17 -Wall -Wextra -o c12_gpu_full_2pow32/c12_opencl_host c12_gpu_full_2pow32/c12_opencl_host.cpp -ldl
+          python3 c12_gpu_full_2pow32/verify_and_plant_c12.py --cpu-emit-only --tag ci
+          rm -f c12_gpu_full_2pow32/c12_opencl_host c12_gpu_full_2pow32/plant_control_receipt_ci.json
+
+      - name: Compile-check C++17 OpenMP & WFST solvers
+        run: |
+          g++ -O3 -std=c++17 -fopenmp -o /tmp/c20_solver_32core c20_32core_waves/c20_solver_32core.cpp
+          g++ -O3 -std=c++17 -fopenmp -o /tmp/lp2_multiconst_32core lp2_phase1_multitradition/lp2_multiconst_32core.cpp
+          g++ -O3 -std=c++17 -o /tmp/wave2b_spaceblind_wfst lp2_phase2_three_waves/stage13a/wave2b_spaceblind_wfst.cpp
+          g++ -O3 -std=c++17 -fopenmp -o /tmp/tierc_subseq_engine lp2_phase2_three_waves/stage13a/tierc_subseq_engine.cpp
+          g++ -O3 -std=c++17 -fopenmp -o /tmp/c23_wfst_fusion solvers/c23_running_key_yao/wfst_cpu/c23_wfst_fusion.cpp
+
+      - name: Verify C23 v3 Gutenberg manifests
+        run: python3 solvers/c23_running_key_yao/openmp_gpt2/rebuild_c23_models_v2.py --verify-manifests
+
+      - name: Parse RFC 3161 DigiCert timestamp receipts
+        run: |
+          openssl ts -reply -in lp2_phase2_three_waves/timestamps/13A_STAGE0_12B_ABDE_VAULT_digicert.tsr -text > /tmp/ts0.txt
+          head -n 20 /tmp/ts0.txt
+          openssl ts -reply -in lp2_phase2_three_waves/timestamps/13A_STAGE1_TIERC_GRAND_SLAM_digicert.tsr -text > /tmp/ts1.txt
+          head -n 20 /tmp/ts1.txt
