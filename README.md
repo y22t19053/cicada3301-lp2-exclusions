@@ -16,7 +16,8 @@ Clean-room open-source release of our C++17 (32-core OpenMP/AVX2), OpenCL (RTX 4
 ## 2. Campaign Summary & Explicit Boundaries
 
 ### 2.1 Challenge C12 (`#22`) — OpenCL Full-`2^32` PRNG Sweep (`c12_gpu_full_2pow32/`)
-
+* **Hypothesis & Match Scope**: Tests whether any of 6 PRNG families across their actual seed ranges — `mt19937_std` (`2^32`), `php_mt` (`2^32`), `cpython3` (`2^32`), `lua_awk` (`2^32`), `tex_lehmer` (TeX Lehmer generator, `2^31-1`), and `tex_pdftex` (pdfTeX, `2^28`) — produces the LP2 mod-29 rune stream. Any match must start at the stream's first emitted rune, within 64 draws.
+* 
 * **Planted Positive Controls**: `8/8` (`100%`) pre-sweep and `8/8` (`100%`) post-sweep 16-rune planted runs recovered across all 6 kernels (`4.22..194+ Mseeds/s`).
 * **Total Coverage**: `19,595,788,287` seeds, `603,979,775,960` streams (`log2_search_B = 39.136`, `c12_generator_hit.py` threshold `>= 14` runes), `290.57s` GPU wall time on RTX 4060 Laptop GPU (24 CUs).
 * **Verdict**: **`0` hits `>= 14`** (`global_max_run = 10` at chance level).
@@ -52,7 +53,7 @@ Clean-room open-source release of our C++17 (32-core OpenMP/AVX2), OpenCL (RTX 4
 ## 3. Build & Reproduction (Linux GCC / Windows MSVC C++17 & Python)
 
 ```bash
-# Linux / macOS: C12 OpenCL host + CPU 8/8 reference vector check
+# Linux / macOS: C12 OpenCL host + CPU host-emit check (cases 1 & 4 host-matched; rest len=16; case 2 host-generated)
 g++ -O3 -std=c++17 -Wall -Wextra -o c12_gpu_full_2pow32/c12_opencl_host c12_gpu_full_2pow32/c12_opencl_host.cpp -ldl
 python3 c12_gpu_full_2pow32/verify_and_plant_c12.py --cpu-emit-only --tag selfcheck
 
