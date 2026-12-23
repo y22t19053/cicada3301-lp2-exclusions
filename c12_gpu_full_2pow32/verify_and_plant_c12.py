@@ -252,7 +252,7 @@ def main():
     ap = argparse.ArgumentParser(description="Verify C12 OpenCL host & 6 PRNG kernel families")
     ap.add_argument("--tag", default="pre_sweep")
     ap.add_argument("--cicada-root", default="", help="Optional path to upstream cicada3301 repo")
-    ap.add_argument("--cpu-emit-only", action="store_true", help="Verify C++ host emit & all 8 reference vectors without GPU")
+    ap.add_argument("--cpu-emit-only", action="store_true", help="Compare compiled host emit on cases 1 & 4; length-check all 8 reference vectors (case 2 comes from host itself)")
     args = ap.parse_args()
 
     exe = _ensure_host_binary()
@@ -268,8 +268,8 @@ def main():
         assert e3[:16] == cases[3][8], f"cpython3 emit mismatch: {e3[:16]} vs {cases[3][8]}"
         for idx, c in enumerate(cases, 1):
             assert len(c[8]) == 16
-            print(f"[CPU-PASS {idx}/{len(cases)}] {c[0]} seed={c[1]} vec16={c[8]}")
-        print(f"CPU emit + {len(cases)}/{len(cases)} reference vectors verified (use default mode with OpenCL GPU for full sweeps).")
+            print(f"[CPU-CHECK {idx}/{len(cases)} {'host-matched' if idx in (1, 4) else ('host-generated len=16' if idx == 2 else 'len-only')}] {c[0]} seed={c[1]} vec16={c[8]}")
+        print(f"CPU emit checked: 2/{len(cases)} cases (1 and 4) matched value-by-value against compiled host; remaining {len(cases)-2} check length only (len=16), and case 2 expected vector comes from host itself (use default mode with OpenCL GPU for full sweeps).")
         return
 
     cl_file = C12_DIR / "c12_kernels.cl"
